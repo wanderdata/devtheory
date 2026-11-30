@@ -1,0 +1,19 @@
+iso3,name,year,model,gerd_gdp,gov_share,gov_rd_gdp,weo_govexp_gdp,gov_rd_exp
+VEN,Venezuela (Bol. Rep. of),2016,ministry,0.69,93.4,0.64446,19.686,3.2737
+USA,United States,2022,centre_of_government,3.59,18.1,0.64979,36.308,1.78966
+BRA,Brazil,2020,ministry,1.15,53.8,0.6187,46.178,1.33982
+PRT,Portugal,2022,ministry,1.7,33.2,0.5644,44.101,1.27979
+ESP,Spain,2022,ministry,1.44,37.7,0.54288,46.434,1.16914
+CRI,Costa Rica,2022,ministry,0.34,49.6,0.16864,19.188,0.878883
+CAN,Canada,2021,unit_in_ministry,1.7,23.4,0.3978,45.438,0.875479
+ARG,Argentina,2022,ministry,0.55,59.5,0.32725,37.715,0.867692
+MEX,Mexico,2022,agency,0.26,78.1,0.20306,28.579,0.710522
+ECU,Ecuador,2014,unit_in_ministry,0.44,73.5,0.3234,45.934,0.704054
+URY,Uruguay,2021,centre_of_government,0.61,27.7,0.16897,30.185,0.559781
+PAN,Panama,2022,centre_of_government,0.18,53.7,0.09666,21.57,0.448122
+PRY,Paraguay,2022,centre_of_government,0.12,70.6,0.08472,20.16,0.420238
+CHL,Chile,2021,ministry,0.36,38.2,0.13752,33.595,0.409347
+TTO,Trinidad and Tobago,2022,unclassified,0.05,89,0.0445,26.936,0.165206
+SLV,El Salvador,2022,unit_in_ministry,0.14,33.3,0.04662,28.841,0.161645
+COL,Colombia,2022,ministry,0.14,25.4,0.03556,33.934,0.104792
+GTM,Guatemala,2022,centre_of_government,0.01,100,0.01,14.269,0.070082

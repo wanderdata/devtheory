@@ -1,0 +1,5 @@
+event,iso3,sign,measure,pre_years,post_years,pre_mean,post_mean,delta_signed,noise,noise_rule,pre_slope,classification,verdict_P52
+Argentina: ministry created (2008),ARG,1,within_sti,2004 2005 2006,2008 2009 2010,15.1267,17.3467,0.135573,0.507697,SD of 9 year-to-year log changes outside the event windows,0.0825565,within noise,inconclusive
+Argentina: downgrade (2019),ARG,-1,within_sti,2015 2016 2017,2019,11.21,7.4,0.358575,0.507697,SD of 9 year-to-year log changes outside the event windows,-0.402105,within noise,inconclusive
+Argentina: ministry restored (2020),ARG,1,within_sti,2019,2020 2021 2022,7.4,13.41,0.578764,0.507697,SD of 9 year-to-year log changes outside the event windows,,as predicted,inconclusive
+Colombia: Colciencias to Minciencias (2020),COL,1,lead_body,2013 2015 2018,2020 2021 2022,0.151624,0.108152,-0.281155,0.447127,SD of log levels in the 3 pre years,-0.173042,within noise,inconclusive

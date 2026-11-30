@@ -1,0 +1,32 @@
+iso3,name,model,n_years,gov_rd_exp,gov_rd_gdp,gdp_pc,log_y,log_gdp_pc,sample
+ARG,Argentina,ministry,8,0.877957,0.351112,25202.1,-0.130157,10.1347,main
+BRA,Brazil,ministry,8,1.50723,0.658844,16927.4,0.410272,9.73669,main
+CAN,Canada,unit_in_ministry,6,0.925525,0.399082,51976.4,-0.0773941,10.8585,main
+CHL,Chile,unit_in_ministry,9,0.611171,0.15878,26134.8,-0.492379,10.171,main
+COL,Colombia,agency,10,0.248527,0.07842,15372,-1.3922,9.6403,main
+CRI,Costa Rica,ministry,9,1.75466,0.332931,21533.9,0.562277,9.97738,main
+ECU,Ecuador,unit_in_ministry,2,0.63786,0.29527,12951.1,-0.449636,9.46894,main
+ESP,Spain,ministry,10,1.12702,0.505348,41865.4,0.119581,10.6422,main
+MEX,Mexico,agency,10,0.985872,0.260873,20998.4,-0.0142292,9.9522,main
+PAN,Panama,centre_of_government,10,0.29515,0.067767,30650.4,-1.22027,10.3304,main
+PRT,Portugal,ministry,10,1.23035,0.572886,34907.7,0.207302,10.4605,main
+PRY,Paraguay,centre_of_government,10,0.500099,0.095779,14605.1,-0.69295,9.58913,main
+SLV,El Salvador,unit_in_ministry,10,0.164974,0.047334,9307.8,-1.80197,9.13861,main
+URY,Uruguay,centre_of_government,9,0.436168,0.131471,25699.1,-0.829727,10.1542,main
+USA,United States,centre_of_government,10,1.8456,0.681085,66502.5,0.612802,11.105,main
+ARG,Argentina,ministry,8,0.877957,0.351112,25202.1,-0.130157,10.1347,all countries with data
+BRA,Brazil,ministry,8,1.50723,0.658844,16927.4,0.410272,9.73669,all countries with data
+CAN,Canada,unit_in_ministry,6,0.925525,0.399082,51976.4,-0.0773941,10.8585,all countries with data
+CHL,Chile,unit_in_ministry,9,0.611171,0.15878,26134.8,-0.492379,10.171,all countries with data
+COL,Colombia,agency,10,0.248527,0.07842,15372,-1.3922,9.6403,all countries with data
+CRI,Costa Rica,ministry,9,1.75466,0.332931,21533.9,0.562277,9.97738,all countries with data
+ECU,Ecuador,unit_in_ministry,2,0.63786,0.29527,12951.1,-0.449636,9.46894,all countries with data
+ESP,Spain,ministry,10,1.12702,0.505348,41865.4,0.119581,10.6422,all countries with data
+GTM,Guatemala,centre_of_government,10,0.0863001,0.012061,10004.5,-2.44992,9.21079,all countries with data
+MEX,Mexico,agency,10,0.985872,0.260873,20998.4,-0.0142292,9.9522,all countries with data
+PAN,Panama,centre_of_government,10,0.29515,0.067767,30650.4,-1.22027,10.3304,all countries with data
+PRT,Portugal,ministry,10,1.23035,0.572886,34907.7,0.207302,10.4605,all countries with data
+PRY,Paraguay,centre_of_government,10,0.500099,0.095779,14605.1,-0.69295,9.58913,all countries with data
+SLV,El Salvador,unit_in_ministry,10,0.164974,0.047334,9307.8,-1.80197,9.13861,all countries with data
+URY,Uruguay,centre_of_government,9,0.436168,0.131471,25699.1,-0.829727,10.1542,all countries with data
+USA,United States,centre_of_government,10,1.8456,0.681085,66502.5,0.612802,11.105,all countries with data

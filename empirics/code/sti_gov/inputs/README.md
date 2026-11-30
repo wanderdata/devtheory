@@ -1,0 +1,10 @@
+# Inputs for WP10 (STI institutions and public budgets)
+
+All files here were entered by hand from the sources named in each row. They replace official bulk files that the workspace could not reach (OQ-92); each will be checked against, and where possible replaced by, the official series once the user supplies them.
+
+| File | Content | How it was made |
+|---|---|---|
+| `ricyt_edlc2024_annex.csv` | GERD as % of GDP (indicator 5) and the government-financed share of GERD (indicator 9, Gobierno), 2013–2022, for the countries and aggregates in RICYT's comparative annex | Transcribed from OEI/RICYT, *El Estado de la Ciencia 2024* (PDF, comparative indicators), through the web-fetch tool, which returned each row's numbers in printed order. Rows with ten values are unambiguous. Shorter rows were placed by their leading or trailing blanks (D-075). Three printed values inconsistent with adjacent years were set to missing (`status = dropped`), and five are flagged. Honduras and Puerto Rico have internal blanks that cannot be placed and are left out. Peru has no financing row. |
+| `governance_chronology.csv` | Rank and form of the lead STI body by country and period, with the date of each change | From the legal sources cited in each row (`status = verified`) or from memory (`status = from-memory`). A year is classified by the status that held for the larger part of it (D-076). |
+| `sti_body_budget_points.csv` | Budgets of lead STI bodies and of all STI-specific bodies, as shares of the total budget, of GDP, or of the public STI budget | One row per figure, with perimeter, basis (approved or executed) and source. Where only amounts are given, the share is computed in step 01 from the body's amount and the total in the same row. Several figures come from the press or secondary studies rather than the budget laws themselves. |
+| `arg_fcyt_composition.csv` | Distribution of Argentina's Función Ciencia y Técnica by institution, % of the function, 1984–2022 | Aristimuño (2023), *Revista CTS* 18(54), Cuadro 1, p. 243, from credits approved by Congress (ONP). Rows sum to 100 within rounding, except 2022, where universities and others are not reported. |

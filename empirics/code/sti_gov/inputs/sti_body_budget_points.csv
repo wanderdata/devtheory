@@ -1,0 +1,25 @@
+iso3,year,perimeter,body,value,unit,amount_body,amount_total,currency_unit,basis,source,status
+COL,2013,lead_body,Colciencias,,% of PGN,430150,189000000,million COP,initial appropriation; PGN as stated in MHCP presentation of the 2014 budget,"El Tiempo (2025) for Colciencias; MHCP, Presentación PGN 2014 for the PGN",verified
+COL,2015,lead_body,Colciencias,,% of PGN,289000,216200000,million COP,amount as reported (basis not stated); PGN from the 2015 budget message,"360 Radio (2025) for Colciencias; Cámara de Representantes, mensaje PGN 2015",verified
+COL,2018,lead_body,Colciencias,,% of PGN,220506,235570000,million COP,amount as reported (basis not stated); PGN initial appropriation,"360 Radio (2025) for Colciencias; Bloomberg Línea (2021) for the PGN",verified
+COL,2020,lead_body,Minciencias,,% of PGN,270046,271700000,million COP,amount as reported (basis not stated); PGN as decreed,"360 Radio (2025) for Minciencias; blog compilation of PGN totals 2016-2021",verified
+COL,2021,lead_body,Minciencias,,% of PGN,410851,313900000,million COP,amount as reported; PGN as decreed,"El Tiempo (2024) for Minciencias; blog compilation of PGN totals 2016-2021",verified
+COL,2022,lead_body,Minciencias,,% of PGN,330000,350400000,million COP,amount rounded in source; PGN as approved,"Revista Raya (2026) for Minciencias; Bloomberg Línea (2021) for the PGN",verified
+COL,2023,lead_body,Minciencias,,% of PGN,401000,405600000,million COP,approved budget law,El Tiempo (2022),verified
+COL,2026,lead_body,Minciencias,,% of PGN,348567,546975199,million COP,budget decree 1477 of 2025,"DNP, Informe de seguimiento sectorial, I trimestre 2026",verified
+CHL,2023,lead_body,Ministerio CTCI (Partida 30: Subsecretaría and ANID),0.670,% of national budget,,,,budget law,"Biblioteca del Congreso Nacional, Presupuesto de la Nación 2023, Partida 30",verified
+CHL,2025,lead_body,Ministerio CTCI (Partida 30: Subsecretaría and ANID),0.647,% of national budget,,,,budget law,"Biblioteca del Congreso Nacional, Presupuesto de la Nación 2025, Partida 30",verified
+BRA,2024,lead_body,MCTI (órgão superior 24000),0.36,% of federal spending paid,16247874066,,BRL,payments,"Portal da Transparência, Ministério da Ciência, Tecnologia e Inovação, 2024",verified
+MEX,2003,lead_body,Ramo 38 (CONACYT and its research centres),0.52,% of programmable federal spending,7900,,million MXN,approved,"Nexos, 'La desinversión en ciencia' (2021), citing SHCP",verified
+MEX,2021,lead_body,Ramo 38 (CONACYT and its research centres),0.42,% of programmable federal spending,30300,,million MXN,approved (fiscal plus own income),"Nexos, 'La desinversión en ciencia' (2021), citing SHCP",verified
+MEX,2016,sti_bodies,Federal STI budget (Ramo 38 plus the STI function elsewhere),1.9,% of national budget,,,,approved,"Letras Libres (2022)",verified
+MEX,2022,sti_bodies,Federal STI budget (Ramo 38 plus the STI function elsewhere),1.5,% of national budget,,,,approved,"Letras Libres (2022)",verified
+ARG,2010,sti_bodies,Función Ciencia y Técnica (CONICET; CNEA; INTA; CONAE; INTI; MINCyT and ANPCyT; others),1.9,% of national public administration budget,,,,credits approved by Congress,"Aristimuño (2023), Revista CTS 18(54), Gráfico 4, p. 240",verified
+ARG,2015,sti_bodies,Función Ciencia y Técnica,1.48,% of national public administration budget,,,,credits approved by Congress,"Aristimuño (2023), Gráfico 4, p. 240",verified
+ARG,2019,sti_bodies,Función Ciencia y Técnica,1.11,% of national public administration budget,,,,credits approved by Congress,"Aristimuño (2023), Gráfico 4, p. 240",verified
+ARG,2023,sti_bodies,Función Ciencia y Técnica,0.300,% of GDP,,,,executed,"Grupo EPC-CIICTI, reported in La Capital (2025)",verified
+ARG,2025,sti_bodies,Función Ciencia y Técnica,0.164,% of GDP,,,,executed,"Grupo EPC-CIICTI, reported in La Capital (2025)",verified
+CHL,2022,within_sti,Ministerio CTCI (Partida 30),55.6,% of public CTCI budget,463547,833526,million CLP of 2023,initial budget law,"Consejo Nacional CTCI (2025), Tabla 1, p. 15",verified
+CHL,2023,within_sti,Ministerio CTCI (Partida 30),51.8,% of public CTCI budget,500934,966812,million CLP of 2023,initial budget law,"Consejo Nacional CTCI (2025), Tabla 1, p. 15",verified
+MEX,2010,within_sti,Ramo 38 (CONACYT),34.9,% of federal STI spending,19005,,million MXN,federal spending on science and technology,"CONACYT, Informe General del Estado de la Ciencia 2010, cuadro 1.3",verified
+MEX,2020,within_sti,CONACYT,29.7,% of federal STI programme budget,,,,proposed budget 2020,"Nexos (2019), 'Ciencia, tecnología, innovación y el proyecto de presupuesto 2020'",verified
