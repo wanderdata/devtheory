@@ -1,0 +1,466 @@
+iso3,year,model,lead_body,source_status
+ARG,2000,unit_in_ministry,Secretaría de Ciencia Tecnología e Innovación Productiva (SECyT; Ministerio de Educación Ciencia y Tecnología),from-memory
+ARG,2001,unit_in_ministry,Secretaría de Ciencia Tecnología e Innovación Productiva (SECyT; Ministerio de Educación Ciencia y Tecnología),from-memory
+ARG,2002,unit_in_ministry,Secretaría de Ciencia Tecnología e Innovación Productiva (SECyT; Ministerio de Educación Ciencia y Tecnología),from-memory
+ARG,2003,unit_in_ministry,Secretaría de Ciencia Tecnología e Innovación Productiva (SECyT; Ministerio de Educación Ciencia y Tecnología),from-memory
+ARG,2004,unit_in_ministry,Secretaría de Ciencia Tecnología e Innovación Productiva (SECyT; Ministerio de Educación Ciencia y Tecnología),from-memory
+ARG,2005,unit_in_ministry,Secretaría de Ciencia Tecnología e Innovación Productiva (SECyT; Ministerio de Educación Ciencia y Tecnología),from-memory
+ARG,2006,unit_in_ministry,Secretaría de Ciencia Tecnología e Innovación Productiva (SECyT; Ministerio de Educación Ciencia y Tecnología),from-memory
+ARG,2007,unit_in_ministry,Secretaría de Ciencia Tecnología e Innovación Productiva (SECyT; Ministerio de Educación Ciencia y Tecnología),from-memory
+ARG,2008,ministry,Ministerio de Ciencia Tecnología e Innovación Productiva (MINCyT),from-memory
+ARG,2009,ministry,Ministerio de Ciencia Tecnología e Innovación Productiva (MINCyT),from-memory
+ARG,2010,ministry,Ministerio de Ciencia Tecnología e Innovación Productiva (MINCyT),from-memory
+ARG,2011,ministry,Ministerio de Ciencia Tecnología e Innovación Productiva (MINCyT),from-memory
+ARG,2012,ministry,Ministerio de Ciencia Tecnología e Innovación Productiva (MINCyT),from-memory
+ARG,2013,ministry,Ministerio de Ciencia Tecnología e Innovación Productiva (MINCyT),from-memory
+ARG,2014,ministry,Ministerio de Ciencia Tecnología e Innovación Productiva (MINCyT),from-memory
+ARG,2015,ministry,Ministerio de Ciencia Tecnología e Innovación Productiva (MINCyT),from-memory
+ARG,2016,ministry,Ministerio de Ciencia Tecnología e Innovación Productiva (MINCyT),from-memory
+ARG,2017,ministry,Ministerio de Ciencia Tecnología e Innovación Productiva (MINCyT),from-memory
+ARG,2018,ministry,Ministerio de Ciencia Tecnología e Innovación Productiva (MINCyT),from-memory
+ARG,2019,unit_in_ministry,Secretaría de Gobierno de Ciencia Tecnología e Innovación Productiva (Ministerio de Educación Cultura Ciencia y Tecnología),verified
+ARG,2020,ministry,Ministerio de Ciencia Tecnología e Innovación (MINCyT),verified
+ARG,2021,ministry,Ministerio de Ciencia Tecnología e Innovación (MINCyT),verified
+ARG,2022,ministry,Ministerio de Ciencia Tecnología e Innovación (MINCyT),verified
+ARG,2023,ministry,Ministerio de Ciencia Tecnología e Innovación (MINCyT),verified
+ARG,2024,centre_of_government,Secretaría de Innovación Ciencia y Tecnología (Jefatura de Gabinete de Ministros),verified
+ARG,2025,centre_of_government,Secretaría de Innovación Ciencia y Tecnología (Jefatura de Gabinete de Ministros),verified
+ARG,2026,centre_of_government,Secretaría de Innovación Ciencia y Tecnología (Jefatura de Gabinete de Ministros),verified
+BRA,2000,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2001,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2002,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2003,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2004,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2005,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2006,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2007,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2008,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2009,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2010,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2011,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2012,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2013,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2014,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2015,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),from-memory
+BRA,2016,ministry,Ministério da Ciência Tecnologia Inovações e Comunicações (MCTIC),verified
+BRA,2017,ministry,Ministério da Ciência Tecnologia Inovações e Comunicações (MCTIC),verified
+BRA,2018,ministry,Ministério da Ciência Tecnologia Inovações e Comunicações (MCTIC),verified
+BRA,2019,ministry,Ministério da Ciência Tecnologia Inovações e Comunicações (MCTIC),verified
+BRA,2020,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),verified
+BRA,2021,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),verified
+BRA,2022,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),verified
+BRA,2023,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),verified
+BRA,2024,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),verified
+BRA,2025,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),verified
+BRA,2026,ministry,Ministério da Ciência Tecnologia e Inovação (MCTI),verified
+CAN,2015,unit_in_ministry,Innovation Science and Economic Development Canada,from-memory
+CAN,2016,unit_in_ministry,Innovation Science and Economic Development Canada,from-memory
+CAN,2017,unit_in_ministry,Innovation Science and Economic Development Canada,from-memory
+CAN,2018,unit_in_ministry,Innovation Science and Economic Development Canada,from-memory
+CAN,2019,unit_in_ministry,Innovation Science and Economic Development Canada,from-memory
+CAN,2020,unit_in_ministry,Innovation Science and Economic Development Canada,from-memory
+CAN,2021,unit_in_ministry,Innovation Science and Economic Development Canada,from-memory
+CAN,2022,unit_in_ministry,Innovation Science and Economic Development Canada,from-memory
+CAN,2023,unit_in_ministry,Innovation Science and Economic Development Canada,from-memory
+CAN,2024,unit_in_ministry,Innovation Science and Economic Development Canada,from-memory
+CAN,2025,unit_in_ministry,Innovation Science and Economic Development Canada,from-memory
+CAN,2026,unit_in_ministry,Innovation Science and Economic Development Canada,from-memory
+CHL,2005,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2006,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2007,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2008,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2009,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2010,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2011,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2012,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2013,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2014,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2015,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2016,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2017,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2018,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2019,unit_in_ministry,CONICYT (Ministerio de Educación) and CORFO (Ministerio de Economía); presidential advisory council (CNIC),verified
+CHL,2020,ministry,Ministerio de Ciencia Tecnología Conocimiento e Innovación; ANID (from 1 Jan 2020),verified
+CHL,2021,ministry,Ministerio de Ciencia Tecnología Conocimiento e Innovación; ANID (from 1 Jan 2020),verified
+CHL,2022,ministry,Ministerio de Ciencia Tecnología Conocimiento e Innovación; ANID (from 1 Jan 2020),verified
+CHL,2023,ministry,Ministerio de Ciencia Tecnología Conocimiento e Innovación; ANID (from 1 Jan 2020),verified
+CHL,2024,ministry,Ministerio de Ciencia Tecnología Conocimiento e Innovación; ANID (from 1 Jan 2020),verified
+CHL,2025,ministry,Ministerio de Ciencia Tecnología Conocimiento e Innovación; ANID (from 1 Jan 2020),verified
+CHL,2026,ministry,Ministerio de Ciencia Tecnología Conocimiento e Innovación; ANID (from 1 Jan 2020),verified
+COL,2009,agency,Colciencias (Departamento Administrativo de Ciencia Tecnología e Innovación),from-memory
+COL,2010,agency,Colciencias (Departamento Administrativo de Ciencia Tecnología e Innovación),from-memory
+COL,2011,agency,Colciencias (Departamento Administrativo de Ciencia Tecnología e Innovación),from-memory
+COL,2012,agency,Colciencias (Departamento Administrativo de Ciencia Tecnología e Innovación),from-memory
+COL,2013,agency,Colciencias (Departamento Administrativo de Ciencia Tecnología e Innovación),from-memory
+COL,2014,agency,Colciencias (Departamento Administrativo de Ciencia Tecnología e Innovación),from-memory
+COL,2015,agency,Colciencias (Departamento Administrativo de Ciencia Tecnología e Innovación),from-memory
+COL,2016,agency,Colciencias (Departamento Administrativo de Ciencia Tecnología e Innovación),from-memory
+COL,2017,agency,Colciencias (Departamento Administrativo de Ciencia Tecnología e Innovación),from-memory
+COL,2018,agency,Colciencias (Departamento Administrativo de Ciencia Tecnología e Innovación),from-memory
+COL,2019,agency,Colciencias (Departamento Administrativo de Ciencia Tecnología e Innovación),from-memory
+COL,2020,ministry,Ministerio de Ciencia Tecnología e Innovación (Minciencias),verified
+COL,2021,ministry,Ministerio de Ciencia Tecnología e Innovación (Minciencias),verified
+COL,2022,ministry,Ministerio de Ciencia Tecnología e Innovación (Minciencias),verified
+COL,2023,ministry,Ministerio de Ciencia Tecnología e Innovación (Minciencias),verified
+COL,2024,ministry,Ministerio de Ciencia Tecnología e Innovación (Minciencias),verified
+COL,2025,ministry,Ministerio de Ciencia Tecnología e Innovación (Minciencias),verified
+COL,2026,ministry,Ministerio de Ciencia Tecnología e Innovación (Minciencias),verified
+CRI,2000,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2001,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2002,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2003,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2004,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2005,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2006,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2007,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2008,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2009,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2010,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2011,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2012,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2013,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2014,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2015,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2016,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2017,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2018,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2019,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2020,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2021,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2022,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2023,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2024,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2025,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CRI,2026,ministry,Ministerio de Ciencia Innovación Tecnología y Telecomunicaciones (MICITT),from-memory
+CUB,2000,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2001,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2002,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2003,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2004,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2005,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2006,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2007,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2008,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2009,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2010,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2011,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2012,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2013,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2014,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2015,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2016,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2017,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2018,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2019,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2020,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2021,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2022,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2023,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2024,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2025,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+CUB,2026,ministry,Ministerio de Ciencia Tecnología y Medio Ambiente (CITMA),from-memory
+ECU,2010,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2011,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2012,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2013,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2014,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2015,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2016,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2017,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2018,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2019,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2020,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2021,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2022,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2023,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2024,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2025,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ECU,2026,unit_in_ministry,Secretaría de Educación Superior Ciencia Tecnología e Innovación (SENESCYT),from-memory
+ESP,2008,ministry,Ministerio de Ciencia e Innovación,verified
+ESP,2009,ministry,Ministerio de Ciencia e Innovación,verified
+ESP,2010,ministry,Ministerio de Ciencia e Innovación,verified
+ESP,2011,ministry,Ministerio de Ciencia e Innovación,verified
+ESP,2012,unit_in_ministry,Secretaría de Estado de I+D+i (Ministerio de Economía y Competitividad),from-memory
+ESP,2013,unit_in_ministry,Secretaría de Estado de I+D+i (Ministerio de Economía y Competitividad),from-memory
+ESP,2014,unit_in_ministry,Secretaría de Estado de I+D+i (Ministerio de Economía y Competitividad),from-memory
+ESP,2015,unit_in_ministry,Secretaría de Estado de I+D+i (Ministerio de Economía y Competitividad),from-memory
+ESP,2016,unit_in_ministry,Secretaría de Estado de I+D+i (Ministerio de Economía y Competitividad),from-memory
+ESP,2017,unit_in_ministry,Secretaría de Estado de I+D+i (Ministerio de Economía y Competitividad),from-memory
+ESP,2018,ministry,Ministerio de Ciencia Innovación y Universidades (2018); Ciencia e Innovación (2020); Ciencia Innovación y Universidades (2023),verified
+ESP,2019,ministry,Ministerio de Ciencia Innovación y Universidades (2018); Ciencia e Innovación (2020); Ciencia Innovación y Universidades (2023),verified
+ESP,2020,ministry,Ministerio de Ciencia Innovación y Universidades (2018); Ciencia e Innovación (2020); Ciencia Innovación y Universidades (2023),verified
+ESP,2021,ministry,Ministerio de Ciencia Innovación y Universidades (2018); Ciencia e Innovación (2020); Ciencia Innovación y Universidades (2023),verified
+ESP,2022,ministry,Ministerio de Ciencia Innovación y Universidades (2018); Ciencia e Innovación (2020); Ciencia Innovación y Universidades (2023),verified
+ESP,2023,ministry,Ministerio de Ciencia Innovación y Universidades (2018); Ciencia e Innovación (2020); Ciencia Innovación y Universidades (2023),verified
+ESP,2024,ministry,Ministerio de Ciencia Innovación y Universidades (2018); Ciencia e Innovación (2020); Ciencia Innovación y Universidades (2023),verified
+ESP,2025,ministry,Ministerio de Ciencia Innovación y Universidades (2018); Ciencia e Innovación (2020); Ciencia Innovación y Universidades (2023),verified
+ESP,2026,ministry,Ministerio de Ciencia Innovación y Universidades (2018); Ciencia e Innovación (2020); Ciencia Innovación y Universidades (2023),verified
+FIN,2009,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2010,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2011,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2012,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2013,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2014,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2015,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2016,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2017,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2018,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2019,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2020,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2021,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2022,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2023,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2024,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2025,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+FIN,2026,centre_of_government,Research and Innovation Council chaired by the Prime Minister; Ministries of Education and Culture and of Economic Affairs and Employment,verified
+GTM,2005,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2006,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2007,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2008,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2009,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2010,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2011,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2012,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2013,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2014,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2015,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2016,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2017,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2018,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2019,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2020,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2021,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2022,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2023,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2024,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2025,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+GTM,2026,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONCYT; chaired by the Vice-President) and its secretariat SENACYT,from-memory
+KOR,2017,ministry,Ministry of Science and ICT plus Presidential Advisory Council on Science and Technology,verified
+KOR,2018,ministry,Ministry of Science and ICT plus Presidential Advisory Council on Science and Technology,verified
+KOR,2019,ministry,Ministry of Science and ICT plus Presidential Advisory Council on Science and Technology,verified
+KOR,2020,ministry,Ministry of Science and ICT plus Presidential Advisory Council on Science and Technology,verified
+KOR,2021,ministry,Ministry of Science and ICT plus Presidential Advisory Council on Science and Technology,verified
+KOR,2022,ministry,Ministry of Science and ICT plus Presidential Advisory Council on Science and Technology,verified
+KOR,2023,ministry,Ministry of Science and ICT plus Presidential Advisory Council on Science and Technology,verified
+KOR,2024,ministry,Ministry of Science and ICT plus Presidential Advisory Council on Science and Technology,verified
+KOR,2025,ministry,Ministry of Science and ICT plus Presidential Advisory Council on Science and Technology,verified
+KOR,2026,ministry,Ministry of Science and ICT plus Presidential Advisory Council on Science and Technology,verified
+MEX,2000,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2001,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2002,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2003,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2004,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2005,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2006,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2007,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2008,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2009,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2010,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2011,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2012,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2013,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2014,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2015,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2016,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2017,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2018,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2019,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2020,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2021,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2022,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2023,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2024,agency,Consejo Nacional de Ciencia y Tecnología (CONACYT; CONAHCYT from 2023),verified
+MEX,2025,ministry,Secretaría de Ciencia Humanidades Tecnología e Innovación (SECIHTI),verified
+MEX,2026,ministry,Secretaría de Ciencia Humanidades Tecnología e Innovación (SECIHTI),verified
+PAN,2005,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2006,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2007,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2008,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2009,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2010,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2011,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2012,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2013,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2014,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2015,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2016,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2017,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2018,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2019,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2020,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2021,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2022,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2023,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2024,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2025,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PAN,2026,centre_of_government,Secretaría Nacional de Ciencia Tecnología e Innovación (SENACYT),from-memory
+PER,2005,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2006,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2007,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2008,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2009,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2010,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2011,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2012,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2013,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2014,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2015,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2016,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2017,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2018,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2019,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2020,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2021,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2022,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2023,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2024,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2025,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PER,2026,centre_of_government,Consejo Nacional de Ciencia Tecnología e Innovación Tecnológica (CONCYTEC),from-memory
+PRT,2011,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRT,2012,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRT,2013,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRT,2014,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRT,2015,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRT,2016,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRT,2017,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRT,2018,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRT,2019,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRT,2020,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRT,2021,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRT,2022,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRT,2023,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRT,2024,ministry,Ministério da Ciência Tecnologia e Ensino Superior,from-memory
+PRY,2005,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2006,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2007,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2008,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2009,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2010,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2011,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2012,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2013,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2014,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2015,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2016,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2017,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2018,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2019,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2020,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2021,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2022,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2023,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2024,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2025,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+PRY,2026,centre_of_government,Consejo Nacional de Ciencia y Tecnología (CONACYT),from-memory
+SLV,2009,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+SLV,2010,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+SLV,2011,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+SLV,2012,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+SLV,2013,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+SLV,2014,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+SLV,2015,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+SLV,2016,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+SLV,2017,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+SLV,2018,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+SLV,2019,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+SLV,2020,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+SLV,2021,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+SLV,2022,unit_in_ministry,Viceministerio de Ciencia y Tecnología (Ministerio de Educación),from-memory
+TTO,2005,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2006,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2007,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2008,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2009,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2010,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2011,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2012,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2013,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2014,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2015,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2016,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2017,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2018,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2019,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2020,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2021,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2022,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2023,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2024,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2025,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+TTO,2026,unclassified,NIHERST and the ministry responsible for tertiary education,from-memory
+URY,2005,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2006,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2007,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2008,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2009,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2010,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2011,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2012,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2013,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2014,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2015,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2016,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2017,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2018,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2019,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2020,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2021,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2022,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2023,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2024,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2025,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+URY,2026,centre_of_government,Gabinete Ministerial de la Innovación (2005) and ANII (2008); Secretaría Nacional de Ciencia y Tecnología in the Presidency (2015); Secretaría Nacional de Ciencia y Valorización del Conocimiento (2025),verified
+USA,2000,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2001,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2002,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2003,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2004,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2005,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2006,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2007,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2008,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2009,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2010,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2011,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2012,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2013,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2014,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2015,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2016,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2017,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2018,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2019,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2020,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2021,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2022,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2023,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2024,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2025,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+USA,2026,centre_of_government,Office of Science and Technology Policy (Executive Office of the President),from-memory
+VEN,2000,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2001,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2002,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2003,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2004,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2005,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2006,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2007,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2008,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2009,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2010,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2011,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2012,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2013,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2014,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2015,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2016,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2017,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2018,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2019,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2020,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2021,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2022,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2023,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2024,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2025,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory
+VEN,2026,ministry,Ministerio del Poder Popular para Ciencia y Tecnología,from-memory

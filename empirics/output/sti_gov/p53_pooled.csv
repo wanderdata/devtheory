@@ -1,0 +1,3 @@
+sample,pooled,placebo_median,placebo_q90,mde,p_one_sided,upgrades_positive,n_controls,verdict_P53
+main,-0.0582294,-0.000343093,0.169203,0.169547,0.6377,1,9,rejected
+all countries with data,-0.0883991,0.0801143,0.531625,0.451511,0.7777,1,10,inconclusive

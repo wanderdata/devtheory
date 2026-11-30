@@ -1,0 +1,56 @@
+iso3,name,year,perimeter,body,value,unit,basis,computed,source,status
+BRA,Brazil,2024,lead_body,MCTI (órgão superior 24000),0.36,% of federal spending paid,payments,False,"Portal da Transparência, Ministério da Ciência, Tecnologia e Inovação, 2024",verified
+CHL,Chile,2023,lead_body,Ministerio CTCI (Partida 30: Subsecretaría and ANID),0.67,% of national budget,budget law,False,"Biblioteca del Congreso Nacional, Presupuesto de la Nación 2023, Partida 30",verified
+CHL,Chile,2025,lead_body,Ministerio CTCI (Partida 30: Subsecretaría and ANID),0.647,% of national budget,budget law,False,"Biblioteca del Congreso Nacional, Presupuesto de la Nación 2025, Partida 30",verified
+COL,Colombia,2013,lead_body,Colciencias,0.227593,% of PGN,initial appropriation; PGN as stated in MHCP presentation of the 2014 budget,True,"El Tiempo (2025) for Colciencias; MHCP, Presentación PGN 2014 for the PGN",verified
+COL,Colombia,2015,lead_body,Colciencias,0.133673,% of PGN,amount as reported (basis not stated); PGN from the 2015 budget message,True,"360 Radio (2025) for Colciencias; Cámara de Representantes, mensaje PGN 2015",verified
+COL,Colombia,2018,lead_body,Colciencias,0.0936053,% of PGN,amount as reported (basis not stated); PGN initial appropriation,True,360 Radio (2025) for Colciencias; Bloomberg Línea (2021) for the PGN,verified
+COL,Colombia,2020,lead_body,Minciencias,0.0993912,% of PGN,amount as reported (basis not stated); PGN as decreed,True,360 Radio (2025) for Minciencias; blog compilation of PGN totals 2016-2021,verified
+COL,Colombia,2021,lead_body,Minciencias,0.130886,% of PGN,amount as reported; PGN as decreed,True,El Tiempo (2024) for Minciencias; blog compilation of PGN totals 2016-2021,verified
+COL,Colombia,2022,lead_body,Minciencias,0.0941781,% of PGN,amount rounded in source; PGN as approved,True,Revista Raya (2026) for Minciencias; Bloomberg Línea (2021) for the PGN,verified
+COL,Colombia,2023,lead_body,Minciencias,0.0988659,% of PGN,approved budget law,True,El Tiempo (2022),verified
+COL,Colombia,2026,lead_body,Minciencias,0.0637263,% of PGN,budget decree 1477 of 2025,True,"DNP, Informe de seguimiento sectorial, I trimestre 2026",verified
+MEX,Mexico,2003,lead_body,Ramo 38 (CONACYT and its research centres),0.52,% of programmable federal spending,approved,False,"Nexos, 'La desinversión en ciencia' (2021), citing SHCP",verified
+MEX,Mexico,2021,lead_body,Ramo 38 (CONACYT and its research centres),0.42,% of programmable federal spending,approved (fiscal plus own income),False,"Nexos, 'La desinversión en ciencia' (2021), citing SHCP",verified
+ARG,Argentina,2010,sti_bodies,Función Ciencia y Técnica (CONICET; CNEA; INTA; CONAE; INTI; MINCyT and ANPCyT; others),1.9,% of national public administration budget,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Gráfico 4, p. 240",verified
+ARG,Argentina,2015,sti_bodies,Función Ciencia y Técnica,1.48,% of national public administration budget,credits approved by Congress,False,"Aristimuño (2023), Gráfico 4, p. 240",verified
+ARG,Argentina,2019,sti_bodies,Función Ciencia y Técnica,1.11,% of national public administration budget,credits approved by Congress,False,"Aristimuño (2023), Gráfico 4, p. 240",verified
+ARG,Argentina,2023,sti_bodies,Función Ciencia y Técnica,0.3,% of GDP,executed,False,"Grupo EPC-CIICTI, reported in La Capital (2025)",verified
+ARG,Argentina,2025,sti_bodies,Función Ciencia y Técnica,0.164,% of GDP,executed,False,"Grupo EPC-CIICTI, reported in La Capital (2025)",verified
+MEX,Mexico,2016,sti_bodies,Federal STI budget (Ramo 38 plus the STI function elsewhere),1.9,% of national budget,approved,False,Letras Libres (2022),verified
+MEX,Mexico,2022,sti_bodies,Federal STI budget (Ramo 38 plus the STI function elsewhere),1.5,% of national budget,approved,False,Letras Libres (2022),verified
+ARG,Argentina,1984,within_sti,SECyT/MINCyT and ANPCyT,0.3,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,1985,within_sti,SECyT/MINCyT and ANPCyT,1,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,1986,within_sti,SECyT/MINCyT and ANPCyT,0.7,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,1987,within_sti,SECyT/MINCyT and ANPCyT,0.7,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,1988,within_sti,SECyT/MINCyT and ANPCyT,0.8,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,1993,within_sti,SECyT/MINCyT and ANPCyT,4.93,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,1995,within_sti,SECyT/MINCyT and ANPCyT,4.32,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,1997,within_sti,SECyT/MINCyT and ANPCyT,8.58,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,1999,within_sti,SECyT/MINCyT and ANPCyT,11.01,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2001,within_sti,SECyT/MINCyT and ANPCyT,10.87,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2002,within_sti,SECyT/MINCyT and ANPCyT,7.05,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2003,within_sti,SECyT/MINCyT and ANPCyT,12.29,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2004,within_sti,SECyT/MINCyT and ANPCyT,13.09,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2005,within_sti,SECyT/MINCyT and ANPCyT,16.85,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2006,within_sti,SECyT/MINCyT and ANPCyT,15.44,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2007,within_sti,SECyT/MINCyT and ANPCyT,16.66,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2008,within_sti,SECyT/MINCyT and ANPCyT,15.4,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2009,within_sti,SECyT/MINCyT and ANPCyT,20.19,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2010,within_sti,SECyT/MINCyT and ANPCyT,16.45,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2011,within_sti,SECyT/MINCyT and ANPCyT,15.94,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2012,within_sti,SECyT/MINCyT and ANPCyT,12.64,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2013,within_sti,SECyT/MINCyT and ANPCyT,12.08,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2014,within_sti,SECyT/MINCyT and ANPCyT,13.05,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2015,within_sti,SECyT/MINCyT and ANPCyT,14.46,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2016,within_sti,SECyT/MINCyT and ANPCyT,12.7,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2017,within_sti,SECyT/MINCyT and ANPCyT,6.47,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2018,within_sti,SECyT/MINCyT and ANPCyT,11.09,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2019,within_sti,SECyT/MINCyT and ANPCyT,7.4,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2020,within_sti,SECyT/MINCyT and ANPCyT,11.17,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2021,within_sti,SECyT/MINCyT and ANPCyT,12.25,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+ARG,Argentina,2022,within_sti,SECyT/MINCyT and ANPCyT,16.81,% of Función Ciencia y Técnica,credits approved by Congress,False,"Aristimuño (2023), Revista CTS 18(54), Cuadro 1, p. 243",verified
+CHL,Chile,2022,within_sti,Ministerio CTCI (Partida 30),55.6,% of public CTCI budget,initial budget law,False,"Consejo Nacional CTCI (2025), Tabla 1, p. 15",verified
+CHL,Chile,2023,within_sti,Ministerio CTCI (Partida 30),51.8,% of public CTCI budget,initial budget law,False,"Consejo Nacional CTCI (2025), Tabla 1, p. 15",verified
+MEX,Mexico,2010,within_sti,Ramo 38 (CONACYT),34.9,% of federal STI spending,federal spending on science and technology,False,"CONACYT, Informe General del Estado de la Ciencia 2010, cuadro 1.3",verified
+MEX,Mexico,2020,within_sti,CONACYT,29.7,% of federal STI programme budget,proposed budget 2020,False,"Nexos (2019), 'Ciencia, tecnología, innovación y el proyecto de presupuesto 2020'",verified
