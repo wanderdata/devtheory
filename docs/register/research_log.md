@@ -4,6 +4,20 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-11-30 — Session 32: STI institutions and public budgets; ministry or coordinating office (WP10)
+
+**Prompt (user):** find data and simple graphics on how much STI-related institutions weigh against public budgets in LAC countries, with a few extra-regional examples; deeper analysis; the main question is whether it is better to have a ministry dedicated to STI or an office in the executive that links the relevant institutions; do it in the repository with an app, using time series where possible. Mid-session the author redirected the main measure to the budgets of ministries and other STI-specific bodies, with R&D as background.
+
+**Done**
+- Data access: from the workspace only GitHub is reachable. Used the GMD repository on GitHub for IMF WEO general-government expenditure (D-074); transcribed RICYT's annex of *El Estado de la Ciencia 2024* through web fetch (D-075); built a dated classification of the lead STI body for 24 LAC and comparator countries with legal sources where verified (D-076); collected sourced budget points for lead STI bodies and Argentina's science budget function by institution (D-077). Asked the author for official series (OQ-92).
+- Pre-analysis plan `papers/WP10_sti_governance/00_pre_analysis_plan.md` committed before any comparison (P52–P54). Pipeline `empirics/code/sti_gov/` (panels, estimates, report, tests including synthetic recovery of injected effects), CI step; app `apps/sti_gov/` (five pages, AppTest, screenshots checked); paper `WP10_sti_governance.md`.
+
+**Key results:** lead STI bodies receive about 0.06–0.7% of national budgets in the sourced points (Colombia 0.23% of the PGN in 2013, 0.06% in 2026; Chile 0.67% in 2023; Mexico Ramo 38 0.42% of programmable spending in 2021; Brazil MCTI 0.36% of federal payments in 2024). Argentina's ministry and funding agency held 6.5–16.8% of the science budget function in 2013–2022 (CONICET 28–37%). P52 inconclusive (one of four events beyond noise: Argentina's 2020 restoration, +0.58 log points). P53 rejected: pooled DiD −0.058 log points, placebo q90 0.169, MDE 0.170 (inconclusive with Guatemala added). P54 rejected: centre-of-government coefficient −0.84 log points (90% interval −1.45 to −0.23, n = 15), leave-one-out −1.07 to −0.60. Government-financed R&D in Latin America, latest year, 0.10–1.34% of general-government expenditure.
+
+**What failed:** RICYT, OECD, UIS, IMF, ECLAC and budget portals unreachable; web fetch refuses URLs not returned by search, so year-by-year budget pages (BCN, Portal da Transparência) could not be read; the Transparência page ignores the year parameter. The RICYT annex rows came without column positions; placement by blanks and three printing errors are documented (D-075). The first timeline chart drew invisible bars (grouped bars on a categorical axis); fixed with overlay. The P52 noise band was first drawn one-sided.
+
+---
+
 ## 2026-11-25 — Session 31: figures for the Caribbean productive development policy report
 
 **Prompt (user):** whether the session has the project's productivity data and discussion, especially on the Caribbean; how to fill the gaps in the report *Productive Development Policy in the Caribbean* (draft narrative, October 2026, supplied as .docx) with the repository's analysis and other sources; then, working only with data in hand, insert the figures with ECLAC-style titles and notes as document text, figures as Excel charts where simple and SVG otherwise, no PNG; the Dominican Republic, Haiti and Cuba as "other Caribbean economies"; graph 2 relative to the group average instead of EU = 100; national figures in an annex where useful.
