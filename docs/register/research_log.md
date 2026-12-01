@@ -18,6 +18,16 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-01 — Session 32: review of the report's headings and sources; DRIL pilot set up
+
+**Prompt (user):** proposals for informative section titles without strong references to ECLAC; explanation of graph 1's two panels; where the cluster and STI counts came from; review of four ECLAC documents (Panorama 2024; Panorama 2025, chapter II; Panorama 2026, chapter II) and of the technology extension and cluster platform files; options for mapping Caribbean PDP initiatives; then a DRIL pilot in a new repository.
+
+**Done:** proposed headings (not applied; the author edits the document). Traced the counts of graphs 4 and 5 to the draft itself: they are not in the cited sources (OQ-90). Created `wanderdata/CaribbeanPDP` (private) with protocol draft 0.1, codebook, 236 units, stage instructions, seeds (93 technology extension and 14 cluster records for the Caribbean), validator, tests and CI (D-074).
+
+**What failed:** the earlier sessions used counts from the draft for graphs 4 and 5 without checking them against the sources; the figures and notes were labelled as unchecked (OQ-90), but they should not have been drawn before the check. The graph 1 panel labels ("Decomposition", "Structural change") were unclear; better labels proposed, not yet applied.
+
+---
+
 ## 2026-11-25 — Session 31: figures for the Caribbean productive development policy report
 
 **Prompt (user):** whether the session has the project's productivity data and discussion, especially on the Caribbean; how to fill the gaps in the report *Productive Development Policy in the Caribbean* (draft narrative, October 2026, supplied as .docx) with the repository's analysis and other sources; then, working only with data in hand, insert the figures with ECLAC-style titles and notes as document text, figures as Excel charts where simple and SVG otherwise, no PNG; the Dominican Republic, Haiti and Cuba as "other Caribbean economies"; graph 2 relative to the group average instead of EU = 100; national figures in an annex where useful.
