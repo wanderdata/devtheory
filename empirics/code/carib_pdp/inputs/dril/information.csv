@@ -1,0 +1,7 @@
+production_type,records,budget_found,budget_applicable,budget_found_pct,start_year_found,start_year_found_pct,evaluation_found,confidence_A,confidence_A_pct,confidence_C
+Resource and energy economies,78,9,62,14.5,35,44.9,1,48,61.5,7
+Tourism and services economies,134,30,108,27.8,65,48.5,1,45,33.6,33
+Mixed economies,36,13,30,43.3,22,61.1,0,22,61.1,8
+Other Caribbean economies,47,17,39,43.6,15,31.9,0,21,44.7,16
+Regional,19,8,19,42.1,16,84.2,0,10,52.6,2
+All,314,77,258,29.8,153,48.7,2,146,46.5,66

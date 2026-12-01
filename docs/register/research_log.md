@@ -4,6 +4,21 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-01 — Session 33: inventory results in the Caribbean PDP report; style revision
+
+**Prompt (user):** which analyses of the DRIL inventory to use in the report, with graphs; then, on the author's draft v3 (his own edits made without tracking), place analyses 1, 2, 3, 5 and 6 (not the executing-agency one) in the document with citations and notes; revise the writing following his edits (descriptive headings in World Bank or IDB style, claims stated and cited instead of 'ECLAC proposes', fewer signs of generated text); attribute all of the agent's comments to him; deliver a tracked Word file, a clean Word file with a few comments for the Port of Spain office, and an Excel file with the figures, one per sheet.
+
+**Done**
+- CaribbeanPDP: `scripts/summarise.py` and `data/summary/` (C-016 there), copied to `empirics/code/carib_pdp/inputs/dril/` (D-080).
+- `inventory.py`: titles, notes, specifications of graphs 9-12, table 4 and every number in the new section 5; `charts.py` gains stacked bars and a colour override (fifth categorical colour and a neutral grey from the reference palette); workbook gains sheets Graph 9-12 and Table 4; tests for the inventory tables and specs.
+- `07_revise_report.py` (run by hand on the draft): section 5 rewritten as results (5.1-5.9), table 3 replaced by the codebook as applied, a footnote on the definition of external finance, a reference entry for ECLAC (2026d), a roadmap paragraph in the introduction, cross-references to the inventory in sections 2.4, 3.3, 4.1, 4.3-4.11 and 6, about 90 tracked style edits, assessment boxes relabelled ('Policy assessment', 'Current instruments', 'Conditions for success'), comments on graphs 6-8 rewritten as requests to the Port of Spain office and two new ones (D-079). Earlier insertions are kept intact: new insertions inside them are moved out so the redline check against the draft passes.
+
+**Key results:** 314 initiatives; four fields (finance 70, technology extension 56, entrepreneurship 51, investment 40) hold more than two thirds; STI, digital and clusters with governance 28. Development banks and donors finance 26.7 percent of initiatives with a known funder (31.2 with regional bodies); all 49 tax incentives and 40 investment initiatives are domestic; by country from 4.0 percent (The Bahamas) to 62.5 (Haiti), five countries at 50 or more. 177 horizontal; agriculture 75, tourism 26; in the tourism and services economies 34 of 134 initiatives target agriculture (3.0 percent of their employment) and 14 tourism. Budget found for 29.8 percent of initiatives with a budget line, start year for 48.7 percent, evaluation or monitoring report for 2.
+
+**What failed:** the first redline check failed because the earlier tracked insertions, now attributed to the author, were edited in place; fixed by moving new insertions out of old ones. The first Table 3 used the numeric table layout (right-aligned text). The per-country donor shares first given in chat used all records as denominator (corrected, CaribbeanPDP C-016). The decision log has two entries numbered D-074 from earlier sessions; left as recorded.
+
+---
+
 ## 2026-11-30 — Session 32: STI institutions and public budgets; ministry or coordinating office (WP10)
 
 **Prompt (user):** find data and simple graphics on how much STI-related institutions weigh against public budgets in LAC countries, with a few extra-regional examples; deeper analysis; the main question is whether it is better to have a ministry dedicated to STI or an office in the executive that links the relevant institutions; do it in the repository with an app, using time series where possible. Mid-session the author redirected the main measure to the budgets of ministries and other STI-specific bodies, with R&D as background.

@@ -17,7 +17,7 @@ from lxml import etree
 HERE = Path(__file__).resolve().parents[1]
 ROOT = HERE.parents[2]
 DATA = ROOT / "empirics" / "output" / "carib_pdp" / "data"
-LOCAL = ["config", "charts", "specs", "texts"]
+LOCAL = ["config", "charts", "specs", "texts", "inventory"]
 
 
 @pytest.fixture(scope="module")
@@ -139,3 +139,33 @@ def test_report_additions_build(mods):
               "4.9_caution", "6_nuance"):
         assert p[k].strip()
     assert "graph 1" not in " ".join(str(v) for v in p.values())
+
+
+def test_inventory_tables_consistent(mods):
+    """Section 5 numbers: totals add up across the summary tables copied from CaribbeanPDP."""
+    inv = mods["inventory"]
+    fi, ff, fin, fc, st, info, tot = inv.load()
+    n = int(tot["records"])
+    assert fi["total"].sum() == ff["total"].sum() == fin["total"].sum() == fc["records"].sum() == n
+    assert int(st.set_index("production_type").loc["All", "total"]) == n
+    assert fi[inv.INSTR].sum(axis=1).equals(fi["total"])
+    known = int(tot["known_funder"])
+    assert known == n - int(tot["not_found"])
+    assert round(100 * int(tot["dfi_donor"]) / known, 1) == float(tot["donor_share_pct"])
+    num = inv.numbers()
+    assert num["top4"] / n > 2 / 3 and num["thin3"] / n < 0.1           # wording in section 5.4
+    assert num["tax_dom"] == num["i_Tax incentives"] and num["inv_dom"] == num["f_investment_fdi"]
+    five = [iso for iso in fc["iso3"] if iso != "REG" and float(fc.set_index("iso3").loc[iso, "donor_share_pct"]) >= 50]
+    assert len(five) == 5                                                 # "in five countries half or more"
+
+
+def test_inventory_specs(mods):
+    inv = mods["inventory"]
+    s = inv.specs()
+    for key in ("graph10a", "graph10b"):
+        tot = np.array(list(s[key].series.values())).sum(axis=0)
+        assert np.allclose(tot, 100, atol=0.2)
+    g11 = np.array(list(s["graph11"].series.values()))
+    assert ((g11 > 0).sum(axis=0) <= 1).all()                             # one production type per country
+    xml, _ = mods["charts"].word_chart_parts(s["graph9"])
+    assert b"<c:grouping val=\"stacked\"/>" in xml and b'val="-' not in xml
