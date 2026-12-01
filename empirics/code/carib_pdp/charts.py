@@ -14,7 +14,8 @@ from dataclasses import dataclass, field
 
 from lxml import etree
 
-COLOURS = ["#257DE0", "#F47230", "#00B894", "#F2A600"]   # fixed categorical order
+COLOURS = ["#257DE0", "#F47230", "#00B894", "#F2A600", "#EE7FAC"]   # fixed categorical order
+NEUTRAL = "#BDBDBD"   # for "not found" or residual categories
 INK, MUTED, GRID = "#191919", "#666666", "#D9D9D9"
 FONT, SIZE = "Calibri", 8
 
@@ -36,6 +37,8 @@ class Spec:
     width_in: float = 6.5
     height_in: float = 3.2
     gap: int = 60
+    stacked: str | None = None    # None, "stacked" or "percent"
+    colours: list | None = None   # override of the categorical order
     notes: list = field(default_factory=list)
 
 
@@ -53,7 +56,9 @@ def add_to_workbook(wb, ws, spec, first_row, first_col, anchor):
         ws.write(first_row + 1 + i, first_col, c, body)
         for j, vals in enumerate(spec.series.values()):
             ws.write_number(first_row + 1 + i, first_col + 1 + j, float(vals[i]), num)
-    chart = wb.add_chart({"type": "bar"})
+    chart = wb.add_chart({"type": "bar"} if not spec.stacked else
+                         {"type": "bar", "subtype": "stacked" if spec.stacked == "stacked" else "percent_stacked"})
+    cols = spec.colours or COLOURS
     n = len(spec.categories)
     sheet = ws.get_name()
     for j, name in enumerate(spec.series):
@@ -61,7 +66,8 @@ def add_to_workbook(wb, ws, spec, first_row, first_col, anchor):
         s = {"name": [sheet, first_row, col],
              "categories": [sheet, first_row + 1, first_col, first_row + n, first_col],
              "values": [sheet, first_row + 1, col, first_row + n, col],
-             "fill": {"color": COLOURS[j]}, "border": {"none": True}, "gap": spec.gap, "overlap": -5}
+             "fill": {"color": cols[j]}, "border": {"none": True}, "gap": spec.gap,
+             "overlap": 100 if spec.stacked else -5}
         if spec.data_labels:
             s["data_labels"] = {"value": True, "num_format": spec.number_format,
                                 "font": {"name": FONT, "size": SIZE, "color": INK}}
@@ -151,17 +157,20 @@ def word_chart_parts(spec):
         data.add_series(name, [float(v) for v in vals])
     prs = Presentation()
     slide = prs.slides.add_slide(prs.slide_layouts[6])
-    gf = slide.shapes.add_chart(XL_CHART_TYPE.BAR_CLUSTERED, 0, 0, Inches(spec.width_in), Inches(spec.height_in), data)
+    kind = {None: XL_CHART_TYPE.BAR_CLUSTERED, "stacked": XL_CHART_TYPE.BAR_STACKED,
+            "percent": XL_CHART_TYPE.BAR_STACKED_100}[spec.stacked]
+    gf = slide.shapes.add_chart(kind, 0, 0, Inches(spec.width_in), Inches(spec.height_in), data)
     ch = gf.chart
     ch.font.name, ch.font.size = FONT, Pt(SIZE)
     ch.font.color.rgb = _rgb(INK)
     ch.has_title = False
     plot = ch.plots[0]
-    plot.gap_width, plot.overlap = spec.gap, -5
+    plot.gap_width, plot.overlap = spec.gap, (100 if spec.stacked else -5)
+    cols = spec.colours or COLOURS
     plot.vary_by_categories = False
     for j, s in enumerate(plot.series):
         s.format.fill.solid()
-        s.format.fill.fore_color.rgb = _rgb(COLOURS[j])
+        s.format.fill.fore_color.rgb = _rgb(cols[j])
         s.format.line.fill.background()
         s.invert_if_negative = False
     if spec.data_labels:
