@@ -198,7 +198,7 @@ def texts():
                                 f"secondary sources only (grade C, {n['confidence_C']} records). A published "
                                 f"evaluation or monitoring report was found for {n['evaluation_found']} of the "
                                 f"{n['records']} initiatives.")]),
-        "table4": dict(label="Table 4", title=f"{SCOPE}: productive development initiatives by target sector and "
+        "table4": dict(label="Table 5", title=f"{SCOPE}: productive development initiatives by target sector and "
                        f"production type, {PERIOD}", unit="(Number of initiatives)", source=SOURCE,
                        notes=[("Note", "Horizontal: open to firms in all or most sectors. No initiative targets "
                                "construction, trade, or transport and communications as a sector. Regional bodies: "
