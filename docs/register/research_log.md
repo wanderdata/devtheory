@@ -4,6 +4,18 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-01 — Session 34: anticipated review and fourth revision of the Caribbean PDP report
+
+**Prompt (user):** comments a reviewer with Marco Llinás's agenda would make; then a prioritized list of changes, with the author's guidance (subsidiarity in economist's terms; 'fiscally light' only, defined; the inventory confirming small, unlinked, unevaluated efforts, with breadth of scope and examples; candidate sectors in depth; a note on the method and validation by governments; no firm-level analysis for now); then implement them as the author.
+
+**Done:** `08_revise_report.py` applies the changes to Draft 4 as tracked edits (D-081): summary; institutional paragraph in 2.4; subsidiarity in the Figure 1 note, 2.2, 4.3 and table 1; fiscally light defined in 4.1; regional cluster programme and candidate driving sectors (table 3) in 4.4; internationalization through the CSME, the EPA and the Latin American agreements in 4.10; fragmentation measure and breadth of scope in 2.4, 5.4 and the conclusion; method footnote and government review in 5.3 and 5.9; new section 6 (six recommendations, table 6); conclusion renumbered 7; 'Draft narrative' removed; Oates (1972) added to the references. The workbook's inventory table becomes Table 5. The whole chain (v3 to Draft 4 to Draft 5) reruns from the author's v3 and passes the redline check.
+
+**Key results:** the 294 initiatives run by national and regional bodies belong to 164 bodies, of which 101 run one initiative and 136 run one or two.
+
+**What failed:** the first footnote anchor in 5.3 was split across runs by the earlier tracked edit; the reference is now placed at the end of the paragraph. Oates (1972) is cited from memory.
+
+---
+
 ## 2026-12-01 — Session 33: inventory results in the Caribbean PDP report; style revision
 
 **Prompt (user):** which analyses of the DRIL inventory to use in the report, with graphs; then, on the author's draft v3 (his own edits made without tracking), place analyses 1, 2, 3, 5 and 6 (not the executing-agency one) in the document with citations and notes; revise the writing following his edits (descriptive headings in World Bank or IDB style, claims stated and cited instead of 'ECLAC proposes', fewer signs of generated text); attribute all of the agent's comments to him; deliver a tracked Word file, a clean Word file with a few comments for the Port of Spain office, and an Excel file with the figures, one per sheet.
