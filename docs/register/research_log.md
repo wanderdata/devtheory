@@ -4,6 +4,18 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-02 — Session 35: audit of one productivity figure in the Caribbean PDP report
+
+**Prompt (user):** pick a random figure from the paper, preferably the productivity section, and check it rigorously.
+
+**Done:** drew one of seven section 3 figures at random (seed 20261202): 'reallocation added between −0.01 and 0.29 percentage points a year in the four pooled groups, 2000–2019, chained prices'. Recomputed the McMillan-Rodrik terms with independent code from the processed panel; checked panel cells against the raw UN AMA files (Saint Lucia and The Bahamas, 2000 and 2019, other activities and MIU, current and constant prices) and against the ILOSTAT modelled employment file (Saint Lucia 2000, all sections, ISIC4 to seven-sector mapping); checked coverage (balanced, 2000–2019, all sectors); compared price bases; decomposed the tourism-group structural term by sector and compared modelled with survey employment for The Bahamas, Saint Lucia and Barbados.
+
+**Key results:** the figure reproduces exactly (−0.0073 resource and energy; 0.2908 tourism and services; 0.2461 mixed; 0.1870 other Caribbean). Raw cells and the sector mapping match. The sign is robust to the price base (tourism group 0.24 final, 0.26 initial prices). Every 2000–2019 employment series in the tourism group is an ILO modelled estimate (source XA); with survey employment the structural term is similar (Saint Lucia 0.63 against 0.56; The Bahamas 0.12 against 0.15, initial prices, survey end years) but the within term changes substantially (Saint Lucia −0.37 against −0.82) because employment levels differ. The whole tourism-group structural gain comes from other services (+0.39 pp; all other sectors net −0.10), whose value added per worker includes imputed rents of owner-occupied dwellings and public administration; its relative productivity fell from 1.38 to 1.19 while its employment share rose from 35.8 to 41.6 percent. The Bahamas weighs 59–65 percent of the group's value added; three of four countries have a positive structural term of their own.
+
+**What failed:** nothing; the caveats are recorded as OQ-96.
+
+---
+
 ## 2026-12-01 — Session 34: anticipated review and fourth revision of the Caribbean PDP report
 
 **Prompt (user):** comments a reviewer with Marco Llinás's agenda would make; then a prioritized list of changes, with the author's guidance (subsidiarity in economist's terms; 'fiscally light' only, defined; the inventory confirming small, unlinked, unevaluated efforts, with breadth of scope and examples; candidate sectors in depth; a note on the method and validation by governments; no firm-level analysis for now); then implement them as the author.
