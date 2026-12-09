@@ -2,7 +2,8 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from carib_lib import (FUNDER_COLOURS, FUNDERS, INSTR_COLOURS, INSTRUMENTS, bars_by_type, base_layout, footer,
-                       headline, load, profile, show, stacked_h, table)
+                       headline, load, profile, show, stacked_h, table, treemap)
+from carib_lib import C_CONTEXT, CATEGORICAL
 
 h = headline()
 st.title("Sources of finance")
@@ -60,6 +61,17 @@ fig = stacked_h(li, "cat", INSTRUMENTS, INSTR_COLOURS, "number of initiatives")
 show(fig, li.drop(columns="cat"),
      caption="Initiatives whose main funder is a development bank or donor, by lender group (the group of the first "
              "funder named) and main instrument.", key="fin_lender")
+st.markdown(
+    "The treemap shows the same initiatives by lender group and country. Area is the number of initiatives; the five "
+    "largest groups have their own colour and the others are grey. Click a group to see its countries.")
+lc = load("tm_lender_country")
+big = list(lc.groupby("lender_group")["initiatives"].sum().sort_values(ascending=False).index[:5])
+col = {g: CATEGORICAL[i] for i, g in enumerate(big)}
+fig = treemap(lc, ["lender_group", "country"], "initiatives", colour_of=lambda path: col.get(path[0], C_CONTEXT),
+              height=520)
+show(fig, lc.rename(columns={"lender_group": "lender group"}),
+     caption="Initiatives whose main funder is a development bank or donor, by lender group and country.",
+     key="fin_treemap")
 st.markdown(
     "Concentration of external finance by country: the number of lender groups that finance initiatives in each "
     "country, and the share of donor-financed initiatives held by the largest group. With few donor-financed "

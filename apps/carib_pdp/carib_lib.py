@@ -90,6 +90,57 @@ def table(df):
     st.dataframe(df, hide_index=True, width="stretch", height=35 * (len(df) + 1) + 3)
 
 
+SEQ = [[0, "#eaf1fb"], [1, "#174f96"]]          # single-hue sequential scale (blue), light = low
+
+
+def register_enabled():
+    """The initiative explorer is shown only when the author enables it (until governments have reviewed their
+    records): environment variable CARIB_PDP_REGISTER=1 or `show_register = true` in Streamlit secrets."""
+    import os
+    if os.environ.get("CARIB_PDP_REGISTER", "").lower() in ("1", "true", "yes"):
+        return True
+    try:
+        return bool(st.secrets.get("show_register", False))
+    except Exception:
+        return False
+
+
+def treemap(df, levels, value, colour=None, colour_of=None, hover_extra="", height=560, colourbar=None):
+    """Treemap from a long table: `levels` from outer to inner, area = `value`.
+    Colour either continuous (`colour` = (numerator, denominator) columns; each node shows 100 * num / den over
+    its leaves) or by a function of the node's path (`colour_of`)."""
+    ids, labels, parents, values, colours, texts = [], [], [], [], [], []
+    for depth in range(len(levels)):
+        keys = levels[:depth + 1]
+        g = df.groupby(keys, as_index=False).agg(v=(value, "sum"))
+        if colour:
+            nd = df.groupby(keys, as_index=False)[list(colour)].sum()
+            g["c"] = (100 * nd[colour[0]] / nd[colour[1]].where(nd[colour[1]] > 0)).round(1).fillna(0)
+        for _, r in g.iterrows():
+            path = [str(r[k]) for k in keys]
+            ids.append("/".join(path))
+            labels.append(path[-1])
+            parents.append("/".join(path[:-1]))
+            values.append(int(r["v"]))
+            colours.append(r["c"] if colour else colour_of(path))
+            texts.append(f"{int(r['v'])}" + (f" · {r['c']:.0f}%" if colour else ""))
+    fig = go.Figure(go.Treemap(ids=ids, labels=labels, parents=parents, values=values, branchvalues="total",
+                               text=texts, textinfo="label+text", maxdepth=len(levels) + 1,
+                               hovertemplate="%{id}<br>%{value} initiatives" + hover_extra + "<extra></extra>",
+                               marker=dict(colors=colours, colorscale=SEQ if colour else None, cmin=0, cmax=100,
+                                           showscale=bool(colour),
+                                           colorbar=dict(title=colourbar, ticksuffix="%") if colour else None,
+                                           line=dict(color="#fbfbf9", width=2)),
+                               pathbar=dict(visible=True), tiling=dict(pad=2), root_color="rgba(0,0,0,0)"))
+    fig.update_layout(height=height, margin=dict(l=0, r=0, t=30, b=0), paper_bgcolor="rgba(0,0,0,0)")
+    return fig
+
+
+def esc(text):
+    """Record text for st.markdown/st.caption: dollar signs would otherwise be read as LaTeX."""
+    return str(text).replace("$", "\\$")
+
+
 def footer():
     credit("Source: Economic Commission for Latin America and the Caribbean (ECLAC), Inventory of productive "
            "development policy initiatives in the Caribbean (DRIL pilot, protocol version 1.0), December 2026, "

@@ -1,0 +1,165 @@
+production_type,country,entity_id,entity_name,initiatives
+Mixed economies,Belize,BLZ-R02,Belize Trade and Investment Development Service (BELTRAIDE) - Belize INVEST,1
+Mixed economies,Belize,BLZ-R04,BELTRAIDE - Small Business Development Centre Belize (SBDCBelize),1
+Mixed economies,Belize,BLZ-R05,Development Finance Corporation (DFC),2
+Mixed economies,Belize,BLZ-R06,"Ministry of Agriculture, Food Security and New Growth Industries",3
+Mixed economies,Belize,BLZ-R06b,Belize Social Investment Fund (BSIF),1
+Mixed economies,Belize,BLZ-R07b,Belize Tourism Board (BTB),2
+Mixed economies,Belize,BLZ-R10,Investment Policy and Compliance Unit,1
+Mixed economies,Jamaica,JAM-R01,"Ministry of Industry, Investment and Commerce (MIIC)",1
+Mixed economies,Jamaica,JAM-R02,Jamaica Promotions Corporation (JAMPRO),1
+Mixed economies,Jamaica,JAM-R04,Jamaica Business Development Corporation (JBDC),1
+Mixed economies,Jamaica,JAM-R04b,Jamaica Social Investment Fund (JSIF),1
+Mixed economies,Jamaica,JAM-R05a,Development Bank of Jamaica (DBJ),5
+Mixed economies,Jamaica,JAM-R05b,National Export-Import Bank of Jamaica (EXIM Bank),1
+Mixed economies,Jamaica,JAM-R06,"Ministry of Agriculture, Fisheries and Mining",3
+Mixed economies,Jamaica,JAM-R07b,Tourism Enhancement Fund (TEF) and its Tourism Linkages Network,2
+Mixed economies,Jamaica,JAM-R08a,Scientific Research Council (SRC),1
+Mixed economies,Jamaica,JAM-R10,Ministry of Finance and the Public Service,3
+Mixed economies,Jamaica,JAM-R10b,Jamaica Special Economic Zone Authority (JSEZA),1
+Mixed economies,Jamaica,JAM-R11,Bureau of Standards Jamaica (BSJ),1
+Mixed economies,Jamaica,JAM-R13,HEART/NSTA Trust,1
+Other Caribbean economies,Cuba,CUB-R05,Banco Popular de Ahorro (BPA),2
+Other Caribbean economies,Cuba,CUB-R06,Ministerio de la Agricultura y Alimentación,2
+Other Caribbean economies,Cuba,CUB-R10a,Zona Especial de Desarrollo Mariel (ZED Mariel) Office,1
+Other Caribbean economies,Dominican Republic,DOM-R01,"Ministerio de Industria, Comercio y Mipymes (MICM)",5
+Other Caribbean economies,Dominican Republic,DOM-R02,Centro de Exportación e Inversión de la República Dominicana (ProDominicana),1
+Other Caribbean economies,Dominican Republic,DOM-R04a,"Consejo Nacional de Promoción y Apoyo a la Micro, Pequeña y Mediana Empresa (Promipyme)",1
+Other Caribbean economies,Dominican Republic,DOM-R04b,Centro de Desarrollo y Competitividad Industrial (Proindustria),4
+Other Caribbean economies,Dominican Republic,DOM-R05b,Banco Agrícola de la República Dominicana,3
+Other Caribbean economies,Dominican Republic,DOM-R06,Ministerio de Agricultura (MA),6
+Other Caribbean economies,Dominican Republic,DOM-R07,Ministerio de Turismo (MITUR),1
+Other Caribbean economies,Dominican Republic,DOM-R08,"Ministerio de Educación Superior, Ciencia y Tecnología (MESCyT)",1
+Other Caribbean economies,Dominican Republic,DOM-R10a,Consejo Nacional de Zonas Francas de Exportación (CNZFE),1
+Other Caribbean economies,Dominican Republic,DOM-R10b,Dirección General de Impuestos Internos (DGII),1
+Other Caribbean economies,Dominican Republic,DOM-R11,Instituto Dominicano para la Calidad (INDOCAL),1
+Other Caribbean economies,Dominican Republic,DOM-R12,Ministerio de Energía y Minas (MEM),1
+Other Caribbean economies,Dominican Republic,DOM-R13,Instituto Nacional de Formación Técnico Profesional (INFOTEP),1
+Other Caribbean economies,Haiti,HTI-R01,Ministère du Commerce et de l'Industrie (MCI),2
+Other Caribbean economies,Haiti,HTI-R04,"Business Support Centre (northern Haiti), Ministère de l'Économie et des Finances with ILO",1
+Other Caribbean economies,Haiti,HTI-R05b,"Banque de la République d'Haïti (BRH), Booster PME programme",1
+Other Caribbean economies,Haiti,HTI-R06,"Ministère de l'Agriculture, des Ressources Naturelles et du Développement Rural (MARNDR)",2
+Other Caribbean economies,Haiti,HTI-R10a,Ministère de l'Économie et des Finances (MEF),1
+Regional bodies,Regional bodies,REG-01,CARICOM Secretariat,1
+Regional bodies,Regional bodies,REG-02,OECS Commission,1
+Regional bodies,Regional bodies,REG-03,Caribbean Development Bank (CDB),3
+Regional bodies,Regional bodies,REG-04,Caribbean Export Development Agency,3
+Regional bodies,Regional bodies,REG-05,Compete Caribbean Partnership Facility (CCPF) and Compete Caribbean+ (CC+),1
+Regional bodies,Regional bodies,REG-06,CARICOM Regional Organisation for Standards and Quality (CROSQ),1
+Regional bodies,Regional bodies,REG-08,Caribbean Tourism Organization (CTO),1
+Regional bodies,Regional bodies,REG-10,Caribbean Centre for Renewable Energy and Energy Efficiency (CCREEE),1
+Regional bodies,Regional bodies,REG-11,CARICOM Development Fund (CDF),1
+Regional bodies,Regional bodies,REG-12,Eastern Caribbean Central Bank (ECCB) and Eastern Caribbean Partial Credit Guarantee Corporation (ECPCGC),1
+Resource and energy economies,Guyana,GUY-R02,Guyana Office for Investment (GO-Invest),1
+Resource and energy economies,Guyana,GUY-R04a,Small Business Bureau (SBB),4
+Resource and energy economies,Guyana,GUY-R04b,Ministry of Local Government and Regional Development (Regional Economic Transformation Programme),1
+Resource and energy economies,Guyana,GUY-R05,Guyana Development Bank,1
+Resource and energy economies,Guyana,GUY-R06a,Ministry of Agriculture,2
+Resource and energy economies,Guyana,GUY-R06b,National Agricultural Research and Extension Institute (NAREI),1
+Resource and energy economies,Guyana,GUY-R07b,Guyana Tourism Authority (GTA),2
+Resource and energy economies,Guyana,GUY-R10b,Ministry of Finance,2
+Resource and energy economies,Guyana,GUY-R11,Guyana National Bureau of Standards (GNBS),2
+Resource and energy economies,Guyana,GUY-R12,Guyana Energy Agency (GEA),1
+Resource and energy economies,Guyana,GUY-R12b,Ministry of Natural Resources (Local Content Secretariat),1
+Resource and energy economies,Guyana,GUY-R13a,Board of Industrial Training (BIT),1
+Resource and energy economies,Suriname,SUR-R01,"Ministerie van Economische Zaken, Ondernemerschap en Technologische Innovatie (EZOTI)",1
+Resource and energy economies,Suriname,SUR-R02,Suriname Investment and Trade Agency (SITA),2
+Resource and energy economies,Suriname,SUR-R04b,Ministerie van Jeugdontwikkeling en Sport (Ministry of Youth Development and Sports),1
+Resource and energy economies,Suriname,SUR-R05a,Nationale Ontwikkelingsbank van Suriname N.V. (NOB),2
+Resource and energy economies,Suriname,SUR-R05b,Stichting Garantiefonds voor Bedrijfskredieten,1
+Resource and energy economies,Suriname,SUR-R06a,"Ministerie van Landbouw, Veeteelt en Visserij (LVV)",3
+Resource and energy economies,Suriname,SUR-R10a,Ministerie van Financiën en Planning,1
+Resource and energy economies,Suriname,SUR-R11,Surinaams Standaarden Bureau (SSB),1
+Resource and energy economies,Suriname,SUR-R13a,Stichting Arbeidsmobilisatie en Ontwikkeling (SAO),1
+Resource and energy economies,Suriname,SUR-R13b,Stichting Suriname Hospitality and Tourism Training Centre (SHTTC),2
+Resource and energy economies,Trinidad and Tobago,TTO-R01,"Ministry of Trade, Investment and Tourism (MTTI)",9
+Resource and energy economies,Trinidad and Tobago,TTO-R02,Trinidad and Tobago Trade and Investment Promotion Agency Limited (Global Trinidad and Tobago),1
+Resource and energy economies,Trinidad and Tobago,TTO-R04,National Entrepreneurship Development Company Limited (NEDCO),3
+Resource and energy economies,Trinidad and Tobago,TTO-R05a,Agricultural Development Bank of Trinidad and Tobago (ADB),1
+Resource and energy economies,Trinidad and Tobago,TTO-R05b,Export-Import Bank of Trinidad and Tobago (Eximbank),2
+Resource and energy economies,Trinidad and Tobago,TTO-R05c,Development Finance Limited (DFL),1
+Resource and energy economies,Trinidad and Tobago,TTO-R06,"Ministry of Agriculture, Lands and Fisheries",6
+Resource and energy economies,Trinidad and Tobago,TTO-R07b,Tourism Trinidad Limited (TTL),2
+Resource and energy economies,Trinidad and Tobago,TTO-R08b,Caribbean Industrial Research Institute (CARIRI),3
+Resource and energy economies,Trinidad and Tobago,TTO-R09,Ministry of Public Administration and Artificial Intelligence (MPAAI),1
+Resource and energy economies,Trinidad and Tobago,TTO-R10a,"Board of Inland Revenue, Ministry of Finance",7
+Resource and energy economies,Trinidad and Tobago,TTO-R11,Trinidad and Tobago Bureau of Standards (TTBS),1
+Resource and energy economies,Trinidad and Tobago,TTO-R12,Ministry of Energy and Energy Industries (MEEI),2
+Resource and energy economies,Trinidad and Tobago,TTO-R13,National Training Agency (NTA),1
+Resource and energy economies,Trinidad and Tobago,TTO-R14,"Tobago House of Assembly, Division of Finance, Trade and the Economy (Business Development Unit)",2
+Tourism and services economies,Antigua and Barbuda,ATG-R02,Antigua and Barbuda Investment Authority (ABIA),1
+Tourism and services economies,Antigua and Barbuda,ATG-R04a,"Antigua and Barbuda Investment Authority, Enterprise Development Department",2
+Tourism and services economies,Antigua and Barbuda,ATG-R04b,Prime Minister's Entrepreneurial Development Programme (EDP),2
+Tourism and services economies,Antigua and Barbuda,ATG-R06,"Ministry of Agriculture, Lands and the Blue Economy",2
+Tourism and services economies,Antigua and Barbuda,ATG-R07,"Ministry of Tourism, Civil Aviation, Transportation and Investment",1
+Tourism and services economies,Antigua and Barbuda,ATG-R11,Antigua and Barbuda Bureau of Standards (ABBS),1
+Tourism and services economies,Antigua and Barbuda,ATG-R12b,Department of Environment,1
+Tourism and services economies,Antigua and Barbuda,ATG-R13,Antigua and Barbuda National Training Agency,1
+Tourism and services economies,Barbados,BRB-R02,Invest Barbados (Barbados International Business Promotion Corporation),1
+Tourism and services economies,Barbados,BRB-R03,"Export Barbados (Barbados Investment and Development Corporation, BIDC)",2
+Tourism and services economies,Barbados,BRB-R04,Small Business Development Unit,1
+Tourism and services economies,Barbados,BRB-R05a,Enterprise Growth Fund Limited (EGFL),1
+Tourism and services economies,Barbados,BRB-R05b,Barbados Agency for Micro-Enterprise Development Ltd (FundAccess),1
+Tourism and services economies,Barbados,BRB-R05c,Barbados Trust Fund Limited,2
+Tourism and services economies,Barbados,BRB-R05d,Central Bank of Barbados (credit guarantee and credit funds),1
+Tourism and services economies,Barbados,BRB-R06,Ministry of Agriculture and Food and Nutritional Security,5
+Tourism and services economies,Barbados,BRB-R07a,Ministry of Tourism and International Transport,2
+Tourism and services economies,Barbados,BRB-R08,"Ministry of Innovation, Industry, Science and Technology (MIST)",2
+Tourism and services economies,Barbados,BRB-R10a,"Ministry of Finance, Economic Affairs and Investment",1
+Tourism and services economies,Barbados,BRB-R11,Barbados National Standards Institution (BNSI),1
+Tourism and services economies,Barbados,BRB-R12,"Ministry of Energy, Business Development and Consumer Affairs (energy division)",2
+Tourism and services economies,Barbados,BRB-R13,Technical and Vocational Education and Training (TVET) Council,1
+Tourism and services economies,Dominica,DMA-R02,Invest Dominica Authority (IDA),1
+Tourism and services economies,Dominica,DMA-R03,Dominica Export Import Agency (DEXIA),1
+Tourism and services economies,Dominica,DMA-R04b,Small Business Support Unit (SBSU),1
+Tourism and services economies,Dominica,DMA-R04c,Dominica Youth Business Trust (DYBT),1
+Tourism and services economies,Dominica,DMA-R05,Dominica Agricultural Industrial and Development Bank (AID Bank),1
+Tourism and services economies,Dominica,DMA-R06,"Ministry for Agriculture, Fisheries, Blue and Green Economy",4
+Tourism and services economies,Dominica,DMA-R10a,Invest Dominica Authority (IDA),1
+Tourism and services economies,Dominica,DMA-R11,Dominica Bureau of Standards (DBOS),1
+Tourism and services economies,Grenada,GRD-R02,Grenada Investment Development Corporation (GIDC),2
+Tourism and services economies,Grenada,GRD-R04,GIDC Business Development Centre (BDC),3
+Tourism and services economies,Grenada,GRD-R05,Grenada Development Bank (GDB),6
+Tourism and services economies,Grenada,GRD-R06,"Ministry of Economic Development, Planning, Agriculture and Lands, Forestry, Blue Economy, Marine Resources and Cooperatives",3
+Tourism and services economies,Grenada,GRD-R09b,Division of ICT,1
+Tourism and services economies,Grenada,GRD-R11,Grenada Bureau of Standards (GDBS),1
+Tourism and services economies,Grenada,GRD-R12,"Ministry of Climate Resilience, the Environment and Renewable Energy",1
+Tourism and services economies,Grenada,GRD-R12b,Public Utilities Regulatory Commission (PURC),1
+Tourism and services economies,Grenada,GRD-R13,Grenada National Training Agency (GNTA),1
+Tourism and services economies,Saint Kitts and Nevis,KNA-R02a,St. Kitts Investment Promotion Agency (SKIPA / Invest St. Kitts),2
+Tourism and services economies,Saint Kitts and Nevis,KNA-R04a,"Ministry of Small Business, Entrepreneurship, Cooperatives and the Creative Economy (Small Business Development Centre)",2
+Tourism and services economies,Saint Kitts and Nevis,KNA-R04b,Citizenship by Investment Unit (CIU) Micro and Small Business Grant Programme,1
+Tourism and services economies,Saint Kitts and Nevis,KNA-R05,Development Bank of St. Kitts and Nevis (DBSKN),1
+Tourism and services economies,Saint Kitts and Nevis,KNA-R06,"Ministry of Agriculture, Fisheries and Marine Resources (Department of Agriculture)",4
+Tourism and services economies,Saint Kitts and Nevis,KNA-R11,St. Kitts and Nevis Bureau of Standards (SKNBS),1
+Tourism and services economies,Saint Kitts and Nevis,KNA-R12a,"Ministry of Public Infrastructure, Energy and Utilities",1
+Tourism and services economies,Saint Kitts and Nevis,KNA-R14,Nevis Island Administration (NIA),2
+Tourism and services economies,Saint Lucia,LCA-R03,Export Saint Lucia,1
+Tourism and services economies,Saint Lucia,LCA-R04,Small Enterprise Development Unit (SEDU) / Small Business Development Centre (SBDC),2
+Tourism and services economies,Saint Lucia,LCA-R04b,Youth Economy Agency (YEA),1
+Tourism and services economies,Saint Lucia,LCA-R05,Saint Lucia Development Bank (SLDB),1
+Tourism and services economies,Saint Lucia,LCA-R06,"Ministry of Agriculture, Fisheries, Food Security and Climate Change",4
+Tourism and services economies,Saint Lucia,LCA-R07a,"Ministry of Tourism, Commerce, Investment, Creative Industries, Culture and Heritage",1
+Tourism and services economies,Saint Lucia,LCA-R10a,Department of Commerce (Fiscal Incentives Act),2
+Tourism and services economies,Saint Lucia,LCA-R13b,Saint Lucia Council for Technical and Vocational Education and Training (SLCTVET),1
+Tourism and services economies,Saint Vincent and the Grenadines,VCT-R02,Invest SVG,1
+Tourism and services economies,Saint Vincent and the Grenadines,VCT-R04,Centre for Enterprise Development Inc. (CED),1
+Tourism and services economies,Saint Vincent and the Grenadines,VCT-R06a,"Ministry of Agriculture, Forestry and Rural Transformation",6
+Tourism and services economies,Saint Vincent and the Grenadines,VCT-R07a,Ministry of Tourism and Maritime Affairs,1
+Tourism and services economies,Saint Vincent and the Grenadines,VCT-R07b,St. Vincent and the Grenadines Tourism Authority (SVGTA),1
+Tourism and services economies,Saint Vincent and the Grenadines,VCT-R08b,National Centre for Technological Innovation (NCTI),1
+Tourism and services economies,Saint Vincent and the Grenadines,VCT-R10a,"Ministry of Finance, Economic Planning and Private Sector Development",1
+Tourism and services economies,Saint Vincent and the Grenadines,VCT-R11,St. Vincent and the Grenadines Bureau of Standards (SVGBS),1
+Tourism and services economies,Saint Vincent and the Grenadines,VCT-R13,Sector Skills Development Agency (SSDA),1
+Tourism and services economies,The Bahamas,BHS-R02,"Bahamas Investment Authority (Bahamas Invest), Office of the Prime Minister",2
+Tourism and services economies,The Bahamas,BHS-R03,Bahamas Trade Commission,2
+Tourism and services economies,The Bahamas,BHS-R04a,Access Accelerator Small Business Development Centre (SBDC),9
+Tourism and services economies,The Bahamas,BHS-R04b,Bahamas Agricultural and Industrial Corporation (BAIC),1
+Tourism and services economies,The Bahamas,BHS-R05,Bahamas Development Bank (BDB),3
+Tourism and services economies,The Bahamas,BHS-R06a,Ministry of Agriculture and Marine Resources,1
+Tourism and services economies,The Bahamas,BHS-R06b,Bahamas Agriculture and Marine Science Institute (BAMSI),2
+Tourism and services economies,The Bahamas,BHS-R10a,"Ministry of Finance (Customs Department, Department of Inland Revenue)",3
+Tourism and services economies,The Bahamas,BHS-R11,Bahamas Bureau of Standards and Quality (BBSQ),1
+Tourism and services economies,The Bahamas,BHS-R12,"Ministry of Energy, Utilities and Aviation",1
+Tourism and services economies,The Bahamas,BHS-R12b,"Office of the Prime Minister, National Emissions Registry (NER)",1
+Tourism and services economies,The Bahamas,BHS-R13b,National Training Agency,1

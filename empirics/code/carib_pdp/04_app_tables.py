@@ -13,6 +13,8 @@ initiatives. Shares of external finance use initiatives with a known main funder
     lender_instrument.csv, country_lender.csv  initiatives financed by development banks and donors, by
                               lender group (CaribbeanPDP C-020)
     budget_usd_bands.csv, budget_by_funder.csv  budget information (preliminary)
+    register.csv              one row per initiative (CaribbeanPDP C-021), shown in the app only when enabled
+    tm_field_instrument.csv, tm_lender_country.csv, tm_bodies.csv  data of the treemaps
     field_instrument.csv, funder_by_field.csv, funder_by_instrument.csv, sector_by_type.csv,
     information.csv           the report's graphs 9 to 12 and table 5, unchanged
 """
@@ -82,6 +84,33 @@ def mix_vs_employment():
     return pd.DataFrame(rows)
 
 
+SECTOR_SHORT = {"horizontal": "Horizontal", "AGR": "Agriculture, forestry and fishing", "MIU": "Mining and utilities",
+                "MAN": "Manufacturing", "CON": "Construction", "TOUR": "Tourism", "TRH": "Trade, restaurants and hotels",
+                "TSC": "Transport, storage and communications", "OTH": "Other services"}
+
+
+def register(names):
+    r = pd.read_csv(D / "register.csv", keep_default_na=False, dtype=str)
+    r["field_label"] = r["field"].map(FIELD_LABEL)
+    r["sector_label"] = r["sector"].map(SECTOR_SHORT)
+    r["production_type"] = r["iso3"].map(names["production_type"])
+    r["country"] = r["iso3"].map(names["name"])
+    return r
+
+
+def treemaps(r):
+    k = r.assign(known=r["main_funder"] != "NF", donor=r["main_funder"] == "dfi_donor")
+    fi = k.groupby(["field_label", "instrument_group"], as_index=False).agg(
+        initiatives=("record_id", "size"), donor=("donor", "sum"), known=("known", "sum"))
+    fi["donor_share_pct"] = (100 * fi["donor"] / fi["known"]).round(1)
+    lc = (r[r["main_funder"] == "dfi_donor"].groupby(["lender_group", "country"], as_index=False)
+          .agg(initiatives=("record_id", "size")))
+    own = r[~r["entity_id"].str.startswith("DON-")]
+    bo = own.groupby(["production_type", "country", "entity_id", "entity_name"], as_index=False).agg(
+        initiatives=("record_id", "size"))
+    return fi, lc, bo
+
+
 def main():
     APP.mkdir(parents=True, exist_ok=True)
     n = INV.numbers()
@@ -102,6 +131,10 @@ def main():
         APP / "instrument_funder_by_country.csv", index=False)
     pd.read_csv(D / "country_lender.csv").join(names, on="iso3").to_csv(APP / "country_lender.csv", index=False)
     mix_vs_employment().to_csv(APP / "mix_vs_employment.csv", index=False)
+    reg = register(names)
+    reg.to_csv(APP / "register.csv", index=False)
+    for name, t in zip(("tm_field_instrument", "tm_lender_country", "tm_bodies"), treemaps(reg)):
+        t.to_csv(APP / f"{name}.csv", index=False)
     for f in ("lender_instrument", "budget_usd_bands", "budget_by_funder", "funder_by_instrument", "sector_by_type",
               "information", "level"):
         shutil.copyfile(D / f"{f}.csv", APP / f"{f}.csv")
