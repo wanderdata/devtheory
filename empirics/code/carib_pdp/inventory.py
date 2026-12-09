@@ -127,6 +127,9 @@ def numbers():
     n["fin_credit"] = int(fi.loc["finance", "Credit, guarantees and equity"])
     n["ext_ta"] = int(fi.loc["tech_extension", "Technical assistance and training"])
     n["inv_tax"] = int(fi.loc["investment_fdi", "Tax incentives"])
+    n["tax_sti"] = int(fi.loc["sti", "Tax incentives"])                  # tax regimes whose main field is STI
+    n["tax_fields"] = int((fi["Tax incentives"] > 0).sum())             # fields with at least one tax regime
+    n["fields"] = len(fi)
     n["tax_dom"] = int(fin.loc["Tax incentives", "Domestic public budget"])
     n["inv_dom"] = int(ff.loc["investment_fdi", "Domestic public budget"])
     n["grant_donor"] = int(fin.loc["Grants and subsidies", "Development bank or donor"])

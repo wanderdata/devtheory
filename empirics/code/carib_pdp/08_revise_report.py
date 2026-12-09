@@ -100,7 +100,11 @@ def diagnosis(body, ids):
       f"to {FRAG['bodies']} of them, and {FRAG['single']} of these run only one. Taken together, the toolkit is "
       "fragmented, concentrated in finance, firm support and tax incentives, weakly linked through coordination or "
       f"articulation instruments ({N['f_foundations']} initiatives), dependent on donor cycles in several countries, and almost entirely "
-      f"unevaluated, with {N['evaluation_found']} of {N['records']} initiatives having any published monitoring or evaluation report {INV}.", ids)
+      f"unevaluated, with {N['evaluation_found']} of {N['records']} initiatives having any published monitoring or evaluation report {INV}. "
+      f"Tax incentives show the same pattern: the {N['i_Tax incentives']} regimes appear in {w(N['tax_fields'])} "
+      f"different fields of action, most of them as general investment regimes ({N['inv_tax']}), but only "
+      f"{w(N['tax_sti'])}, the research and development allowance of Trinidad and Tobago, has research and "
+      "development as its main purpose.", ids)
     E(body, "The inventory confirms the assessment that PDP efforts", "becomes a set of specific choices:",
       "becomes a set of specific choices, set out in section 6:", ids)
 

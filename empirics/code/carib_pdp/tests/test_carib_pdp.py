@@ -170,6 +170,17 @@ def test_inventory_tables_consistent(mods):
         np.array(list(s["graph9"].series.values())).sum(axis=0).max() <= s["graph9"].axis_max
 
 
+def test_tax_incentive_wording(mods):
+    """Section 7: only one tax regime has R&D (STI) as its main field, and it is Trinidad and Tobago's allowance."""
+    import pandas as pd
+    num = mods["inventory"].numbers()
+    reg = pd.read_csv(mods["inventory"].D / "register.csv", keep_default_na=False)
+    t = reg[(reg["instrument_type"] == "tax_incentive") & (reg["field"] == "sti")]
+    assert num["tax_sti"] == len(t) == 1 and t["iso3"].tolist() == ["TTO"]
+    assert "research and development" in t["initiative_name"].iloc[0].lower()
+    assert num["inv_tax"] > num["i_Tax incentives"] / 2                 # "most of them" investment regimes
+
+
 def test_inventory_reference_values(mods):
     """Published numbers of the report (Draft 6, D-082). Changing them is a decision: update D-082's successor."""
     num = mods["inventory"].numbers()
