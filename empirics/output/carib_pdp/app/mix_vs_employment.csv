@@ -1,0 +1,29 @@
+production_type,sector,sector_name,initiatives,targeted_total,horizontal,initiatives_share_pct,employment_share_pct,employment_countries
+Resource and energy economies,AGR,"Agriculture, forestry and fishing",15,32,50,46.9,7.0,GUY SUR TTO
+Resource and energy economies,MIU,Mining and utilities,2,32,50,6.2,6.2,GUY SUR TTO
+Resource and energy economies,MAN,Manufacturing,5,32,50,15.6,9.2,GUY SUR TTO
+Resource and energy economies,CON,Construction,0,32,50,0.0,10.7,GUY SUR TTO
+Resource and energy economies,TRH,"Trade, restaurants and hotels (tourism)",6,32,50,18.8,21.7,GUY SUR TTO
+Resource and energy economies,TSC,"Transport, storage and communications",0,32,50,0.0,6.9,GUY SUR TTO
+Resource and energy economies,OTH,Other services,4,32,50,12.5,38.5,GUY SUR TTO
+Tourism and services economies,AGR,"Agriculture, forestry and fishing",34,60,75,56.7,3.0,BHS BRB LCA VCT
+Tourism and services economies,MIU,Mining and utilities,3,60,75,5.0,2.4,BHS BRB LCA VCT
+Tourism and services economies,MAN,Manufacturing,6,60,75,10.0,4.2,BHS BRB LCA VCT
+Tourism and services economies,CON,Construction,0,60,75,0.0,9.4,BHS BRB LCA VCT
+Tourism and services economies,TRH,"Trade, restaurants and hotels (tourism)",14,60,75,23.3,29.6,BHS BRB LCA VCT
+Tourism and services economies,TSC,"Transport, storage and communications",0,60,75,0.0,7.6,BHS BRB LCA VCT
+Tourism and services economies,OTH,Other services,3,60,75,5.0,43.8,BHS BRB LCA VCT
+Mixed economies,AGR,"Agriculture, forestry and fishing",7,15,27,46.7,14.4,JAM BLZ
+Mixed economies,MIU,Mining and utilities,0,15,27,0.0,1.0,JAM BLZ
+Mixed economies,MAN,Manufacturing,3,15,27,20.0,6.3,JAM BLZ
+Mixed economies,CON,Construction,0,15,27,0.0,9.8,JAM BLZ
+Mixed economies,TRH,"Trade, restaurants and hotels (tourism)",4,15,27,26.7,27.0,JAM BLZ
+Mixed economies,TSC,"Transport, storage and communications",0,15,27,0.0,5.6,JAM BLZ
+Mixed economies,OTH,Other services,1,15,27,6.7,36.0,JAM BLZ
+Other Caribbean economies,AGR,"Agriculture, forestry and fishing",15,22,34,68.2,25.5,DOM HTI
+Other Caribbean economies,MIU,Mining and utilities,1,22,34,4.5,0.7,DOM HTI
+Other Caribbean economies,MAN,Manufacturing,5,22,34,22.7,7.7,DOM HTI
+Other Caribbean economies,CON,Construction,0,22,34,0.0,6.0,DOM HTI
+Other Caribbean economies,TRH,"Trade, restaurants and hotels (tourism)",1,22,34,4.5,29.0,DOM HTI
+Other Caribbean economies,TSC,"Transport, storage and communications",0,22,34,0.0,5.2,DOM HTI
+Other Caribbean economies,OTH,Other services,0,22,34,0.0,26.0,DOM HTI

@@ -1,0 +1,59 @@
+iso3,lender_group,records,name,production_type
+GUY,IDB Group,1,Guyana,Resource and energy economies
+GUY,European Union,2,Guyana,Resource and energy economies
+SUR,IDB Group,6,Suriname,Resource and energy economies
+SUR,World Bank Group,1,Suriname,Resource and energy economies
+SUR,Climate and environment funds,1,Suriname,Resource and energy economies
+SUR,United Nations agencies,1,Suriname,Resource and energy economies
+TTO,IDB Group,3,Trinidad and Tobago,Resource and energy economies
+TTO,European Union,1,Trinidad and Tobago,Resource and energy economies
+TTO,Other multilateral,1,Trinidad and Tobago,Resource and energy economies
+BHS,IDB Group,2,The Bahamas,Tourism and services economies
+BRB,IDB Group,3,Barbados,Tourism and services economies
+LCA,European Union,1,Saint Lucia,Tourism and services economies
+LCA,United Nations agencies,1,Saint Lucia,Tourism and services economies
+LCA,Taiwan,1,Saint Lucia,Tourism and services economies
+VCT,Climate and environment funds,1,Saint Vincent and the Grenadines,Tourism and services economies
+VCT,United Nations agencies,1,Saint Vincent and the Grenadines,Tourism and services economies
+VCT,Taiwan,1,Saint Vincent and the Grenadines,Tourism and services economies
+ATG,Climate and environment funds,1,Antigua and Barbuda,Tourism and services economies
+ATG,United Nations agencies,1,Antigua and Barbuda,Tourism and services economies
+DMA,IDB Group,1,Dominica,Tourism and services economies
+DMA,China,1,Dominica,Tourism and services economies
+DMA,Other bilateral,1,Dominica,Tourism and services economies
+GRD,World Bank Group,2,Grenada,Tourism and services economies
+GRD,Climate and environment funds,3,Grenada,Tourism and services economies
+GRD,United Nations agencies,1,Grenada,Tourism and services economies
+GRD,Canada,1,Grenada,Tourism and services economies
+GRD,China,1,Grenada,Tourism and services economies
+KNA,Taiwan,1,Saint Kitts and Nevis,Tourism and services economies
+JAM,IDB Group,3,Jamaica,Mixed economies
+JAM,World Bank Group,3,Jamaica,Mixed economies
+JAM,European Union,1,Jamaica,Mixed economies
+JAM,Climate and environment funds,1,Jamaica,Mixed economies
+JAM,France,1,Jamaica,Mixed economies
+JAM,Canada,1,Jamaica,Mixed economies
+JAM,United States,1,Jamaica,Mixed economies
+BLZ,IDB Group,3,Belize,Mixed economies
+BLZ,World Bank Group,1,Belize,Mixed economies
+BLZ,United Nations agencies,1,Belize,Mixed economies
+BLZ,Taiwan,2,Belize,Mixed economies
+BLZ,United Kingdom,1,Belize,Mixed economies
+DOM,IDB Group,6,Dominican Republic,Other Caribbean economies
+DOM,World Bank Group,1,Dominican Republic,Other Caribbean economies
+DOM,European Union,1,Dominican Republic,Other Caribbean economies
+DOM,France,2,Dominican Republic,Other Caribbean economies
+DOM,United States,1,Dominican Republic,Other Caribbean economies
+DOM,Other multilateral,1,Dominican Republic,Other Caribbean economies
+HTI,World Bank Group,3,Haiti,Other Caribbean economies
+HTI,United Nations agencies,2,Haiti,Other Caribbean economies
+HTI,Canada,1,Haiti,Other Caribbean economies
+CUB,European Union,1,Cuba,Other Caribbean economies
+CUB,United Nations agencies,1,Cuba,Other Caribbean economies
+CUB,Other bilateral,2,Cuba,Other Caribbean economies
+REG,IDB Group,2,Regional bodies,Regional bodies
+REG,World Bank Group,3,Regional bodies,Regional bodies
+REG,European Union,4,Regional bodies,Regional bodies
+REG,Climate and environment funds,1,Regional bodies,Regional bodies
+REG,Canada,2,Regional bodies,Regional bodies
+REG,Other bilateral,2,Regional bodies,Regional bodies

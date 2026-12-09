@@ -1,0 +1,205 @@
+iso3,field,initiatives,name,production_type,field_label
+GUY,sti,1,Guyana,Resource and energy economies,"Science, technology and innovation"
+SUR,sti,0,Suriname,Resource and energy economies,"Science, technology and innovation"
+TTO,sti,4,Trinidad and Tobago,Resource and energy economies,"Science, technology and innovation"
+BHS,sti,0,The Bahamas,Tourism and services economies,"Science, technology and innovation"
+BRB,sti,2,Barbados,Tourism and services economies,"Science, technology and innovation"
+LCA,sti,0,Saint Lucia,Tourism and services economies,"Science, technology and innovation"
+VCT,sti,0,Saint Vincent and the Grenadines,Tourism and services economies,"Science, technology and innovation"
+ATG,sti,0,Antigua and Barbuda,Tourism and services economies,"Science, technology and innovation"
+DMA,sti,0,Dominica,Tourism and services economies,"Science, technology and innovation"
+GRD,sti,1,Grenada,Tourism and services economies,"Science, technology and innovation"
+KNA,sti,0,Saint Kitts and Nevis,Tourism and services economies,"Science, technology and innovation"
+JAM,sti,1,Jamaica,Mixed economies,"Science, technology and innovation"
+BLZ,sti,0,Belize,Mixed economies,"Science, technology and innovation"
+DOM,sti,2,Dominican Republic,Other Caribbean economies,"Science, technology and innovation"
+HTI,sti,0,Haiti,Other Caribbean economies,"Science, technology and innovation"
+CUB,sti,0,Cuba,Other Caribbean economies,"Science, technology and innovation"
+REG,sti,0,Regional bodies,Regional bodies,"Science, technology and innovation"
+GUY,tech_extension,5,Guyana,Resource and energy economies,Technology extension services
+SUR,tech_extension,1,Suriname,Resource and energy economies,Technology extension services
+TTO,tech_extension,2,Trinidad and Tobago,Resource and energy economies,Technology extension services
+BHS,tech_extension,3,The Bahamas,Tourism and services economies,Technology extension services
+BRB,tech_extension,3,Barbados,Tourism and services economies,Technology extension services
+LCA,tech_extension,3,Saint Lucia,Tourism and services economies,Technology extension services
+VCT,tech_extension,3,Saint Vincent and the Grenadines,Tourism and services economies,Technology extension services
+ATG,tech_extension,2,Antigua and Barbuda,Tourism and services economies,Technology extension services
+DMA,tech_extension,3,Dominica,Tourism and services economies,Technology extension services
+GRD,tech_extension,5,Grenada,Tourism and services economies,Technology extension services
+KNA,tech_extension,2,Saint Kitts and Nevis,Tourism and services economies,Technology extension services
+JAM,tech_extension,5,Jamaica,Mixed economies,Technology extension services
+BLZ,tech_extension,3,Belize,Mixed economies,Technology extension services
+DOM,tech_extension,5,Dominican Republic,Other Caribbean economies,Technology extension services
+HTI,tech_extension,3,Haiti,Other Caribbean economies,Technology extension services
+CUB,tech_extension,3,Cuba,Other Caribbean economies,Technology extension services
+REG,tech_extension,5,Regional bodies,Regional bodies,Technology extension services
+GUY,digital,0,Guyana,Resource and energy economies,Digital transformation
+SUR,digital,0,Suriname,Resource and energy economies,Digital transformation
+TTO,digital,2,Trinidad and Tobago,Resource and energy economies,Digital transformation
+BHS,digital,1,The Bahamas,Tourism and services economies,Digital transformation
+BRB,digital,0,Barbados,Tourism and services economies,Digital transformation
+LCA,digital,0,Saint Lucia,Tourism and services economies,Digital transformation
+VCT,digital,1,Saint Vincent and the Grenadines,Tourism and services economies,Digital transformation
+ATG,digital,0,Antigua and Barbuda,Tourism and services economies,Digital transformation
+DMA,digital,0,Dominica,Tourism and services economies,Digital transformation
+GRD,digital,1,Grenada,Tourism and services economies,Digital transformation
+KNA,digital,0,Saint Kitts and Nevis,Tourism and services economies,Digital transformation
+JAM,digital,1,Jamaica,Mixed economies,Digital transformation
+BLZ,digital,0,Belize,Mixed economies,Digital transformation
+DOM,digital,1,Dominican Republic,Other Caribbean economies,Digital transformation
+HTI,digital,0,Haiti,Other Caribbean economies,Digital transformation
+CUB,digital,0,Cuba,Other Caribbean economies,Digital transformation
+REG,digital,1,Regional bodies,Regional bodies,Digital transformation
+GUY,entrepreneurship,4,Guyana,Resource and energy economies,Entrepreneurship
+SUR,entrepreneurship,2,Suriname,Resource and energy economies,Entrepreneurship
+TTO,entrepreneurship,6,Trinidad and Tobago,Resource and energy economies,Entrepreneurship
+BHS,entrepreneurship,4,The Bahamas,Tourism and services economies,Entrepreneurship
+BRB,entrepreneurship,2,Barbados,Tourism and services economies,Entrepreneurship
+LCA,entrepreneurship,3,Saint Lucia,Tourism and services economies,Entrepreneurship
+VCT,entrepreneurship,1,Saint Vincent and the Grenadines,Tourism and services economies,Entrepreneurship
+ATG,entrepreneurship,1,Antigua and Barbuda,Tourism and services economies,Entrepreneurship
+DMA,entrepreneurship,2,Dominica,Tourism and services economies,Entrepreneurship
+GRD,entrepreneurship,3,Grenada,Tourism and services economies,Entrepreneurship
+KNA,entrepreneurship,3,Saint Kitts and Nevis,Tourism and services economies,Entrepreneurship
+JAM,entrepreneurship,4,Jamaica,Mixed economies,Entrepreneurship
+BLZ,entrepreneurship,5,Belize,Mixed economies,Entrepreneurship
+DOM,entrepreneurship,3,Dominican Republic,Other Caribbean economies,Entrepreneurship
+HTI,entrepreneurship,4,Haiti,Other Caribbean economies,Entrepreneurship
+CUB,entrepreneurship,2,Cuba,Other Caribbean economies,Entrepreneurship
+REG,entrepreneurship,2,Regional bodies,Regional bodies,Entrepreneurship
+GUY,human_capital,2,Guyana,Resource and energy economies,Human capital
+SUR,human_capital,3,Suriname,Resource and energy economies,Human capital
+TTO,human_capital,3,Trinidad and Tobago,Resource and energy economies,Human capital
+BHS,human_capital,1,The Bahamas,Tourism and services economies,Human capital
+BRB,human_capital,1,Barbados,Tourism and services economies,Human capital
+LCA,human_capital,1,Saint Lucia,Tourism and services economies,Human capital
+VCT,human_capital,3,Saint Vincent and the Grenadines,Tourism and services economies,Human capital
+ATG,human_capital,1,Antigua and Barbuda,Tourism and services economies,Human capital
+DMA,human_capital,0,Dominica,Tourism and services economies,Human capital
+GRD,human_capital,2,Grenada,Tourism and services economies,Human capital
+KNA,human_capital,0,Saint Kitts and Nevis,Tourism and services economies,Human capital
+JAM,human_capital,1,Jamaica,Mixed economies,Human capital
+BLZ,human_capital,1,Belize,Mixed economies,Human capital
+DOM,human_capital,1,Dominican Republic,Other Caribbean economies,Human capital
+HTI,human_capital,0,Haiti,Other Caribbean economies,Human capital
+CUB,human_capital,0,Cuba,Other Caribbean economies,Human capital
+REG,human_capital,1,Regional bodies,Regional bodies,Human capital
+GUY,finance,2,Guyana,Resource and energy economies,Financing over the business life cycle
+SUR,finance,4,Suriname,Resource and energy economies,Financing over the business life cycle
+TTO,finance,16,Trinidad and Tobago,Resource and energy economies,Financing over the business life cycle
+BHS,finance,8,The Bahamas,Tourism and services economies,Financing over the business life cycle
+BRB,finance,5,Barbados,Tourism and services economies,Financing over the business life cycle
+LCA,finance,3,Saint Lucia,Tourism and services economies,Financing over the business life cycle
+VCT,finance,2,Saint Vincent and the Grenadines,Tourism and services economies,Financing over the business life cycle
+ATG,finance,3,Antigua and Barbuda,Tourism and services economies,Financing over the business life cycle
+DMA,finance,1,Dominica,Tourism and services economies,Financing over the business life cycle
+GRD,finance,3,Grenada,Tourism and services economies,Financing over the business life cycle
+KNA,finance,3,Saint Kitts and Nevis,Tourism and services economies,Financing over the business life cycle
+JAM,finance,11,Jamaica,Mixed economies,Financing over the business life cycle
+BLZ,finance,3,Belize,Mixed economies,Financing over the business life cycle
+DOM,finance,16,Dominican Republic,Other Caribbean economies,Financing over the business life cycle
+HTI,finance,3,Haiti,Other Caribbean economies,Financing over the business life cycle
+CUB,finance,2,Cuba,Other Caribbean economies,Financing over the business life cycle
+REG,finance,6,Regional bodies,Regional bodies,Financing over the business life cycle
+GUY,investment_fdi,3,Guyana,Resource and energy economies,"Investment, including FDI"
+SUR,investment_fdi,1,Suriname,Resource and energy economies,"Investment, including FDI"
+TTO,investment_fdi,7,Trinidad and Tobago,Resource and energy economies,"Investment, including FDI"
+BHS,investment_fdi,4,The Bahamas,Tourism and services economies,"Investment, including FDI"
+BRB,investment_fdi,4,Barbados,Tourism and services economies,"Investment, including FDI"
+LCA,investment_fdi,2,Saint Lucia,Tourism and services economies,"Investment, including FDI"
+VCT,investment_fdi,3,Saint Vincent and the Grenadines,Tourism and services economies,"Investment, including FDI"
+ATG,investment_fdi,1,Antigua and Barbuda,Tourism and services economies,"Investment, including FDI"
+DMA,investment_fdi,2,Dominica,Tourism and services economies,"Investment, including FDI"
+GRD,investment_fdi,2,Grenada,Tourism and services economies,"Investment, including FDI"
+KNA,investment_fdi,3,Saint Kitts and Nevis,Tourism and services economies,"Investment, including FDI"
+JAM,investment_fdi,2,Jamaica,Mixed economies,"Investment, including FDI"
+BLZ,investment_fdi,1,Belize,Mixed economies,"Investment, including FDI"
+DOM,investment_fdi,3,Dominican Republic,Other Caribbean economies,"Investment, including FDI"
+HTI,investment_fdi,1,Haiti,Other Caribbean economies,"Investment, including FDI"
+CUB,investment_fdi,1,Cuba,Other Caribbean economies,"Investment, including FDI"
+REG,investment_fdi,0,Regional bodies,Regional bodies,"Investment, including FDI"
+GUY,infrastructure_public_goods,1,Guyana,Resource and energy economies,Specific infrastructure and public goods
+SUR,infrastructure_public_goods,1,Suriname,Resource and energy economies,Specific infrastructure and public goods
+TTO,infrastructure_public_goods,1,Trinidad and Tobago,Resource and energy economies,Specific infrastructure and public goods
+BHS,infrastructure_public_goods,2,The Bahamas,Tourism and services economies,Specific infrastructure and public goods
+BRB,infrastructure_public_goods,1,Barbados,Tourism and services economies,Specific infrastructure and public goods
+LCA,infrastructure_public_goods,0,Saint Lucia,Tourism and services economies,Specific infrastructure and public goods
+VCT,infrastructure_public_goods,0,Saint Vincent and the Grenadines,Tourism and services economies,Specific infrastructure and public goods
+ATG,infrastructure_public_goods,1,Antigua and Barbuda,Tourism and services economies,Specific infrastructure and public goods
+DMA,infrastructure_public_goods,1,Dominica,Tourism and services economies,Specific infrastructure and public goods
+GRD,infrastructure_public_goods,1,Grenada,Tourism and services economies,Specific infrastructure and public goods
+KNA,infrastructure_public_goods,1,Saint Kitts and Nevis,Tourism and services economies,Specific infrastructure and public goods
+JAM,infrastructure_public_goods,0,Jamaica,Mixed economies,Specific infrastructure and public goods
+BLZ,infrastructure_public_goods,0,Belize,Mixed economies,Specific infrastructure and public goods
+DOM,infrastructure_public_goods,2,Dominican Republic,Other Caribbean economies,Specific infrastructure and public goods
+HTI,infrastructure_public_goods,0,Haiti,Other Caribbean economies,Specific infrastructure and public goods
+CUB,infrastructure_public_goods,0,Cuba,Other Caribbean economies,Specific infrastructure and public goods
+REG,infrastructure_public_goods,0,Regional bodies,Regional bodies,Specific infrastructure and public goods
+GUY,regulatory,2,Guyana,Resource and energy economies,Specific regulatory agenda
+SUR,regulatory,2,Suriname,Resource and energy economies,Specific regulatory agenda
+TTO,regulatory,1,Trinidad and Tobago,Resource and energy economies,Specific regulatory agenda
+BHS,regulatory,1,The Bahamas,Tourism and services economies,Specific regulatory agenda
+BRB,regulatory,1,Barbados,Tourism and services economies,Specific regulatory agenda
+LCA,regulatory,0,Saint Lucia,Tourism and services economies,Specific regulatory agenda
+VCT,regulatory,0,Saint Vincent and the Grenadines,Tourism and services economies,Specific regulatory agenda
+ATG,regulatory,1,Antigua and Barbuda,Tourism and services economies,Specific regulatory agenda
+DMA,regulatory,1,Dominica,Tourism and services economies,Specific regulatory agenda
+GRD,regulatory,2,Grenada,Tourism and services economies,Specific regulatory agenda
+KNA,regulatory,2,Saint Kitts and Nevis,Tourism and services economies,Specific regulatory agenda
+JAM,regulatory,1,Jamaica,Mixed economies,Specific regulatory agenda
+BLZ,regulatory,1,Belize,Mixed economies,Specific regulatory agenda
+DOM,regulatory,2,Dominican Republic,Other Caribbean economies,Specific regulatory agenda
+HTI,regulatory,0,Haiti,Other Caribbean economies,Specific regulatory agenda
+CUB,regulatory,0,Cuba,Other Caribbean economies,Specific regulatory agenda
+REG,regulatory,1,Regional bodies,Regional bodies,Specific regulatory agenda
+GUY,internationalization,1,Guyana,Resource and energy economies,Internationalization
+SUR,internationalization,2,Suriname,Resource and energy economies,Internationalization
+TTO,internationalization,2,Trinidad and Tobago,Resource and energy economies,Internationalization
+BHS,internationalization,3,The Bahamas,Tourism and services economies,Internationalization
+BRB,internationalization,3,Barbados,Tourism and services economies,Internationalization
+LCA,internationalization,0,Saint Lucia,Tourism and services economies,Internationalization
+VCT,internationalization,1,Saint Vincent and the Grenadines,Tourism and services economies,Internationalization
+ATG,internationalization,1,Antigua and Barbuda,Tourism and services economies,Internationalization
+DMA,internationalization,0,Dominica,Tourism and services economies,Internationalization
+GRD,internationalization,0,Grenada,Tourism and services economies,Internationalization
+KNA,internationalization,0,Saint Kitts and Nevis,Tourism and services economies,Internationalization
+JAM,internationalization,1,Jamaica,Mixed economies,Internationalization
+BLZ,internationalization,0,Belize,Mixed economies,Internationalization
+DOM,internationalization,1,Dominican Republic,Other Caribbean economies,Internationalization
+HTI,internationalization,0,Haiti,Other Caribbean economies,Internationalization
+CUB,internationalization,0,Cuba,Other Caribbean economies,Internationalization
+REG,internationalization,3,Regional bodies,Regional bodies,Internationalization
+GUY,territorial_clusters,1,Guyana,Resource and energy economies,Territorial articulation and clusters
+SUR,territorial_clusters,0,Suriname,Resource and energy economies,Territorial articulation and clusters
+TTO,territorial_clusters,0,Trinidad and Tobago,Resource and energy economies,Territorial articulation and clusters
+BHS,territorial_clusters,1,The Bahamas,Tourism and services economies,Territorial articulation and clusters
+BRB,territorial_clusters,0,Barbados,Tourism and services economies,Territorial articulation and clusters
+LCA,territorial_clusters,1,Saint Lucia,Tourism and services economies,Territorial articulation and clusters
+VCT,territorial_clusters,0,Saint Vincent and the Grenadines,Tourism and services economies,Territorial articulation and clusters
+ATG,territorial_clusters,0,Antigua and Barbuda,Tourism and services economies,Territorial articulation and clusters
+DMA,territorial_clusters,2,Dominica,Tourism and services economies,Territorial articulation and clusters
+GRD,territorial_clusters,0,Grenada,Tourism and services economies,Territorial articulation and clusters
+KNA,territorial_clusters,0,Saint Kitts and Nevis,Tourism and services economies,Territorial articulation and clusters
+JAM,territorial_clusters,1,Jamaica,Mixed economies,Territorial articulation and clusters
+BLZ,territorial_clusters,0,Belize,Mixed economies,Territorial articulation and clusters
+DOM,territorial_clusters,1,Dominican Republic,Other Caribbean economies,Territorial articulation and clusters
+HTI,territorial_clusters,0,Haiti,Other Caribbean economies,Territorial articulation and clusters
+CUB,territorial_clusters,0,Cuba,Other Caribbean economies,Territorial articulation and clusters
+REG,territorial_clusters,1,Regional bodies,Regional bodies,Territorial articulation and clusters
+GUY,governance,0,Guyana,Resource and energy economies,Governance
+SUR,governance,0,Suriname,Resource and energy economies,Governance
+TTO,governance,0,Trinidad and Tobago,Resource and energy economies,Governance
+BHS,governance,0,The Bahamas,Tourism and services economies,Governance
+BRB,governance,1,Barbados,Tourism and services economies,Governance
+LCA,governance,0,Saint Lucia,Tourism and services economies,Governance
+VCT,governance,0,Saint Vincent and the Grenadines,Tourism and services economies,Governance
+ATG,governance,0,Antigua and Barbuda,Tourism and services economies,Governance
+DMA,governance,0,Dominica,Tourism and services economies,Governance
+GRD,governance,0,Grenada,Tourism and services economies,Governance
+KNA,governance,0,Saint Kitts and Nevis,Tourism and services economies,Governance
+JAM,governance,0,Jamaica,Mixed economies,Governance
+BLZ,governance,0,Belize,Mixed economies,Governance
+DOM,governance,0,Dominican Republic,Other Caribbean economies,Governance
+HTI,governance,0,Haiti,Other Caribbean economies,Governance
+CUB,governance,0,Cuba,Other Caribbean economies,Governance
+REG,governance,0,Regional bodies,Regional bodies,Governance

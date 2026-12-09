@@ -1,0 +1,142 @@
+iso3,instrument,funder,records,name,production_type
+GUY,Grants and subsidies,Domestic public budget,5,Guyana,Resource and energy economies
+GUY,Grants and subsidies,Development bank or donor,1,Guyana,Resource and energy economies
+GUY,"Credit, guarantees and equity",Domestic public budget,1,Guyana,Resource and energy economies
+GUY,"Credit, guarantees and equity",Development bank or donor,1,Guyana,Resource and energy economies
+GUY,Tax incentives,Domestic public budget,2,Guyana,Resource and energy economies
+GUY,Technical assistance and training,Domestic public budget,6,Guyana,Resource and energy economies
+GUY,Technical assistance and training,Development bank or donor,1,Guyana,Resource and energy economies
+GUY,Other instruments,Domestic public budget,5,Guyana,Resource and energy economies
+SUR,Grants and subsidies,Domestic public budget,1,Suriname,Resource and energy economies
+SUR,Grants and subsidies,Development bank or donor,2,Suriname,Resource and energy economies
+SUR,"Credit, guarantees and equity",Domestic public budget,1,Suriname,Resource and energy economies
+SUR,"Credit, guarantees and equity",Development bank or donor,2,Suriname,Resource and energy economies
+SUR,"Credit, guarantees and equity",Private or not found,1,Suriname,Resource and energy economies
+SUR,Tax incentives,Domestic public budget,1,Suriname,Resource and energy economies
+SUR,Technical assistance and training,Domestic public budget,2,Suriname,Resource and energy economies
+SUR,Technical assistance and training,Development bank or donor,3,Suriname,Resource and energy economies
+SUR,Technical assistance and training,Private or not found,1,Suriname,Resource and energy economies
+SUR,Other instruments,Development bank or donor,2,Suriname,Resource and energy economies
+TTO,Grants and subsidies,Domestic public budget,12,Trinidad and Tobago,Resource and energy economies
+TTO,Grants and subsidies,Development bank or donor,1,Trinidad and Tobago,Resource and energy economies
+TTO,"Credit, guarantees and equity",Domestic public budget,4,Trinidad and Tobago,Resource and energy economies
+TTO,"Credit, guarantees and equity",Regional body,1,Trinidad and Tobago,Resource and energy economies
+TTO,"Credit, guarantees and equity",Development bank or donor,3,Trinidad and Tobago,Resource and energy economies
+TTO,Tax incentives,Domestic public budget,12,Trinidad and Tobago,Resource and energy economies
+TTO,Technical assistance and training,Domestic public budget,4,Trinidad and Tobago,Resource and energy economies
+TTO,Technical assistance and training,Development bank or donor,1,Trinidad and Tobago,Resource and energy economies
+TTO,Technical assistance and training,Private or not found,2,Trinidad and Tobago,Resource and energy economies
+TTO,Other instruments,Domestic public budget,4,Trinidad and Tobago,Resource and energy economies
+BHS,Grants and subsidies,Domestic public budget,8,The Bahamas,Tourism and services economies
+BHS,Grants and subsidies,Private or not found,1,The Bahamas,Tourism and services economies
+BHS,"Credit, guarantees and equity",Domestic public budget,2,The Bahamas,Tourism and services economies
+BHS,"Credit, guarantees and equity",Development bank or donor,2,The Bahamas,Tourism and services economies
+BHS,"Credit, guarantees and equity",Private or not found,1,The Bahamas,Tourism and services economies
+BHS,Tax incentives,Domestic public budget,6,The Bahamas,Tourism and services economies
+BHS,Technical assistance and training,Domestic public budget,3,The Bahamas,Tourism and services economies
+BHS,Technical assistance and training,Private or not found,1,The Bahamas,Tourism and services economies
+BHS,Other instruments,Domestic public budget,3,The Bahamas,Tourism and services economies
+BHS,Other instruments,Regional body,1,The Bahamas,Tourism and services economies
+BRB,Grants and subsidies,Domestic public budget,2,Barbados,Tourism and services economies
+BRB,"Credit, guarantees and equity",Domestic public budget,3,Barbados,Tourism and services economies
+BRB,"Credit, guarantees and equity",Development bank or donor,2,Barbados,Tourism and services economies
+BRB,Tax incentives,Domestic public budget,4,Barbados,Tourism and services economies
+BRB,Technical assistance and training,Domestic public budget,3,Barbados,Tourism and services economies
+BRB,Technical assistance and training,Private or not found,1,Barbados,Tourism and services economies
+BRB,Other instruments,Domestic public budget,6,Barbados,Tourism and services economies
+BRB,Other instruments,Development bank or donor,1,Barbados,Tourism and services economies
+BRB,Other instruments,Private or not found,1,Barbados,Tourism and services economies
+LCA,Grants and subsidies,Domestic public budget,1,Saint Lucia,Tourism and services economies
+LCA,Grants and subsidies,Regional body,2,Saint Lucia,Tourism and services economies
+LCA,"Credit, guarantees and equity",Development bank or donor,1,Saint Lucia,Tourism and services economies
+LCA,Tax incentives,Domestic public budget,3,Saint Lucia,Tourism and services economies
+LCA,Technical assistance and training,Domestic public budget,2,Saint Lucia,Tourism and services economies
+LCA,Technical assistance and training,Development bank or donor,2,Saint Lucia,Tourism and services economies
+LCA,Technical assistance and training,Private or not found,2,Saint Lucia,Tourism and services economies
+VCT,Grants and subsidies,Domestic public budget,2,Saint Vincent and the Grenadines,Tourism and services economies
+VCT,Grants and subsidies,Development bank or donor,1,Saint Vincent and the Grenadines,Tourism and services economies
+VCT,Tax incentives,Domestic public budget,2,Saint Vincent and the Grenadines,Tourism and services economies
+VCT,Technical assistance and training,Domestic public budget,2,Saint Vincent and the Grenadines,Tourism and services economies
+VCT,Technical assistance and training,Development bank or donor,1,Saint Vincent and the Grenadines,Tourism and services economies
+VCT,Technical assistance and training,Private or not found,2,Saint Vincent and the Grenadines,Tourism and services economies
+VCT,Other instruments,Domestic public budget,2,Saint Vincent and the Grenadines,Tourism and services economies
+VCT,Other instruments,Regional body,1,Saint Vincent and the Grenadines,Tourism and services economies
+VCT,Other instruments,Development bank or donor,1,Saint Vincent and the Grenadines,Tourism and services economies
+ATG,Grants and subsidies,Development bank or donor,1,Antigua and Barbuda,Tourism and services economies
+ATG,"Credit, guarantees and equity",Domestic public budget,1,Antigua and Barbuda,Tourism and services economies
+ATG,"Credit, guarantees and equity",Development bank or donor,1,Antigua and Barbuda,Tourism and services economies
+ATG,Tax incentives,Domestic public budget,2,Antigua and Barbuda,Tourism and services economies
+ATG,Technical assistance and training,Domestic public budget,2,Antigua and Barbuda,Tourism and services economies
+ATG,Technical assistance and training,Regional body,1,Antigua and Barbuda,Tourism and services economies
+ATG,Other instruments,Domestic public budget,2,Antigua and Barbuda,Tourism and services economies
+ATG,Other instruments,Regional body,1,Antigua and Barbuda,Tourism and services economies
+DMA,Grants and subsidies,Domestic public budget,2,Dominica,Tourism and services economies
+DMA,"Credit, guarantees and equity",Domestic public budget,1,Dominica,Tourism and services economies
+DMA,Tax incentives,Domestic public budget,1,Dominica,Tourism and services economies
+DMA,Technical assistance and training,Domestic public budget,1,Dominica,Tourism and services economies
+DMA,Technical assistance and training,Development bank or donor,2,Dominica,Tourism and services economies
+DMA,Technical assistance and training,Private or not found,1,Dominica,Tourism and services economies
+DMA,Other instruments,Domestic public budget,3,Dominica,Tourism and services economies
+DMA,Other instruments,Development bank or donor,1,Dominica,Tourism and services economies
+GRD,Grants and subsidies,Domestic public budget,3,Grenada,Tourism and services economies
+GRD,Grants and subsidies,Development bank or donor,5,Grenada,Tourism and services economies
+GRD,"Credit, guarantees and equity",Domestic public budget,1,Grenada,Tourism and services economies
+GRD,"Credit, guarantees and equity",Development bank or donor,1,Grenada,Tourism and services economies
+GRD,"Credit, guarantees and equity",Private or not found,2,Grenada,Tourism and services economies
+GRD,Tax incentives,Domestic public budget,1,Grenada,Tourism and services economies
+GRD,Technical assistance and training,Development bank or donor,2,Grenada,Tourism and services economies
+GRD,Technical assistance and training,Private or not found,2,Grenada,Tourism and services economies
+GRD,Other instruments,Domestic public budget,3,Grenada,Tourism and services economies
+KNA,Grants and subsidies,Domestic public budget,4,Saint Kitts and Nevis,Tourism and services economies
+KNA,"Credit, guarantees and equity",Domestic public budget,1,Saint Kitts and Nevis,Tourism and services economies
+KNA,"Credit, guarantees and equity",Private or not found,1,Saint Kitts and Nevis,Tourism and services economies
+KNA,Tax incentives,Domestic public budget,2,Saint Kitts and Nevis,Tourism and services economies
+KNA,Technical assistance and training,Domestic public budget,1,Saint Kitts and Nevis,Tourism and services economies
+KNA,Other instruments,Domestic public budget,3,Saint Kitts and Nevis,Tourism and services economies
+KNA,Other instruments,Development bank or donor,1,Saint Kitts and Nevis,Tourism and services economies
+KNA,Other instruments,Private or not found,1,Saint Kitts and Nevis,Tourism and services economies
+JAM,Grants and subsidies,Domestic public budget,2,Jamaica,Mixed economies
+JAM,Grants and subsidies,Development bank or donor,2,Jamaica,Mixed economies
+JAM,"Credit, guarantees and equity",Domestic public budget,3,Jamaica,Mixed economies
+JAM,"Credit, guarantees and equity",Development bank or donor,6,Jamaica,Mixed economies
+JAM,Tax incentives,Domestic public budget,4,Jamaica,Mixed economies
+JAM,Technical assistance and training,Domestic public budget,4,Jamaica,Mixed economies
+JAM,Technical assistance and training,Development bank or donor,3,Jamaica,Mixed economies
+JAM,Technical assistance and training,Private or not found,1,Jamaica,Mixed economies
+JAM,Other instruments,Domestic public budget,3,Jamaica,Mixed economies
+BLZ,Grants and subsidies,Development bank or donor,3,Belize,Mixed economies
+BLZ,Grants and subsidies,Private or not found,1,Belize,Mixed economies
+BLZ,"Credit, guarantees and equity",Regional body,1,Belize,Mixed economies
+BLZ,"Credit, guarantees and equity",Development bank or donor,2,Belize,Mixed economies
+BLZ,Tax incentives,Domestic public budget,2,Belize,Mixed economies
+BLZ,Technical assistance and training,Domestic public budget,2,Belize,Mixed economies
+BLZ,Technical assistance and training,Development bank or donor,2,Belize,Mixed economies
+BLZ,Other instruments,Development bank or donor,1,Belize,Mixed economies
+DOM,Grants and subsidies,Domestic public budget,3,Dominican Republic,Other Caribbean economies
+DOM,"Credit, guarantees and equity",Domestic public budget,3,Dominican Republic,Other Caribbean economies
+DOM,"Credit, guarantees and equity",Development bank or donor,12,Dominican Republic,Other Caribbean economies
+DOM,Tax incentives,Domestic public budget,5,Dominican Republic,Other Caribbean economies
+DOM,Technical assistance and training,Domestic public budget,6,Dominican Republic,Other Caribbean economies
+DOM,Technical assistance and training,Private or not found,4,Dominican Republic,Other Caribbean economies
+DOM,Other instruments,Domestic public budget,3,Dominican Republic,Other Caribbean economies
+DOM,Other instruments,Private or not found,1,Dominican Republic,Other Caribbean economies
+HTI,Grants and subsidies,Domestic public budget,1,Haiti,Other Caribbean economies
+HTI,Grants and subsidies,Development bank or donor,1,Haiti,Other Caribbean economies
+HTI,"Credit, guarantees and equity",Development bank or donor,2,Haiti,Other Caribbean economies
+HTI,"Credit, guarantees and equity",Private or not found,1,Haiti,Other Caribbean economies
+HTI,Tax incentives,Domestic public budget,1,Haiti,Other Caribbean economies
+HTI,Technical assistance and training,Domestic public budget,1,Haiti,Other Caribbean economies
+HTI,Technical assistance and training,Development bank or donor,3,Haiti,Other Caribbean economies
+HTI,Technical assistance and training,Private or not found,1,Haiti,Other Caribbean economies
+CUB,Grants and subsidies,Development bank or donor,1,Cuba,Other Caribbean economies
+CUB,"Credit, guarantees and equity",Domestic public budget,2,Cuba,Other Caribbean economies
+CUB,Tax incentives,Domestic public budget,1,Cuba,Other Caribbean economies
+CUB,Technical assistance and training,Domestic public budget,1,Cuba,Other Caribbean economies
+CUB,Technical assistance and training,Development bank or donor,3,Cuba,Other Caribbean economies
+REG,Grants and subsidies,Regional body,1,Regional bodies,Regional bodies
+REG,Grants and subsidies,Development bank or donor,5,Regional bodies,Regional bodies
+REG,"Credit, guarantees and equity",Regional body,1,Regional bodies,Regional bodies
+REG,"Credit, guarantees and equity",Development bank or donor,4,Regional bodies,Regional bodies
+REG,Technical assistance and training,Regional body,3,Regional bodies,Regional bodies
+REG,Technical assistance and training,Development bank or donor,5,Regional bodies,Regional bodies
+REG,Technical assistance and training,Private or not found,1,Regional bodies,Regional bodies
