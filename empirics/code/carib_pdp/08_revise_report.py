@@ -28,10 +28,11 @@ GEO = R7.GEO
 INV = "(ECLAC, 2026d)"
 REC = "ECLAC, 2025c"
 
-# Fragmentation of the toolkit, from the stage 1 records of wanderdata/CaribbeanPDP (commit 5a3a8c4):
+# Fragmentation of the toolkit, from the summary tables of wanderdata/CaribbeanPDP (inputs/dril/fragmentation.csv):
 # initiatives run by national and regional bodies (excluding those run directly by donors), the
 # number of distinct bodies running them, and how many of those run a single initiative.
-FRAG = dict(initiatives=294, bodies=164, single=101)
+N, w = R7.N, R7.w
+FRAG = dict(initiatives=N["frag_initiatives"], bodies=N["frag_bodies"], single=N["frag_single"])
 
 
 def E(root, start, old, new, ids):
@@ -63,19 +64,19 @@ def notes(source, note, ids):
 def diagnosis(body, ids):
     E(body, "Existing PDP efforts in the region have been assessed", "The inventory in section 5 allows some of these "
       "judgements to be checked for the Caribbean. It supports the assessment of evaluation, since a published "
-      "evaluation or monitoring report was found for 2 of the 314 initiatives in force, and that of centralism, since "
-      "269 are run by national bodies, 16 by subnational governments and 14 by regional bodies. On continuity the "
-      "evidence is indirect: in five countries half or more of the initiatives are financed by development banks and "
+      f"evaluation or monitoring report was found for {N['evaluation_found']} of the {N['records']} initiatives in force, and that of centralism, since "
+      f"{N['lv_national']} are run by national bodies, {N['lv_subnational']} by subnational governments and {N['lv_regional']} by regional bodies. On continuity the "
+      f"evidence is indirect: in {w(N['half_n'])} countries half or more of the initiatives are financed by development banks and "
       "donors, whose programmes have fixed end dates (ECLAC, 2026d).",
       "The inventory in section 5 supports these judgements for the Caribbean. Initiatives are numerous, in part "
       "because the scope of the inventory is wide, but they are spread across many bodies: the "
       f"{FRAG['initiatives']} initiatives run by national and regional bodies belong to {FRAG['bodies']} of them, and "
-      f"{FRAG['single']} of these run a single initiative. They are weakly linked (9 articulation or governance "
-      "initiatives), centralist (269 are run by national bodies, 16 by subnational governments and 14 by regional "
-      "bodies), largely unevaluated (2 with any published monitoring or evaluation report) and, in five countries, "
+      f"{FRAG['single']} of these run a single initiative. They are weakly linked ({N['f_foundations']} articulation or governance "
+      f"initiatives), centralist ({N['lv_national']} are run by national bodies, {N['lv_subnational']} by subnational governments and {N['lv_regional']} by regional "
+      f"bodies), largely unevaluated ({N['evaluation_found']} with any published monitoring or evaluation report) and, in {w(N['half_n'])} countries, "
       "financed half or more by development banks and donors whose programmes have fixed end dates "
       f"{INV}.", ids)
-    E(body, "The inventory contains 314 initiatives:", "a range that reflects how much each government publishes as "
+    E(body, f"The inventory contains {N['records']} initiatives:", "a range that reflects how much each government publishes as "
       "well as how many programmes it runs (section 5.9).",
       "a range that reflects how much each government publishes as well as how many programmes it runs (section 5.9). "
       "The total reflects the breadth of the definition, which covers any programme, fund, incentive regime or "
@@ -85,11 +86,11 @@ def diagnosis(body, ids):
       f"{FRAG['bodies']} bodies, and {FRAG['single']} of these run only one.", ids)
     E(body, "The first inventory of the initiatives in force qualifies", "The first inventory of the initiatives in force "
       "qualifies the assessment that PDP efforts in the region are marginal (ECLAC, 2025c). The Caribbean has a "
-      "substantial number of initiatives, 314 in 16 countries and regional bodies, but few in the fields that would "
-      "change its productive structure, little published information on what they cost and achieve, and, in five "
+      f"substantial number of initiatives, {N['records']} in {N['countries_with_records']} countries and regional bodies, but few in the fields that would "
+      f"change its productive structure, little published information on what they cost and achieve, and, in {w(N['half_n'])} "
       "countries, half or more of them financed by development banks and donors (ECLAC, 2026d).",
       "The inventory confirms the assessment that PDP efforts in the region are marginal (ECLAC, 2025c), and shows "
-      "what that means in the Caribbean. The count of 314 initiatives in 16 countries and regional bodies is large "
+      f"what that means in the Caribbean. The count of {N['records']} initiatives in {N['countries_with_records']} countries and regional bodies is large "
       "partly because the scope is wide. It includes any programme, fund, incentive regime or coordination initiative "
       "aimed at firms or producers and active since 2021, which covers instruments as different as hotel incentive "
       "regimes under tourism development acts, the Eastern Caribbean partial credit guarantee scheme, a Cuban special "
@@ -98,8 +99,8 @@ def diagnosis(body, ids):
       f"programmes of modest scale: the {FRAG['initiatives']} initiatives run by national and regional bodies belong "
       f"to {FRAG['bodies']} of them, and {FRAG['single']} of these run only one. Taken together, the toolkit is "
       "fragmented, concentrated in finance, firm support and tax incentives, weakly linked through coordination or "
-      "articulation instruments (9 initiatives), dependent on donor cycles in several countries, and almost entirely "
-      f"unevaluated, with 2 of 314 initiatives having any published monitoring or evaluation report {INV}.", ids)
+      f"articulation instruments ({N['f_foundations']} initiatives), dependent on donor cycles in several countries, and almost entirely "
+      f"unevaluated, with {N['evaluation_found']} of {N['records']} initiatives having any published monitoring or evaluation report {INV}.", ids)
     E(body, "The inventory confirms the assessment that PDP efforts", "becomes a set of specific choices:",
       "becomes a set of specific choices, set out in section 6:", ids)
 
@@ -299,17 +300,17 @@ SUMMARY = [
     "make fiscal cost a design criterion; small scale, which moves many functions to the regional level; and a "
     "toolkit whose weight lies outside the fields most discussed in the regional policy debate.",
     "A decomposition of labour productivity growth in 12 economies shows that in 2000–2019 the reallocation of workers "
-    "between sectors added to productivity growth in the tourism and services and the mixed economies (0.29 percentage "
+    "between sectors added to measured productivity growth in the tourism and services and the mixed economies (0.29 percentage "
     "points a year in the first group), while productivity within sectors fell (by 0.19 and 0.71 points a year). In "
     "the resource and energy economies, productivity growth of 1.91 percent a year came almost entirely from within "
     "sectors. The weakness lies in raising productivity within existing activities, above all in services.",
     "A first inventory of productive development initiatives, built with an AI-assisted method and pending review by "
-    "governments, identifies 314 initiatives active since 2021 in the 16 countries and in regional bodies (ECLAC, "
+    f"governments, identifies {N['records']} initiatives active since 2021 in the {N['countries_with_records']} countries and in regional bodies (ECLAC, "
     "2026d). The number reflects a wide definition. The initiatives are spread across "
     f"{FRAG['bodies']} national and regional bodies, most of which run a single initiative; they are concentrated in "
-    "finance, firm support and tax incentives, weakly linked, and almost never evaluated (2 of 314). Development "
-    "banks and donors finance 26.7 percent of initiatives whose funder is known, from less than a tenth in The "
-    "Bahamas, Trinidad and Tobago, Saint Kitts and Nevis and Guyana to half or more in five countries, while tax "
+    f"finance, firm support and tax incentives, weakly linked, and almost never evaluated ({N['evaluation_found']} of {N['records']}). Development "
+    f"banks and donors finance {N['donor_share_pct']} percent of initiatives whose funder is known, from less than a tenth in "
+    f"{N['tenth_names']} to half or more in {w(N['half_n'])} countries, while tax "
     "incentives and investment attraction are financed entirely from domestic resources.",
     "The paper recommends fewer, larger and better-linked instruments; a fiscally light design that redirects existing "
     "resources and makes costs visible, beginning with tax expenditures; regional delivery of functions with high "
@@ -349,35 +350,35 @@ def internationalization(body, ids):
 REC_ROWS = [
     ("Governance", "One coordination body for productive development, STI and investment in each country, with a "
      "technical secretariat and TOPP capabilities; shared secretariat functions at regional level (recs. 36, 42, 54)",
-     "National; regional secretariat", "1 governance initiative; 269 of 314 run by national bodies"),
+     "National; regional secretariat", f"1 governance initiative; {N['lv_national']} of {N['records']} run by national bodies"),
     ("Clusters and territorial articulation", "Regional cluster programme with cross-island clusters and local nodes; "
      "co-financing of strategic agendas and cluster managers (recs. 51, 82, 85, 110)", "Regional facility; local "
      "nodes", "8"),
     ("Science, technology and innovation", "Diagnostic baseline, budget line and low-cost pilots; shared regional "
-     "laboratories and data platforms; diaspora networks (rec. 29)", "Regional infrastructure; national funds", "11"),
+     "laboratories and data platforms; diaspora networks (rec. 29)", "Regional infrastructure; national funds", str(N["f_sti"])),
     ("Technology extension services", "Regional hubs with national delivery points, including hard technologies "
-     "(rec. 16)", "Regional hubs; national delivery", "56, of which 21 financed by donors"),
+     "(rec. 16)", "Regional hubs; national delivery", f"{N['f_tech_extension']}, of which {N['ext_donor']} financed by donors"),
     ("Digital transformation", "Digital extension services; resilient connectivity; harmonized rules for digital trade "
-     "(recs. 5, 46)", "Regional or international for connectivity; national", "8"),
+     "(recs. 5, 46)", "Regional or international for connectivity; national", str(N["f_digital"])),
     ("Entrepreneurship", "Focus on firms with growth potential; simpler procedures to open and close firms (recs. 12, "
-     "13)", "National", "51"),
+     "13)", "National", str(N["f_entrepreneurship"])),
     ("Human capital", "Regional tertiary and training systems; brain circulation through diaspora networks",
-     "Regional; national", "21"),
+     "Regional; national", str(N["f_human_capital"])),
     ("Financing over the business life cycle", "Guarantee funds and co-financing through regional and national "
      "development banks, with contingent liabilities recorded (recs. 6, 7)", "Regional, with national windows",
-     "70, of which 47 loans, guarantees or equity"),
+     f"{N['f_finance']}, of which {N['fin_credit']} loans, guarantees or equity"),
     ("Investment, including FDI", "Incentives made conditional on priorities, supplier development and after-care; "
      "regional discipline on incentive competition (recs. 105-108)", "National administration; regional rules",
-     "40, of which 32 tax incentives, all domestic"),
+     f"{N['f_investment_fdi']}, of which {N['inv_tax']} tax incentives, all domestic"),
     ("Specific infrastructure and public goods", "Regional aggregation and finance of energy and resilient "
-     "infrastructure; maritime connectivity", "Regional", "12"),
+     "infrastructure; maritime connectivity", "Regional", str(N["f_infrastructure_public_goods"])),
     ("Specific regulatory agenda", "Quality infrastructure; mutual recognition of standards, licences and "
-     "qualifications; simpler procedures (recs. 13, 22, 102)", "Regional harmonization; national enforcement", "18"),
+     "qualifications; simpler procedures (recs. 13, 22, 102)", "Regional harmonization; national enforcement", str(N["f_regulatory"])),
     ("Internationalization", "Use of the CSME, the Economic Partnership Agreement and the Latin American agreements; "
-     "competition with imports at home (recs. 104, 109-111)", "Regional", "18"),
+     "competition with imports at home (recs. 104, 109-111)", "Regional", str(N["f_internationalization"])),
     ("Evaluation and continuity", "Evaluation plan and budget in each instrument; institutional home before donor "
      "financing ends (recs. 58-61, 90-99)", "National; regional evaluation facility",
-     "2 of 314 with a monitoring report"),
+     f"{N['evaluation_found']} of {N['records']} with a monitoring report"),
 ]
 
 CROSS = [
@@ -391,15 +392,15 @@ CROSS = [
     f"instruments ({REC}, recommendations 36, 42 and 51).",
     "Second, design for a light fiscal footprint and make costs visible. Every new instrument should state its gross "
     "and net cost to the budget, including forgone revenue and contingent liabilities. Governments that do not publish "
-    "tax expenditure statements should start with the incentive regimes, which account for 49 of the initiatives in "
+    f"tax expenditure statements should start with the incentive regimes, which account for {N['i_Tax incentives']} of the initiatives in "
     "force and carry no recorded cost. Making unconditional incentives conditional on productive priorities, supplier "
     "development and technology transfer (recommendations 105 to 108) is the clearest fiscally light reform "
     "available.",
     "Third, deliver at the regional level the functions with high fixed costs. Quality infrastructure, shared research "
     "and testing facilities, guarantee funds, market intelligence and energy project preparation should be pooled "
-    "across countries through existing regional bodies, with national delivery points. Regional bodies already run 14 "
+    f"across countries through existing regional bodies, with national delivery points. Regional bodies already run {N['lv_regional']} "
     "initiatives, most of them financed by donors; what they lack is a stable mandate and budget for these functions.",
-    "Fourth, give donor-financed instruments an institutional home before external financing ends. In the five "
+    f"Fourth, give donor-financed instruments an institutional home before external financing ends. In the {w(N['half_n'])} "
     "countries where development banks and donors finance half or more of the initiatives, each donor-financed "
     "instrument that shows results should have a national or regional agency, budget line and staff identified before "
     "its financing ends (recommendations 58 to 61).",
@@ -430,9 +431,9 @@ def recommendations(body, ids):
     for e in out:
         concl.addprevious(e)
     E(body, "6. Conclusion", "6. Conclusion", "7. Conclusion", ids)
-    E(body, "The paper is organized as follows.", "Section 5 reports a first inventory of 314 productive development "
-      "initiatives in force in 16 Caribbean countries and in regional bodies, and section 6 concludes.",
-      "Section 5 reports a first inventory of 314 productive development initiatives in force in 16 Caribbean "
+    E(body, "The paper is organized as follows.", f"Section 5 reports a first inventory of {N['records']} productive development "
+      f"initiatives in force in {N['countries_with_records']} Caribbean countries and in regional bodies, and section 6 concludes.",
+      f"Section 5 reports a first inventory of {N['records']} productive development initiatives in force in {N['countries_with_records']} Caribbean "
       "countries and in regional bodies, section 6 sets out recommendations, and section 7 concludes.", ids)
 
 
@@ -460,6 +461,38 @@ def references(body, ids):
                            ids, ppr=pp))
 
 
+# ------------------------------------------------------------------ structural term (OQ-96)
+def structural_note(pkg, body, ids):
+    """Footnote on what the structural term measures in the tourism and services economies (D-082)."""
+    p = R7.find(body, "In 2000–2019, the reallocation of employment between sectors added")
+    footnote_at_end(pkg, p, "In the tourism and services economies, the whole structural term comes from employment "
+                    "moving into other services, a sector whose value added per worker includes imputed rents of "
+                    "owner-occupied dwellings and public administration valued at cost; the term should be read as a "
+                    "shift toward these services rather than toward more productive activities. Employment shares are "
+                    "ILO modelled estimates.", ids)
+    E(body, "The new vision applies to the Caribbean at the level of structure", "the reallocation of workers between "
+      "sectors added to their productivity growth", "the reallocation of workers between sectors added to their "
+      "measured productivity growth", ids)
+
+
+def order_footnotes(pkg):
+    """Renumber footnotes in order of reference, so that readers that number by id (LibreOffice) show the right text."""
+    from lxml import etree
+    root = etree.fromstring(pkg.files["word/footnotes.xml"])
+    refs = pkg.doc.iter(W + "footnoteReference")
+    order = list(dict.fromkeys(r.get(W + "id") for r in refs))
+    new = {old: str(i + 1) for i, old in enumerate(order)}
+    for r in pkg.doc.iter(W + "footnoteReference"):
+        r.set(W + "id", new[r.get(W + "id")])
+    notes = {f.get(W + "id"): f for f in root.findall(W + "footnote")}
+    for old in order:
+        root.remove(notes[old])
+    for old in order:
+        notes[old].set(W + "id", new[old])
+        root.append(notes[old])
+    pkg.files["word/footnotes.xml"] = etree.tostring(root, xml_declaration=True, encoding="UTF-8", standalone=True)
+
+
 def main(src, tracked, clean):
     pkg = M.Package(src)
     body = pkg.doc.find(W + "body")
@@ -474,7 +507,9 @@ def main(src, tracked, clean):
     internationalization(body, ids)
     recommendations(body, ids)
     summary(body, ids)
+    structural_note(pkg, body, ids)
     references(body, ids)
+    order_footnotes(pkg)
     pkg.save(tracked)
     kept = R7.clean_copy(tracked, clean)
     print("tracked:", tracked, "\nclean:", clean, "\ncomments kept:", kept)

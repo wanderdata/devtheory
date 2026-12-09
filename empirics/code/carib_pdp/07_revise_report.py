@@ -30,6 +30,8 @@ W, NS = M.W, M.NS
 M.AUTHOR, M.DATE = "Paul Wander", "2026-12-01T19:00:00Z"
 GEO = "ECLAC Commission on Geopolitics, Globalization and Development for Latin America and the Caribbean, 2026"
 INVC = "(ECLAC, 2026d)"
+N = INV.numbers()          # every inventory number quoted outside section 5
+w = INV.word
 
 
 # ------------------------------------------------------------------ helpers
@@ -242,9 +244,9 @@ def style_edits(body, ids):
       "disjointed, discontinuous, centralist, insufficiently evaluated, poorly aligned with the new vision and "
       "generally of low impact (ECLAC, 2025c). The inventory in section 5 allows some of these judgements to be "
       "checked for the Caribbean. It supports the assessment of evaluation, since a published evaluation or monitoring "
-      "report was found for 2 of the 314 initiatives in force, and that of centralism, since 269 are run by national "
-      "bodies, 16 by subnational governments and 14 by regional bodies. On continuity the evidence is indirect: in "
-      "five countries half or more of the initiatives are financed by development banks and donors, whose programmes "
+      f"report was found for {N['evaluation_found']} of the {N['records']} initiatives in force, and that of centralism, since {N['lv_national']} are run by national "
+      f"bodies, {N['lv_subnational']} by subnational governments and {N['lv_regional']} by regional bodies. On continuity the evidence is indirect: in "
+      f"{w(N['half_n'])} countries half or more of the initiatives are financed by development banks and donors, whose programmes "
       f"have fixed end dates {INVC}.")
     # 3. Structure
     E("Scale also differs within these groups", "Scale also differs within these groups. ECLAC's classification of "
@@ -276,7 +278,7 @@ def style_edits(body, ids):
       "ability", "Internationalization, as defined in the framework, includes the ability")
     E("In mixed economies, and in most island economies", "and 46.7 percent in Haiti (Graph 2; Table A.2).",
       "and 46.7 percent in Haiti (Graph 2; Table A.2). Agriculture, forestry and fishing is also the sector most often "
-      "targeted by the initiatives in force, with 75 of the 314 found in section 5, more than a third of them financed "
+      f"targeted by the initiatives in force, with {N['s_AGR']} of the {N['records']} found in section 5, more than a third of them financed "
       f"by development banks and donors {INVC}.")
     edit(body, "3.4 Implications of scale", "3.4 Implications of scale", "3.4 Economic scale and concentration risk", ids)
     # 4.1
@@ -297,7 +299,7 @@ def style_edits(body, ids):
     E("This history sets the first design rule", "and ECLAC's compilation of R&D tax incentives includes",
       "and the regional compilation of R&D tax incentives includes")
     E("This history sets the first design rule", "Loan guarantees carry contingent liabilities.",
-      "Loan guarantees carry contingent liabilities. Tax incentives are also common: they account for 49 of the 314 "
+      f"Loan guarantees carry contingent liabilities. Tax incentives are also common: they account for {N['i_Tax incentives']} of the {N['records']} "
       "initiatives in the inventory in section 5, all financed domestically, and none of the records reports their "
       "fiscal cost, which, where it is published at all, appears in tax expenditure statements and not in programme "
       f"budgets {INVC}.")
@@ -344,9 +346,9 @@ def style_edits(body, ids):
       "In STI, regional coordination")
     E("Governance sits at the foundation", "The mapping proposed in Section 5 would record, for each initiative, the "
       "level at which it is designed and the level at which it is delivered.",
-      "Practice does not yet follow this division. Of the 314 initiatives in the inventory in section 5, 269 are run "
-      "by national bodies, 16 by subnational governments and 14 by regional bodies, and development banks and donors "
-      f"run another 15 directly {INVC}. Regional delivery remains the exception, including in finance and quality "
+      f"Practice does not yet follow this division. Of the {N['records']} initiatives in the inventory in section 5, {N['lv_national']} are run "
+      f"by national bodies, {N['lv_subnational']} by subnational governments and {N['lv_regional']} by regional bodies, and development banks and donors "
+      f"run another {N['lv_external']} directly {INVC}. Regional delivery remains the exception, including in finance and quality "
       "infrastructure, where its logic is strongest.")
     E("The Geopolitics Commission sets three requirements", "The Geopolitics Commission sets three requirements for "
       "regional cooperation that apply here. Arrangements should reduce", "Three requirements for regional cooperation "
@@ -414,8 +416,8 @@ def style_edits(body, ids):
     E("The STI policy landscape in the Caribbean", "ECLAC's wider finding is that STI strategies tend to be "
       "declaratory,", "Across the region, STI strategies tend to be declaratory,")
     E("The STI policy landscape in the Caribbean", "remain little used (ECLAC, 2025a).",
-      "remain little used (ECLAC, 2025a). The inventory in section 5 finds 11 initiatives whose main field is STI in "
-      f"the 16 countries, 4 of them financed by development banks or donors {INVC}. The difference from the counts "
+      f"remain little used (ECLAC, 2025a). The inventory in section 5 finds {N['f_sti']} initiatives whose main field is STI in "
+      f"the {N['countries_with_records']} countries, {N['sti_donor']} of them financed by development banks or donors {INVC}. The difference from the counts "
       "in Graph 5 reflects definitions as well as coverage, since the inventory includes only initiatives aimed at "
       "firms or producers and excludes research funding for universities and public institutes.")
     E("Given a small research base", "ECLAC's guidance for countries at an early stage of STI policy is to build",
@@ -425,7 +427,7 @@ def style_edits(body, ids):
       "setting.", "Shared regional scientific infrastructure and diaspora networks for knowledge transfer extend the "
       f"same logic ({GEO}), since both pool capabilities that no single small State could build alone.")
     E("Few instruments. The Caribbean entries", "Few instruments. The Caribbean entries in ECLAC's database include",
-      f"Few instruments: 11 STI initiatives for firms in the inventory {INVC}. The Caribbean entries in the regional "
+      f"Few instruments: {N['f_sti']} STI initiatives for firms in the inventory {INVC}. The Caribbean entries in the regional "
       "database include")
     # 4.6
     E("ECLAC recommends aligning FDI attraction", "ECLAC recommends aligning FDI attraction with productive priorities, "
@@ -440,14 +442,14 @@ def style_edits(body, ids):
       "policy")
     E("In the Caribbean, foreign investment is already central", f"Tourism retains a limited share of rents locally "
       f"({GEO}).", f"Tourism retains a limited share of rents locally ({GEO}). Investment policy itself works mainly "
-      "through the tax system: 32 of the 40 investment initiatives in the inventory in section 5 are tax incentive "
-      f"regimes, and all 40 are financed domestically {INVC}.")
+      f"through the tax system: {N['inv_tax']} of the {N['f_investment_fdi']} investment initiatives in the inventory in section 5 are tax incentive "
+      f"regimes, and all {N['inv_dom']} are financed domestically {INVC}.")
     E("In the Caribbean, foreign investment is already central", "which the mapping should document before specific "
       "solutions are proposed.", "and documenting the terms of existing incentives across countries would be a first "
       "step toward such rules.")
     E("Incentive regimes, typically national", "Incentive regimes, typically national and delivered through the tax "
-      "system, to be confirmed by the mapping.", "National incentive regimes delivered through the tax system: 32 of "
-      f"40 investment initiatives in the inventory {INVC}.")
+      "system, to be confirmed by the mapping.", f"National incentive regimes delivered through the tax system: {N['inv_tax']} of "
+      f"{N['f_investment_fdi']} investment initiatives in the inventory {INVC}.")
     # 4.7
     E("ECLAC recommends coordinating digital transformation", "ECLAC recommends coordinating digital transformation "
       "efforts with productive development policies and scaling digital technology extension services (ECLAC, 2025c, "
@@ -463,16 +465,16 @@ def style_edits(body, ids):
       "island States, the Geopolitics Commission puts resilient infrastructure first:",
       "Three constraints bind in the Caribbean. The first is resilient infrastructure:")
     E("Three constraints bind in the Caribbean", "(Alleyne and others, 2017).", "(Alleyne and others, 2017). Few "
-      "current instruments address the firm side of this agenda: digital transformation is the main field of 8 of the "
-      "314 initiatives in the inventory, mostly small grant and training programmes, 3 of them financed by "
+      f"current instruments address the firm side of this agenda: digital transformation is the main field of {N['f_digital']} of the "
+      f"{N['records']} initiatives in the inventory, mostly small grant and training programmes, {N['digital_donor']} of them financed by "
       f"development banks or donors {INVC}.")
     E("To be established by the mapping. ECLAC recommends harmonizing", "To be established by the mapping. ECLAC "
       "recommends harmonizing regulations and developing sectoral policies for modern services",
-      f"Eight initiatives in the inventory, mostly grant and training programmes {INVC}. Harmonized regulation and "
+      f"{w(N['f_digital'], True)} initiatives in the inventory, mostly grant and training programmes {INVC}. Harmonized regulation and "
       "sectoral policies for modern services are the main regulatory proposals")
     # 4.8
-    E("Tourism is the dominant activity", "(Box 1).", "(Box 1). Of the 314 initiatives in the inventory in section 5, "
-      "26 target tourism, against 75 that target agriculture, forestry and fishing; the tourism initiatives are mostly "
+    E("Tourism is the dominant activity", "(Box 1).", f"(Box 1). Of the {N['records']} initiatives in the inventory in section 5, "
+      f"{N['s_TOUR']} target tourism, against {N['s_AGR']} that target agriculture, forestry and fishing; the tourism initiatives are mostly "
       f"hotel incentive regimes, training and small grant schemes {INVC}.")
     E("This concentration is a productivity question", "The Geopolitics Commission describes the Caribbean as one of "
       "the regions most vulnerable to these impacts", "The Caribbean is one of the regions most vulnerable to these "
@@ -490,7 +492,7 @@ def style_edits(body, ids):
       "small island developing States, are among the measures proposed for the subregion (")
     E("To be established by the mapping. A World Bank programme", "To be established by the mapping. A World Bank "
       "programme supports the blue economy of the Eastern Caribbean (World Bank, 2020).",
-      f"Twenty-six initiatives in the inventory target tourism, mostly hotel incentives, training and small grants "
+      f"{w(N['s_TOUR'], True)} initiatives in the inventory target tourism, mostly hotel incentives, training and small grants "
       f"{INVC}. A World Bank programme supports the blue economy of the Eastern Caribbean (World Bank, 2020), "
       f"including matching grants for small firms in fisheries, coastal tourism and waste management {INVC}.")
     # 4.9
@@ -508,7 +510,7 @@ def style_edits(body, ids):
       "projects and use guarantee funds to reduce credit rationing (ECLAC, 2025c, recommendations 6 and 7).",
       "Development banks can co-finance large strategic projects and use guarantee funds to reduce credit rationing "
       "(ECLAC, 2025c, recommendations 6 and 7). Finance is already the most frequent field of action in the "
-      "inventory, with 70 initiatives, 47 of them loans, credit lines, guarantees or equity and 21 financed by "
+      f"inventory, with {N['f_finance']} initiatives, {N['fin_credit']} of them loans, credit lines, guarantees or equity and {N['fin_donor']} financed by "
       f"development banks or donors {INVC}.")
     E("The four instruments above build", "The four instruments above build firm-level capabilities.",
       "The instruments discussed in sections 4.4 to 4.7 build firm-level capabilities.")
@@ -548,7 +550,7 @@ def style_edits(body, ids):
     E("Evaluation capacity and a learning approach", "The mapping in Section 5 would show how many Caribbean PDP "
       "instruments have been evaluated, by what method, and what became of them afterwards.",
       "The evidence on results is thin. The inventory in section 5 found a published evaluation or monitoring report "
-      f"for 2 of the 314 initiatives, both monitoring reports without a causal estimate {INVC}. The searches covered "
+      f"for {N['evaluation_found']} of the {N['records']} initiatives, both monitoring reports without a causal estimate {INVC}. The searches covered "
       "donor project pages, where evaluations are usually posted, so the gap is unlikely to be only a matter of search "
       "coverage, although evaluations commissioned by governments are often not published.")
     edit(body, "4.12 Lessons from small-state", "4.12 Lessons from small-state experience",
@@ -569,9 +571,9 @@ def style_edits(body, ids):
       "improving PDPs in the Caribbean then becomes a set of specific choices: which instruments to enlarge, which "
       "functions to move to the regional level, and which fiscal costs to make explicit.",
       "The first inventory of the initiatives in force qualifies the assessment that PDP efforts in the region are "
-      "marginal (ECLAC, 2025c). The Caribbean has a substantial number of initiatives, 314 in 16 countries and "
+      f"marginal (ECLAC, 2025c). The Caribbean has a substantial number of initiatives, {N['records']} in {N['countries_with_records']} countries and "
       "regional bodies, but few in the fields that would change its productive structure, little published "
-      "information on what they cost and achieve, and, in five countries, half or more of them financed by "
+      f"information on what they cost and achieve, and, in {w(N['half_n'])} countries, half or more of them financed by "
       f"development banks and donors {INVC}. Scaling up and improving PDPs in the Caribbean therefore becomes a set "
       "of specific choices: which instruments to enlarge, which functions to move to the regional level, which "
       "donor-financed programmes to take over with domestic or regional funds when external financing ends, and which "
@@ -612,6 +614,23 @@ TABLE3 = [("Field of action", "Ten fields of the framework, and its two foundati
           ("Start year and status", "Year; active, closed or unknown", "Continuity"),
           ("Evaluation", "Impact evaluation, other evaluation, monitoring report, none found", "Evidence on results"),
           ("Source and confidence", "Address and date of access; grade A, B or C", "Traceability")]
+
+
+def g11_list(n, low):
+    """Countries below a tenth (low) or at half or more of donor finance, with their shares, as Graph 11 shows them."""
+    import pandas as pd
+    fc = pd.read_csv(INV.D / "funder_by_country.csv", keep_default_na=False)
+    fc = fc[fc["iso3"] != "REG"].assign(s=lambda d: pd.to_numeric(d["donor_share_pct"]))
+    fc = fc[fc["s"] < 10] if low else fc[fc["s"] >= 50]
+    groups = []
+    for v, g in fc.sort_values(["s", "name"], ascending=[low, True]).groupby("s", sort=False):
+        names = INV.join_names(g["name"])
+        groups.append((names, v, len(g)))
+    parts = []
+    for i, (names, v, k) in enumerate(groups):
+        unit = " percent" if i == 0 else ""
+        parts.append(f"{names} ({v:.1f}{unit}{' each' if k > 1 else ''})")
+    return INV.join_names(parts)
 
 
 def section5(pkg, body, ids):
@@ -739,7 +758,7 @@ def section5(pkg, body, ids):
     out += M.heading_block(t, ids) + [chart("graph9", t["title"])] + M.notes_block(t, ids)
     P("The composition of the toolkit matches the diagnosis in section 3 more closely than might be expected. In the "
       "tourism and services and the mixed economies, productivity within sectors stagnated or fell in 2000–2019 while "
-      "reallocation added to growth, and most of the initiatives in force address access to finance and the "
+      "reallocation added to measured growth, and most of the initiatives in force address access to finance and the "
       "firm-level capabilities that determine productivity within existing activities. The same composition leaves "
       "little room for diversification. The instruments that would change what these economies produce, STI "
       "programmes, cluster initiatives and support for digitally traded services, are few, and the inventory contains "
@@ -768,16 +787,13 @@ def section5(pkg, body, ids):
     out += blk + M.notes_block(t, ids)
     H("5.6 External finance by country")
     g11_par = (f"Dependence on external finance varies widely between countries (Graph 11). Development banks and "
-               f"donors finance less than a tenth of the initiatives with a known funder in The Bahamas "
-               f"({n['d_BHS']:.1f} percent), Trinidad and Tobago ({n['d_TTO']:.1f}), Saint Kitts and Nevis "
-               f"({n['d_KNA']:.1f}) and Guyana ({n['d_GUY']:.1f}), and half or more in Grenada and Cuba "
-               f"({n['d_GRD']:.1f} each), Belize ({n['d_BLZ']:.1f}), Suriname ({n['d_SUR']:.1f}) and Haiti "
-               f"({n['d_HTI']:.1f}). Production type does not explain the pattern: the resource and energy group "
-               "includes both Guyana and Suriname, and the tourism and services group both The Bahamas and Grenada. "
-               "Fiscal space and administrative capacity are more plausible explanations, together with recent "
-               "shocks such as hurricanes, but the inventory alone cannot test them, and in Cuba and Haiti, with 8 "
-               "initiatives each whose funder is known, the shares rest on few observations.")
-    assert n["d_GRD"] == n["d_CUB"]
+               f"donors finance less than a tenth of the initiatives with a known funder in {g11_list(n, low=True)}, "
+               f"and half or more in {g11_list(n, low=False)}. Production type does not explain the pattern: the "
+               "resource and energy group includes both Guyana and Suriname, and the tourism and services group both "
+               "The Bahamas and Grenada. Fiscal space and administrative capacity are more plausible explanations, "
+               "together with recent shocks such as hurricanes, but the inventory alone cannot test them, and in Cuba "
+               f"and Haiti, with {n['k_CUB']} and {n['k_HTI']} initiatives whose funder is known, the shares rest on few "
+               "observations.")
     P(g11_par)
     P("Where development banks and donors finance half or more of the toolkit, the continuity problem discussed in "
       "section 4.11 becomes structural: a large part of the instruments in force ends with the donor cycle unless a "
@@ -812,7 +828,7 @@ def section5(pkg, body, ids):
       f"({n['info_budget_found_pct']} percent), a start year for {n['info_start_year_found']} of the {n['records']} "
       f"({n['info_start_year_found_pct']} percent), and a published evaluation or monitoring report for "
       f"{n['evaluation_found']}. Budgets were found more often for programmes financed by development banks and "
-      "donors (40 of 76) than for those financed by domestic budgets (28 of 139), since project documents state "
+      f"donors ({n['bud_dfi_found']} of {n['bud_dfi_app']}) than for those financed by domestic budgets ({n['bud_dom_found']} of {n['bud_dom_app']}), since project documents state "
       "amounts while national budgets seldom identify individual programmes. Official sources dated 2021 or later "
       f"confirm {n['info_confidence_A_pct']} percent of the records; the share is lowest in the tourism and services "
       f"economies ({n['tour_A_pct']} percent), and {n['confidence_C']} records rest on press and other secondary "
@@ -831,8 +847,9 @@ def section5(pkg, body, ids):
       "US$13.7 million and a single training programme have the same weight, and the shares in Graphs 10 and 11 are "
       "not shares of spending. Second, coverage depends on visibility. Governments that publish more, and in English, "
       "are better covered, and the range in the number of initiatives per country partly reflects publication. Third, "
-      "the shares of external finance are lower bounds, because loans and guarantees of development banks to "
-      "individual private banks were not searched systematically. The database is therefore a first inventory and "
+      "the shares of external finance are lower bounds. The searches covered the loans, guarantees and fund "
+      "investments of IDB Invest, the IFC and Proparco through private banks and other intermediaries, but those of "
+      "other development finance institutions are recorded only where they were found. The database is therefore a first inventory and "
       "not a census, and it should be presented as such until governments have reviewed their records (Wander and "
       "Carrillo, 2026).")
     for e in out:
@@ -867,8 +884,8 @@ def intro_roadmap(body, ids):
                            "of Caribbean economies and the sources of their labour productivity growth since 2000. "
                            "Section 4 reads the fields of action against Caribbean conditions: debt and vulnerability, "
                            "the external environment, governance and the level of delivery, and the main instruments. "
-                           "Section 5 reports a first inventory of 314 productive development initiatives in force in "
-                           "16 Caribbean countries and in regional bodies, and section 6 concludes.", ids, like))
+                           f"Section 5 reports a first inventory of {N['records']} productive development initiatives in force in "
+                           f"{N['countries_with_records']} Caribbean countries and in regional bodies, and section 6 concludes.", ids, like))
 
 
 def comment_texts(pkg, body):

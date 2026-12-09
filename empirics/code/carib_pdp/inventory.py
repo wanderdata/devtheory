@@ -74,7 +74,7 @@ def specs():
     fi, ff, fin, fc, st, info, tot = load()
     cats9 = [f"{l} ({int(n)})" for l, n in zip(fi["label"], fi["total"])]
     s = {"graph9": Spec("graph9", cats9, {c: fi[c].astype(int).tolist() for c in INSTR}, stacked="stacked",
-                        number_format="0", axis_min=0, axis_max=80, major_unit=10, height_in=3.9, gap=45)}
+                        number_format="0", axis_min=0, axis_max=100, major_unit=10, height_in=3.9, gap=45)}
     pf = _pct(ff, FUNDER)
     s["graph10a"] = Spec("graph10a", [f"{l} ({int(n)})" for l, n in zip(ff["label"], ff["total"])],
                          {c: pf[c].tolist() for c in FUNDER}, stacked="stacked", number_format="0",
@@ -140,6 +140,7 @@ def numbers():
     for iso in c.index:
         n[f"d_{iso}"] = c.loc[iso, "donor_share_pct"]
         n[f"r_{iso}"] = int(c.loc[iso, "records"])
+        n[f"k_{iso}"] = int(c.loc[iso, "known_funder"])
     st = st.set_index("production_type")
     for k in ("horizontal", "AGR", "TOUR", "MAN", "MIU", "OTH"):
         n[f"s_{k}"] = int(st.loc["All", k])
@@ -151,7 +152,45 @@ def numbers():
                 "start_year_found_pct", "confidence_A_pct"):
         n[f"info_{col}"] = i.loc["All", col]
     n["tour_A_pct"] = i.loc["Tourism and services economies", "confidence_A_pct"]
+    lv = pd.read_csv(D / "level.csv").set_index("level")["records"]
+    for k in lv.index:
+        n[f"lv_{k}"] = int(lv[k])
+    fr = pd.read_csv(D / "fragmentation.csv").set_index("item")["value"]
+    n["frag_initiatives"], n["frag_bodies"], n["frag_single"] = (int(fr[k]) for k in
+                                                                 ("initiatives", "bodies", "bodies_with_one"))
+    bf = pd.read_csv(D / "budget_by_funder.csv").set_index("main_funder")
+    for k, short in (("dfi_donor", "dfi"), ("domestic_public", "dom")):
+        n[f"bud_{short}_found"] = int(bf.loc[k, "budget_found"])
+        n[f"bud_{short}_app"] = int(bf.loc[k, "budget_applicable"])
+    fs = pd.read_csv(D / "funder_by_sector.csv").set_index("sector")
+    n["agr_dfi"] = int(fs.loc["AGR", "Development bank or donor"])
+    cc = c.drop(index="REG")
+    share = pd.to_numeric(cc["donor_share_pct"])
+    n["half_n"] = int((share >= 50).sum())
+    n["tenth_names"] = join_names(cc.loc[share < 10].sort_values("donor_share_pct", key=pd.to_numeric)["name"])
+    n["tenth_n"] = int((share < 10).sum())
     return n
+
+
+WORDS = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen".split()
+TENS = {20: "twenty", 30: "thirty", 40: "forty", 50: "fifty", 60: "sixty", 70: "seventy", 80: "eighty", 90: "ninety"}
+
+
+def word(k, cap=False):
+    """Number in words, as the report writes small numbers at the start of a sentence or as counts of countries."""
+    k = int(k)
+    if k < len(WORDS):
+        w = WORDS[k]
+    elif k < 100:
+        w = TENS[k - k % 10] + ("" if k % 10 == 0 else "-" + WORDS[k % 10])
+    else:
+        raise ValueError(k)
+    return w.capitalize() if cap else w
+
+
+def join_names(names):
+    names = list(names)
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
 
 
 def texts():
@@ -186,8 +225,9 @@ def texts():
                                 "Initiatives run by a national body with donor finance are counted under the "
                                 "country. Regional bodies: programmes covering more than one country. Countries "
                                 "are grouped by production type (section 3.1) and ordered within each group. The "
-                                "shares are lower bounds: loans and guarantees of development banks to individual "
-                                "private banks were not searched systematically.")]),
+                                "inventory includes the loans, guarantees and fund investments of IDB Invest, the IFC "
+                                "and Proparco through private financial intermediaries; those of other development "
+                                "finance institutions are included where found, so the shares are lower bounds.")]),
         "graph12": dict(label="Graph 12", title=f"{SCOPE}: information available on productive development "
                         f"initiatives, by production type, {PERIOD}", unit="(Percentages of initiatives)",
                         source=SOURCE,
