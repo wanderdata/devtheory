@@ -10,7 +10,7 @@ Run locally: `streamlit run apps/carib_pdp/app.py`. Streamlit Community Cloud: r
 | Results | Fields of action and instruments | Fields and instruments for any production type or country; treemap of fields by instrument coloured by donor share; Graph 9; sector-targeted initiatives against the structure of employment |
 | | Sources of finance | Graphs 10 and 11; instruments and funders in one country; lender groups by instrument; treemap of lender groups by country; concentration of external finance; budgets (preliminary) |
 | | Institutions and information | Level of the body that runs each initiative; dispersion across bodies, with a treemap of bodies within countries; budget and source information by country |
-| | Initiative explorer (off by default) | Filters by country, sector, field and funder, text search; treemap and table of the selection with source links; CSV download; full record details |
+| | Initiative explorer | Filters by country, sector, field and funder, text search; treemap and table of the selection with source links; CSV download; full record details |
 | Method | Data and method | Unit, coverage, classification, information grades, limits |
 
-The initiative explorer shows individual records and is switched off until governments have reviewed them (D-083, D-084). To switch it on, set the environment variable `CARIB_PDP_REGISTER=1` when running locally, or add `show_register = true` to the app's secrets on Streamlit Cloud. Shared theme: [`apps/common/theme.py`](../common/theme.py).
+The initiative explorer shows every record with its source; the records have not yet been reviewed by the governments concerned, and the page says so (D-085). Shared theme: [`apps/common/theme.py`](../common/theme.py).

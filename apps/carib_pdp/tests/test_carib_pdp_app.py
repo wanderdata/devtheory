@@ -9,7 +9,8 @@ from streamlit.testing.v1 import AppTest
 HERE = Path(__file__).resolve().parents[1]
 APP = str(HERE / "app.py")
 OUT = HERE.parents[1] / "empirics" / "output" / "carib_pdp" / "app"
-PAGES = ["views/home.py", "views/mix.py", "views/finance.py", "views/institutions.py", "views/data.py"]
+PAGES = ["views/home.py", "views/mix.py", "views/finance.py", "views/institutions.py", "views/explorer.py",
+         "views/data.py"]
 
 
 def run(page):
@@ -56,16 +57,7 @@ def test_treemap_tables_match_summary():
     assert lc["initiatives"].sum() == int(float(hl["dfi_donor"]))
 
 
-def test_explorer_hidden_by_default(monkeypatch):
-    monkeypatch.delenv("CARIB_PDP_REGISTER", raising=False)
-    at = AppTest.from_file(APP, default_timeout=180)
-    at.run()
-    with pytest.raises(ValueError):                                     # the page is not in the navigation
-        at.switch_page("views/explorer.py")
-
-
-def test_explorer_filters(monkeypatch):
-    monkeypatch.setenv("CARIB_PDP_REGISTER", "1")
+def test_explorer_filters():
     reg = pd.read_csv(OUT / "register.csv")
     at = AppTest.from_file(APP, default_timeout=180)
     at.run()

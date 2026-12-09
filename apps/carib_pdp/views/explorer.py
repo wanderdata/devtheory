@@ -1,11 +1,8 @@
 import streamlit as st
 
-from carib_lib import FUNDERS, TYPES, esc, footer, load, register_enabled, show, table, treemap
+from carib_lib import FUNDERS, TYPES, esc, footer, load, show, table, treemap
 
 st.title("Initiative explorer")
-if not register_enabled():
-    st.info("The register of individual initiatives will be published after governments have reviewed their records.")
-    st.stop()
 st.warning("The records below have not yet been reviewed by the governments concerned. Each value comes from the "
            "source linked in the record; corrections and missing initiatives are welcome.")
 

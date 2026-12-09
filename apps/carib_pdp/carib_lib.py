@@ -93,18 +93,6 @@ def table(df):
 SEQ = [[0, "#eaf1fb"], [1, "#174f96"]]          # single-hue sequential scale (blue), light = low
 
 
-def register_enabled():
-    """The initiative explorer is shown only when the author enables it (until governments have reviewed their
-    records): environment variable CARIB_PDP_REGISTER=1 or `show_register = true` in Streamlit secrets."""
-    import os
-    if os.environ.get("CARIB_PDP_REGISTER", "").lower() in ("1", "true", "yes"):
-        return True
-    try:
-        return bool(st.secrets.get("show_register", False))
-    except Exception:
-        return False
-
-
 def treemap(df, levels, value, colour=None, colour_of=None, hover_extra="", height=560, colourbar=None):
     """Treemap from a long table: `levels` from outer to inner, area = `value`.
     Colour either continuous (`colour` = (numerator, denominator) columns; each node shows 100 * num / den over
