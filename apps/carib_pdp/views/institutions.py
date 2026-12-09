@@ -1,7 +1,8 @@
 import plotly.graph_objects as go
 import streamlit as st
 
-from carib_lib import CATEGORICAL, LEVELS, bars_by_type, base_layout, footer, headline, profile, show, stacked_h
+from carib_lib import (CATEGORICAL, LEVELS, TYPE_COLOURS, bars_by_type, base_layout, footer, headline, load,
+                       profile, show, stacked_h, treemap)
 
 h = headline()
 st.title("Institutions and information")
@@ -35,6 +36,17 @@ show(fig, p[["name", "initiatives_own_bodies", "bodies", "bodies_with_one", "sin
              "initiatives_per_body"]],
      caption="Bodies: national, subnational and regional bodies that run at least one initiative (number in "
              "brackets). Initiatives run directly by development banks and donors are excluded.", key="inst_frag")
+
+st.markdown(
+    "The treemap shows the same bodies inside their countries. Each small rectangle is one body, sized by the number "
+    "of initiatives it runs; a country made of many rectangles of equal small size has a dispersed toolkit. Click a "
+    "production type or a country to open it.")
+bo = load("tm_bodies")
+fig = treemap(bo, ["production_type", "country", "entity_name"], "initiatives",
+              colour_of=lambda path: TYPE_COLOURS[path[0]], height=700)
+show(fig, bo.drop(columns="entity_id").rename(columns={"entity_name": "body"}),
+     caption="National, subnational and regional bodies, by production type and country. Initiatives run directly "
+             "by development banks and donors are excluded.", key="inst_treemap")
 
 st.subheader("Information available")
 st.markdown(

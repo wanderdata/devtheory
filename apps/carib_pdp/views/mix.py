@@ -2,7 +2,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from carib_lib import (CATEGORICAL, INSTR_COLOURS, INSTRUMENTS, TYPES, base_layout, footer, load, profile, show,
-                       stacked_h)
+                       stacked_h, treemap)
 
 st.title("Fields of action and instruments")
 st.markdown(
@@ -46,6 +46,21 @@ with c2:
     show(fig, i.rename(columns={"records": "initiatives"}),
          caption="Main instrument. Other instruments: regulation and standards, facilities, information and "
                  "promotion, and coordination platforms.", key="mix_instr")
+
+st.subheader("The whole toolkit in one view")
+st.markdown(
+    "Each rectangle is a field of action, divided by main instrument; its area is the number of initiatives. The "
+    "colour shows the share of initiatives with a known main funder that development banks and donors finance, from "
+    "light (domestic) to dark (external). Click a field to open it. Areas count initiatives, not money: a tax "
+    "incentive regime and a small training scheme have the same weight.")
+tm = load("tm_field_instrument")
+fig = treemap(tm, ["field_label", "instrument_group"], "initiatives", colour=("donor", "known"),
+              colourbar="Donor-<br>financed", height=600)
+show(fig, tm.rename(columns={"field_label": "field of action", "instrument_group": "instrument",
+                             "donor": "donor-financed", "known": "known funder",
+                             "donor_share_pct": "donor-financed, percent of known"}),
+     caption="All countries and regional bodies. Numbers on each rectangle: initiatives and percent financed by "
+             "development banks and donors.", key="mix_treemap")
 
 st.subheader("Field of action by instrument, all countries")
 fi = load("field_instrument")
