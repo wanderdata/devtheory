@@ -156,7 +156,28 @@ def test_inventory_tables_consistent(mods):
     assert num["top4"] / n > 2 / 3 and num["thin3"] / n < 0.1           # wording in section 5.4
     assert num["tax_dom"] == num["i_Tax incentives"] and num["inv_dom"] == num["f_investment_fdi"]
     five = [iso for iso in fc["iso3"] if iso != "REG" and float(fc.set_index("iso3").loc[iso, "donor_share_pct"]) >= 50]
-    assert len(five) == 5                                                 # "in five countries half or more"
+    assert len(five) == num["half_n"]                                     # "in five countries half or more"
+    # qualitative wording that the text keeps fixed while the numbers follow the tables
+    assert num["i_Technical assistance and training"] >= num["i_Grants and subsidies"] >= \
+        num["i_Credit, guarantees and equity"] >= num["i_Tax incentives"]  # order of instruments, section 5.4
+    assert 3 * num["agr_dfi"] > num["s_AGR"]                              # "more than a third", section 3.3
+    assert num["evaluation_found"] == 2                                   # "both monitoring reports", section 4.11
+    assert sum(num[f"lv_{k}"] for k in ("national", "subnational", "regional", "external")) == n
+    assert num["frag_single"] > num["frag_bodies"] / 2                    # "most of which run a single initiative"
+    assert 0 < num["tenth_n"] and num["d_GUY"] < num["d_SUR"]             # graph 11 paragraph and summary
+    s = inv.specs()
+    assert max(map(max, s["graph9"].series.values())) <= s["graph9"].axis_max or \
+        np.array(list(s["graph9"].series.values())).sum(axis=0).max() <= s["graph9"].axis_max
+
+
+def test_inventory_reference_values(mods):
+    """Published numbers of the report (Draft 6, D-082). Changing them is a decision: update D-082's successor."""
+    num = mods["inventory"].numbers()
+    assert (num["records"], num["dfi_donor"], num["known_funder"]) == (335, 97, 306)
+    assert (str(num["donor_share_pct"]), str(num["donor_or_regional_share_pct"])) == ("31.7", "35.9")
+    assert (num["frag_initiatives"], num["frag_bodies"], num["frag_single"]) == (294, 164, 101)
+    assert (num["lv_national"], num["lv_external"], num["f_finance"], num["fin_donor"]) == (269, 36, 91, 42)
+    assert (num["bud_dfi_found"], num["bud_dfi_app"], num["bud_dom_found"], num["bud_dom_app"]) == (60, 97, 28, 139)
 
 
 def test_inventory_specs(mods):
