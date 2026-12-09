@@ -1,0 +1,7 @@
+budget_basis,funder,Under 1 million,1 to 5 million,5 to 20 million,20 million or more,total
+allocated,Domestic public budget,0,0,0,1,1
+allocated,Development bank or donor,0,3,5,12,20
+multi_year_total,Domestic public budget,0,1,0,0,1
+multi_year_total,Regional body,1,0,3,1,5
+multi_year_total,Development bank or donor,4,3,7,12,26
+multi_year_total,Private or not found,0,1,0,0,1

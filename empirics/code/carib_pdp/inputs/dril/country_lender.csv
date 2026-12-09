@@ -1,0 +1,59 @@
+iso3,lender_group,records
+GUY,IDB Group,1
+GUY,European Union,2
+SUR,IDB Group,6
+SUR,World Bank Group,1
+SUR,Climate and environment funds,1
+SUR,United Nations agencies,1
+TTO,IDB Group,3
+TTO,European Union,1
+TTO,Other multilateral,1
+BHS,IDB Group,2
+BRB,IDB Group,3
+LCA,European Union,1
+LCA,United Nations agencies,1
+LCA,Taiwan,1
+VCT,Climate and environment funds,1
+VCT,United Nations agencies,1
+VCT,Taiwan,1
+ATG,Climate and environment funds,1
+ATG,United Nations agencies,1
+DMA,IDB Group,1
+DMA,China,1
+DMA,Other bilateral,1
+GRD,World Bank Group,2
+GRD,Climate and environment funds,3
+GRD,United Nations agencies,1
+GRD,Canada,1
+GRD,China,1
+KNA,Taiwan,1
+JAM,IDB Group,3
+JAM,World Bank Group,3
+JAM,European Union,1
+JAM,Climate and environment funds,1
+JAM,France,1
+JAM,Canada,1
+JAM,United States,1
+BLZ,IDB Group,3
+BLZ,World Bank Group,1
+BLZ,United Nations agencies,1
+BLZ,Taiwan,2
+BLZ,United Kingdom,1
+DOM,IDB Group,6
+DOM,World Bank Group,1
+DOM,European Union,1
+DOM,France,2
+DOM,United States,1
+DOM,Other multilateral,1
+HTI,World Bank Group,3
+HTI,United Nations agencies,2
+HTI,Canada,1
+CUB,European Union,1
+CUB,United Nations agencies,1
+CUB,Other bilateral,2
+REG,IDB Group,2
+REG,World Bank Group,3
+REG,European Union,4
+REG,Climate and environment funds,1
+REG,Canada,2
+REG,Other bilateral,2

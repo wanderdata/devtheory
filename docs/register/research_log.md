@@ -12,6 +12,8 @@ One entry per work session, newest first.
 
 **Key results:** 335 initiatives; donor share of initiatives with known funder 31.7 percent (26.7 in Draft 5), 35.9 with regional bodies; finance is the largest field with 91 initiatives, 42 of them donor-financed. The Dominican Republic (37.5 percent) and Jamaica (40.7) change most; only The Bahamas and Saint Kitts and Nevis remain below a tenth. Fragmentation figures are unchanged because the new operations are run directly by the lenders.
 
+**Later in the session (user):** make CaribbeanPDP public (the author released it as is, C-019 there; the visibility switch is the author's step because repository settings cannot be written from the workspace); build the app with the register withheld and budgets preliminary. Built `apps/carib_pdp/` with five pages and step 04 of the pipeline (D-083); every page passes AppTest and was checked in a browser screenshot.
+
 **What failed:** LibreOffice displayed footnote texts by id rather than by reference order, so the new 3.2 footnote showed under the section 5.5 reference in the rendered PDF; Word files were correct. Footnotes are now renumbered in reference order. Several figures in search extracts did not match the operation pages and were not used.
 
 ---

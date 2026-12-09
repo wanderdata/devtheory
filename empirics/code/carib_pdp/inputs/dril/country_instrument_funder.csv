@@ -1,0 +1,142 @@
+iso3,instrument,funder,records
+GUY,Grants and subsidies,Domestic public budget,5
+GUY,Grants and subsidies,Development bank or donor,1
+GUY,"Credit, guarantees and equity",Domestic public budget,1
+GUY,"Credit, guarantees and equity",Development bank or donor,1
+GUY,Tax incentives,Domestic public budget,2
+GUY,Technical assistance and training,Domestic public budget,6
+GUY,Technical assistance and training,Development bank or donor,1
+GUY,Other instruments,Domestic public budget,5
+SUR,Grants and subsidies,Domestic public budget,1
+SUR,Grants and subsidies,Development bank or donor,2
+SUR,"Credit, guarantees and equity",Domestic public budget,1
+SUR,"Credit, guarantees and equity",Development bank or donor,2
+SUR,"Credit, guarantees and equity",Private or not found,1
+SUR,Tax incentives,Domestic public budget,1
+SUR,Technical assistance and training,Domestic public budget,2
+SUR,Technical assistance and training,Development bank or donor,3
+SUR,Technical assistance and training,Private or not found,1
+SUR,Other instruments,Development bank or donor,2
+TTO,Grants and subsidies,Domestic public budget,12
+TTO,Grants and subsidies,Development bank or donor,1
+TTO,"Credit, guarantees and equity",Domestic public budget,4
+TTO,"Credit, guarantees and equity",Regional body,1
+TTO,"Credit, guarantees and equity",Development bank or donor,3
+TTO,Tax incentives,Domestic public budget,12
+TTO,Technical assistance and training,Domestic public budget,4
+TTO,Technical assistance and training,Development bank or donor,1
+TTO,Technical assistance and training,Private or not found,2
+TTO,Other instruments,Domestic public budget,4
+BHS,Grants and subsidies,Domestic public budget,8
+BHS,Grants and subsidies,Private or not found,1
+BHS,"Credit, guarantees and equity",Domestic public budget,2
+BHS,"Credit, guarantees and equity",Development bank or donor,2
+BHS,"Credit, guarantees and equity",Private or not found,1
+BHS,Tax incentives,Domestic public budget,6
+BHS,Technical assistance and training,Domestic public budget,3
+BHS,Technical assistance and training,Private or not found,1
+BHS,Other instruments,Domestic public budget,3
+BHS,Other instruments,Regional body,1
+BRB,Grants and subsidies,Domestic public budget,2
+BRB,"Credit, guarantees and equity",Domestic public budget,3
+BRB,"Credit, guarantees and equity",Development bank or donor,2
+BRB,Tax incentives,Domestic public budget,4
+BRB,Technical assistance and training,Domestic public budget,3
+BRB,Technical assistance and training,Private or not found,1
+BRB,Other instruments,Domestic public budget,6
+BRB,Other instruments,Development bank or donor,1
+BRB,Other instruments,Private or not found,1
+LCA,Grants and subsidies,Domestic public budget,1
+LCA,Grants and subsidies,Regional body,2
+LCA,"Credit, guarantees and equity",Development bank or donor,1
+LCA,Tax incentives,Domestic public budget,3
+LCA,Technical assistance and training,Domestic public budget,2
+LCA,Technical assistance and training,Development bank or donor,2
+LCA,Technical assistance and training,Private or not found,2
+VCT,Grants and subsidies,Domestic public budget,2
+VCT,Grants and subsidies,Development bank or donor,1
+VCT,Tax incentives,Domestic public budget,2
+VCT,Technical assistance and training,Domestic public budget,2
+VCT,Technical assistance and training,Development bank or donor,1
+VCT,Technical assistance and training,Private or not found,2
+VCT,Other instruments,Domestic public budget,2
+VCT,Other instruments,Regional body,1
+VCT,Other instruments,Development bank or donor,1
+ATG,Grants and subsidies,Development bank or donor,1
+ATG,"Credit, guarantees and equity",Domestic public budget,1
+ATG,"Credit, guarantees and equity",Development bank or donor,1
+ATG,Tax incentives,Domestic public budget,2
+ATG,Technical assistance and training,Domestic public budget,2
+ATG,Technical assistance and training,Regional body,1
+ATG,Other instruments,Domestic public budget,2
+ATG,Other instruments,Regional body,1
+DMA,Grants and subsidies,Domestic public budget,2
+DMA,"Credit, guarantees and equity",Domestic public budget,1
+DMA,Tax incentives,Domestic public budget,1
+DMA,Technical assistance and training,Domestic public budget,1
+DMA,Technical assistance and training,Development bank or donor,2
+DMA,Technical assistance and training,Private or not found,1
+DMA,Other instruments,Domestic public budget,3
+DMA,Other instruments,Development bank or donor,1
+GRD,Grants and subsidies,Domestic public budget,3
+GRD,Grants and subsidies,Development bank or donor,5
+GRD,"Credit, guarantees and equity",Domestic public budget,1
+GRD,"Credit, guarantees and equity",Development bank or donor,1
+GRD,"Credit, guarantees and equity",Private or not found,2
+GRD,Tax incentives,Domestic public budget,1
+GRD,Technical assistance and training,Development bank or donor,2
+GRD,Technical assistance and training,Private or not found,2
+GRD,Other instruments,Domestic public budget,3
+KNA,Grants and subsidies,Domestic public budget,4
+KNA,"Credit, guarantees and equity",Domestic public budget,1
+KNA,"Credit, guarantees and equity",Private or not found,1
+KNA,Tax incentives,Domestic public budget,2
+KNA,Technical assistance and training,Domestic public budget,1
+KNA,Other instruments,Domestic public budget,3
+KNA,Other instruments,Development bank or donor,1
+KNA,Other instruments,Private or not found,1
+JAM,Grants and subsidies,Domestic public budget,2
+JAM,Grants and subsidies,Development bank or donor,2
+JAM,"Credit, guarantees and equity",Domestic public budget,3
+JAM,"Credit, guarantees and equity",Development bank or donor,6
+JAM,Tax incentives,Domestic public budget,4
+JAM,Technical assistance and training,Domestic public budget,4
+JAM,Technical assistance and training,Development bank or donor,3
+JAM,Technical assistance and training,Private or not found,1
+JAM,Other instruments,Domestic public budget,3
+BLZ,Grants and subsidies,Development bank or donor,3
+BLZ,Grants and subsidies,Private or not found,1
+BLZ,"Credit, guarantees and equity",Regional body,1
+BLZ,"Credit, guarantees and equity",Development bank or donor,2
+BLZ,Tax incentives,Domestic public budget,2
+BLZ,Technical assistance and training,Domestic public budget,2
+BLZ,Technical assistance and training,Development bank or donor,2
+BLZ,Other instruments,Development bank or donor,1
+DOM,Grants and subsidies,Domestic public budget,3
+DOM,"Credit, guarantees and equity",Domestic public budget,3
+DOM,"Credit, guarantees and equity",Development bank or donor,12
+DOM,Tax incentives,Domestic public budget,5
+DOM,Technical assistance and training,Domestic public budget,6
+DOM,Technical assistance and training,Private or not found,4
+DOM,Other instruments,Domestic public budget,3
+DOM,Other instruments,Private or not found,1
+HTI,Grants and subsidies,Domestic public budget,1
+HTI,Grants and subsidies,Development bank or donor,1
+HTI,"Credit, guarantees and equity",Development bank or donor,2
+HTI,"Credit, guarantees and equity",Private or not found,1
+HTI,Tax incentives,Domestic public budget,1
+HTI,Technical assistance and training,Domestic public budget,1
+HTI,Technical assistance and training,Development bank or donor,3
+HTI,Technical assistance and training,Private or not found,1
+CUB,Grants and subsidies,Development bank or donor,1
+CUB,"Credit, guarantees and equity",Domestic public budget,2
+CUB,Tax incentives,Domestic public budget,1
+CUB,Technical assistance and training,Domestic public budget,1
+CUB,Technical assistance and training,Development bank or donor,3
+REG,Grants and subsidies,Regional body,1
+REG,Grants and subsidies,Development bank or donor,5
+REG,"Credit, guarantees and equity",Regional body,1
+REG,"Credit, guarantees and equity",Development bank or donor,4
+REG,Technical assistance and training,Regional body,3
+REG,Technical assistance and training,Development bank or donor,5
+REG,Technical assistance and training,Private or not found,1
