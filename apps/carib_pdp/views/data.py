@@ -30,7 +30,8 @@ C: press or other secondary sources only ({h['confidence_C']} records).
 Limits. The inventory counts initiatives, not money, and reflects what is published: governments that publish more,
 and in English, are better covered. The share of external finance is a lower bound. Budgets are recorded as published,
 in local currency, for about a third of initiatives with a budget line, and any analysis of them is preliminary. The
-records have not yet been reviewed by the governments concerned; a register of individual initiatives will be added
-to this site after that review.
+records have not yet been reviewed by the governments concerned. The initiative explorer shows every record with its
+source so that governments and other readers can check them; corrections and missing initiatives will be added as new
+versions of the records.
 """)
 footer()

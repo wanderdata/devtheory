@@ -5,7 +5,6 @@ Streamlit Community Cloud: main file path = apps/carib_pdp/app.py
 """
 import streamlit as st
 
-from carib_lib import register_enabled
 
 st.set_page_config(page_title="Caribbean PDP inventory", page_icon="📋", layout="wide")
 
@@ -15,7 +14,8 @@ pages = {
         st.Page("views/mix.py", title="Fields of action and instruments", url_path="mix"),
         st.Page("views/finance.py", title="Sources of finance", url_path="finance"),
         st.Page("views/institutions.py", title="Institutions and information", url_path="institutions"),
-    ] + ([st.Page("views/explorer.py", title="Initiative explorer", url_path="explorer")] if register_enabled() else []),
+        st.Page("views/explorer.py", title="Initiative explorer", url_path="explorer"),
+    ],
     "Method": [st.Page("views/data.py", title="Data and method", url_path="data")],
 }
 st.navigation(pages).run()

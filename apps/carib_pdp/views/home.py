@@ -52,6 +52,7 @@ show(fig, p[["name", "production_type", "records"] + FUNDERS],
      caption="Countries grouped by production type, as in the report; regional bodies: programmes covering more "
              "than one country. Counts of initiatives, not amounts.", key="home_countries")
 
-st.info("The register of individual initiatives will be added after governments have reviewed their records. "
-        f"The records, sources and search logs are kept at {REPO}.")
+st.info("Every initiative, with its source, can be consulted in the initiative explorer. The records have not yet "
+        "been reviewed by the governments concerned; corrections and missing initiatives are welcome. The records, "
+        f"sources and search logs are kept at {REPO}.")
 footer()
