@@ -15,6 +15,8 @@ initiatives. Shares of external finance use initiatives with a known main funder
     budget_usd_bands.csv, budget_by_funder.csv  budget information (preliminary)
     register.csv              one row per initiative (CaribbeanPDP C-021), shown in the app only when enabled
     tm_field_instrument.csv, tm_lender_country.csv, tm_bodies.csv  data of the treemaps
+    circles.csv               nested circle layout: countries, the bodies in each, their initiatives (circlify)
+    modern.csv                competitive and risk-capital schemes (inputs/modern_instruments.csv, D-087)
     field_instrument.csv, funder_by_field.csv, funder_by_instrument.csv, sector_by_type.csv,
     information.csv           the report's graphs 9 to 12 and table 5, unchanged
 """
@@ -111,6 +113,42 @@ def treemaps(r):
     return fi, lc, bo
 
 
+def circles(r):
+    """Circle packing of countries (and regional programmes), the bodies that run initiatives in each, and the
+    initiatives of each body (all of equal size). Coordinates in a unit circle; deterministic for given input."""
+    import circlify
+    order = {t: i for i, t in enumerate(["Resource and energy economies", "Tourism and services economies",
+                                         "Mixed economies", "Other Caribbean economies", "Regional"])}
+    data = []
+    for iso, g in sorted(r.groupby("iso3"), key=lambda kv: (-len(kv[1]), kv[0])):
+        ents = []
+        for eid, e in sorted(g.groupby("entity_id"), key=lambda kv: (-len(kv[1]), kv[0])):
+            kids = [{"id": f"{iso}|{eid}|{rid}", "datum": 1} for rid in sorted(e["record_id"])]
+            ents.append({"id": f"{iso}|{eid}", "datum": len(e), "children": kids})
+        data.append({"id": iso, "datum": len(g), "children": ents})
+    out = circlify.circlify(data, show_enclosure=False, target_enclosure=circlify.Circle(x=0, y=0, r=1))
+    rec = r.set_index("record_id")
+    ent = r.drop_duplicates(["iso3", "entity_id"]).set_index(["iso3", "entity_id"])
+    rows = []
+    for c in out:
+        parts = c.ex["id"].split("|")
+        iso = parts[0]
+        row = dict(level=c.level, iso3=iso, x=round(c.x, 6), y=round(c.y, 6), r=round(c.r, 6), initiatives=c.ex["datum"])
+        if len(parts) >= 2:
+            row.update(entity_id=parts[1], entity_name=ent.loc[(iso, parts[1]), "entity_name"],
+                       donor_unit=parts[1].startswith("DON-"))
+        if len(parts) == 3:
+            x = rec.loc[parts[2]]
+            row.update(record_id=parts[2], initiative_name=x["initiative_name"], funder_group=x["funder_group"],
+                       field_label=x["field_label"])
+        rows.append(row)
+    c = pd.DataFrame(rows)
+    names = r.drop_duplicates("iso3").set_index("iso3")
+    c["country"] = c["iso3"].map(names["country"])
+    c["production_type"] = c["iso3"].map(names["production_type"])
+    return c.sort_values(["level", "iso3"]).reset_index(drop=True)
+
+
 def main():
     APP.mkdir(parents=True, exist_ok=True)
     n = INV.numbers()
@@ -119,7 +157,26 @@ def main():
             "info_budget_found", "info_budget_applicable", "info_budget_found_pct", "info_confidence_A_pct",
             "frag_initiatives", "frag_bodies", "frag_single", "lv_national", "lv_subnational", "lv_regional",
             "lv_external", "half_n", "s_horizontal"]
-    pd.DataFrame({"item": keys, "value": [n[k] for k in keys]}).to_csv(APP / "headline.csv", index=False)
+    vals = [n[k] for k in keys]
+    reg0 = pd.read_csv(D / "register.csv", keep_default_na=False)
+    mod0 = pd.read_csv(INPUTS / "modern_instruments.csv")
+    mf = reg0.set_index("record_id").loc[mod0["record_id"], "main_funder"]
+    rl = reg0[reg0["level"] == "regional"]
+    extra = {"modern": len(mod0), "modern_dfi": int((mf == "dfi_donor").sum()),
+             "modern_domestic": int((mf == "domestic_public").sum()), "modern_regional": int((mf == "regional_body").sum()),
+             "modern_nf": int((mf == "NF").sum()), "tax": n["i_Tax incentives"], "tax_sti": n["tax_sti"],
+             "tax_fields": n["tax_fields"], "inv_tax": n["inv_tax"], "f_finance": n["f_finance"],
+             "fin_credit": n["fin_credit"], "f_tech_extension": n["f_tech_extension"],
+             "f_entrepreneurship": n["f_entrepreneurship"], "f_sti": n["f_sti"], "f_digital": n["f_digital"],
+             "ext_agr": int(((reg0["field"] == "tech_extension") & (reg0["sector"] == "AGR")).sum()),
+             "s_targeted": n["records"] - n["s_horizontal"], "s_AGR": n["s_AGR"], "s_TOUR": n["s_TOUR"],
+             "s_MAN": n["s_MAN"], "s_OTH": n["s_OTH"],
+             "reg_records": int((reg0["iso3"] == "REG").sum()),
+             "reg_regional_dfi": int((rl["main_funder"] == "dfi_donor").sum()),
+             "reg_regional_own": int((rl["main_funder"] == "regional_body").sum()),
+             "reg_bodies": int(rl["entity_id"].nunique())}
+    pd.DataFrame({"item": keys + list(extra), "value": vals + list(extra.values())}).to_csv(APP / "headline.csv",
+                                                                                           index=False)
     prof = country_profile()
     prof.to_csv(APP / "country_profile.csv", index=False)
     names = prof.set_index("iso3")[["name", "production_type"]]
@@ -135,6 +192,12 @@ def main():
     reg.to_csv(APP / "register.csv", index=False)
     for name, t in zip(("tm_field_instrument", "tm_lender_country", "tm_bodies"), treemaps(reg)):
         t.to_csv(APP / f"{name}.csv", index=False)
+    circles(reg).to_csv(APP / "circles.csv", index=False)
+    mod = pd.read_csv(INPUTS / "modern_instruments.csv").merge(
+        reg[["record_id", "country", "initiative_name", "funder_group", "funder_name", "field_label"]],
+        on="record_id", how="left", validate="1:1")
+    assert mod["country"].notna().all(), "modern_instruments.csv lists a record not in the register"
+    mod.to_csv(APP / "modern.csv", index=False)
     for f in ("lender_instrument", "budget_usd_bands", "budget_by_funder", "funder_by_instrument", "sector_by_type",
               "information", "level"):
         shutil.copyfile(D / f"{f}.csv", APP / f"{f}.csv")

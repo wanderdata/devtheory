@@ -1,0 +1,5 @@
+# Competitive and risk-capital schemes (D-087)
+
+`modern_instruments.csv` lists the initiatives of the inventory whose funds reach firms through a competition (challenge funds, competitive or matching grants awarded by call or pitch round, business plan competitions, calls for proposals) or as equity, seed, angel or venture capital. The list was built by searching names and notes of all records for the terms call for proposals, competitive, competition, pitch, matching, challenge fund, innovation fund, seed, angel, venture and equity (in English and Spanish), and reading each hit. Excluded after reading: schemes whose recipients are organisations rather than firms (REG-0004, REG-0005), programmes where equity or venture capital is one component of technical assistance (REG-0006), matches on "competitiveness" or on matching firms with lenders (JAM-0004, GUY-0021, SUR-0008), and business training (CUB-0007).
+
+The inventory does not code instrument design, so schemes of this kind whose records do not use these words are missed; the count is a lower bound. Coding instrument design for all records would require a codebook change in wanderdata/CaribbeanPDP.
