@@ -4,6 +4,18 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-10 — Session 37: findings page of the Caribbean PDP app
+
+**Prompt (user):** a dashboard built around the messages of the note to Nicolo (dispersion, distribution across fields, evaluation, scarce modern instruments against common tax incentives, regional initiatives), plus a sector message; dispersion as nested circles of countries, bodies and initiatives, not a treemap.
+
+**Done:** kept one app and added a landing page with six findings (D-087); circle-packing layout computed in step 04; reviewed list of competitive and risk-capital schemes with its rule; tests for every number quoted and for the geometry of the circles.
+
+**Key results:** 16 competitive or risk-capital schemes (12 financed by development banks and donors, 3 by national budgets, 1 not established) against 49 tax incentive regimes, one aimed mainly at R&D. Technology extension is mostly agricultural (43 of 56). 198 of 335 initiatives are horizontal; of the 137 that target a sector, 75 target agriculture. 20 initiatives cover more than one country, 14 of them run by ten regional bodies.
+
+**What failed:** the count of nine competitive schemes, all externally financed, given to the author on 9 December for an e-mail, was too low and partly wrong; a wider search of record text and a reading of each hit gave 16, three of them domestically financed. Corrected here (D-087).
+
+---
+
 ## 2026-12-09 — Session 36: development-bank pass and Draft 6 of the Caribbean PDP report
 
 **Prompt (user):** run the development-bank pass, add the structural-term footnote (outward facing), and propose a structure and analyses for an app before building it.

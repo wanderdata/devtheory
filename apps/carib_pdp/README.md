@@ -6,7 +6,8 @@ Run locally: `streamlit run apps/carib_pdp/app.py`. Streamlit Community Cloud: r
 
 | Section | Page | Content |
 |---|---|---|
-| Overview | The inventory at a glance | Totals, main results, initiatives by country and main funder |
+| Overview | Six findings | Dispersion across bodies (nested circles of countries, bodies and initiatives), distribution across fields, sector targeting, evaluation and information, competitive grants and risk capital against tax incentives, regional initiatives |
+| | The inventory at a glance | Totals, main results, initiatives by country and main funder |
 | Results | Fields of action and instruments | Fields and instruments for any production type or country; treemap of fields by instrument coloured by donor share; Graph 9; sector-targeted initiatives against the structure of employment |
 | | Sources of finance | Graphs 10 and 11; instruments and funders in one country; lender groups by instrument; treemap of lender groups by country; concentration of external finance; budgets (preliminary) |
 | | Institutions and information | Level of the body that runs each initiative; dispersion across bodies, with a treemap of bodies within countries; budget and source information by country |

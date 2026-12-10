@@ -9,7 +9,8 @@ import streamlit as st
 st.set_page_config(page_title="Caribbean PDP inventory", page_icon="📋", layout="wide")
 
 pages = {
-    "Overview": [st.Page("views/home.py", title="The inventory at a glance", default=True)],
+    "Overview": [st.Page("views/findings.py", title="Six findings", default=True),
+                 st.Page("views/home.py", title="The inventory at a glance", url_path="glance")],
     "Results": [
         st.Page("views/mix.py", title="Fields of action and instruments", url_path="mix"),
         st.Page("views/finance.py", title="Sources of finance", url_path="finance"),
