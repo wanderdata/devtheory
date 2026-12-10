@@ -31,8 +31,15 @@ LEVELS = {"national": "National bodies", "subnational": "Subnational governments
 
 
 @st.cache_data
+def _read(path, mtime):
+    return pd.read_csv(path, keep_default_na=False, na_values=[""])
+
+
 def load(name):
-    return pd.read_csv(APP / f"{name}.csv", keep_default_na=False, na_values=[""])
+    """Read an output table; the cache is keyed on the file's modification time, so a redeployment that updates
+    the outputs without restarting the app does not serve stale tables."""
+    path = APP / f"{name}.csv"
+    return _read(path, path.stat().st_mtime_ns)
 
 
 def headline():
