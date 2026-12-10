@@ -12,7 +12,7 @@ One entry per work session, newest first.
 
 **Key results:** 16 competitive or risk-capital schemes (12 financed by development banks and donors, 3 by national budgets, 1 not established) against 49 tax incentive regimes, one aimed mainly at R&D. Technology extension is mostly agricultural (43 of 56). 198 of 335 initiatives are horizontal; of the 137 that target a sector, 75 target agriculture. 20 initiatives cover more than one country, 14 of them run by ten regional bodies.
 
-**What failed:** the count of nine competitive schemes, all externally financed, given to the author on 9 December for an e-mail, was too low and partly wrong; a wider search of record text and a reading of each hit gave 16, three of them domestically financed. Corrected here (D-087).
+**What failed:** the count of nine competitive schemes, all externally financed, given to the author on 9 December for an e-mail, was too low and partly wrong; a wider search of record text and a reading of each hit gave 16, three of them domestically financed. Corrected here (D-087). After deployment the findings page failed with a KeyError: Streamlit Cloud pulled the new code without restarting, and the cached tables were the old ones. The table cache is now keyed on each file's modification time.
 
 ---
 
