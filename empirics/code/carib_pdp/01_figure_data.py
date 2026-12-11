@@ -9,6 +9,10 @@
     s34_employment.csv     Section 3.4: total employment by country, 2024 (ILO modelled)
     box1_sectors.csv       Box 1: sector contributions to the within and structural terms, tourism and
                            services economies pooled, 2000-2019 and 2019-2024, three price bases (D-073)
+    g1_full_period.csv     McMillan-Rodrik terms (pp/yr) for 2000-2024 at chained prices, by country and pooled
+                           by production type (D-088). Pooled terms are computed over the whole span; country
+                           terms, which the lp pipeline reports only by sub-period, are the year-weighted mean
+                           of 2000-2019 and 2019-2024, exact because chained terms are means of annual terms.
     box1_relprices.csv     Box 1: change in relative productivity of trade, restaurants and hotels and of
                            other services, split into real and relative-price parts, 2000-2019 (lp step 09)
 
@@ -80,6 +84,41 @@ def sector_table(panel, members, year):
     return g.reset_index()
 
 
+FULL = (2000, 2024)
+
+
+def full_period(panel, g1):
+    """2000-2024 at chained prices (D-088). Chained terms are means of annual contributions, so the full-span
+    term equals the year-weighted mean of the sub-period terms; pooled terms are computed directly and checked."""
+    t0, T = FULL
+    subs = [p for p in PERIODS if p[0] >= t0 and p[1] <= T]
+    assert subs[0][0] == t0 and subs[-1][1] == T and all(a[1] == b[0] for a, b in zip(subs, subs[1:]))
+    ch = g1[g1["base"] == "chained"]
+    terms = ["growth_pp", "within_pp", "struct_pp", "static_pp", "dynamic_pp"]
+    rows = []
+    for (unit, name), g in ch.groupby(["unit", "name"]):
+        g = g.set_index("period")
+        w = {period_label(*p): (p[1] - p[0]) / (T - t0) for p in subs}
+        if not set(w) <= set(g.index):
+            continue
+        r = {k: sum(g.loc[lab, k] * wt for lab, wt in w.items()) for k in terms}
+        first = g.iloc[0]
+        rows.append(dict(type=first["type"], unit=unit, iso3=first["iso3"], name=name, members=first["members"],
+                         period=period_label(t0, T), base="chained", **r))
+    out = pd.DataFrame(rows)
+    for t, members in TYPES.items():          # pooled: compute over the whole span and check the identity
+        m = [c for c in members if c in set(panel["iso3"]) and c not in NO_POOL]
+        if not m:
+            continue
+        direct, _ = summ.pooled_period(panel, m, t0, T, "chained")
+        i = out.index[(out["unit"] == "type") & (out["name"] == t)][0]
+        for k, d in (("growth_pp", "growth"), ("within_pp", "within"), ("struct_pp", "struct")):
+            assert abs(out.at[i, k] - direct[d]) < 1e-9, (t, k, out.at[i, k], direct[d])
+    order = {t: i for i, t in enumerate(TYPES)}
+    return out.sort_values(["type", "unit", "name"], key=lambda s: s.map(order) if s.name == "type" else s,
+                           ascending=[True, False, True]).reset_index(drop=True)
+
+
 def main():
     DATA.mkdir(parents=True, exist_ok=True)
     panel = summ.load_panel("A")
@@ -95,6 +134,7 @@ def main():
                               key=lambda s: s.map(order) if s.name == "type" else s,
                               ascending=[True, True, True, False, True])
     g1.to_csv(DATA / "g1_decomposition.csv", index=False)
+    full_period(panel, g1).to_csv(DATA / "g1_full_period.csv", index=False)
 
     rows = []
     for t, members in TYPES.items():
