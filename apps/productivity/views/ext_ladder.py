@@ -12,7 +12,7 @@ st.markdown(
     "Each working-age person (15 and over) is placed at the output per worker of the sector they work in; people "
     "who are not employed are placed at zero. Sorting everyone from lowest to highest gives a ladder: the width of "
     "each step is the sector's share of the working-age population, its height the sector's output per worker. "
-    "The area under the ladder equals output per working-age person. Unlike the ladder on the *Sectors and "
+    "The area under the ladder equals output per working-age person, $Y/PET = \\sum_i (Y_i/L_i)(L_i/PET)$; the *Output per working-age person* page splits its growth into within-sector productivity, structural change and the employment rate. Unlike the ladder on the *Sectors and "
     "structural change* page, which covers employed workers only, this one includes everyone aged 15 and over.\n\n"
     "Comparing the ladder at the start and end of a period gives a verdict that does not depend on how gains at "
     "different points are weighted:\n"

@@ -10,13 +10,32 @@ st.title("Output per working-age person")
 st.markdown(
     "Output per worker leaves out people who are not working. Output per working-age person (ages 15 and "
     "over) includes them, and it changes for two reasons: output per worker changes, or the share of the "
-    "working-age population in work changes. In logs the two add up exactly:\n\n"
-    "growth of output per working-age person = within-sector productivity + structural change + employment rate\n\n"
-    "The first two terms are the decomposition on the *Period decompositions* page, rescaled to log points so "
-    "that the three add up. Value added is at initial-year prices of each period. Two further terms are shown "
-    "in the table but are not part of this sum: the change in the working-age share of the population "
-    "(demographics; add it to get output per person) and the gain from the terms of trade (add it to get real "
-    "income rather than output).")
+    "working-age population in work changes. Write $Y$ for value added, $L$ for employment, $PET$ for the population "
+    "aged 15 and over and $N$ for the total population; for sector $i$, $p_i = Y_i/L_i$ is output per worker and "
+    "$s_i = L_i/L$ its share of employment. Output per working-age person is the product of output per worker "
+    "$P = Y/L$ and the employment rate $E = L/PET$:")
+st.latex(r"\frac{Y}{PET}=\frac{Y}{L}\cdot\frac{L}{PET}=P\,E=\sum_i p_i\,\frac{L_i}{PET}.")
+st.markdown(
+    "The last form is the one drawn on the *Ladder of the working-age population* page: each sector's output per "
+    "worker weighted by its share of the working-age population, with people not employed at zero, so that the "
+    "area under the ladder is $Y/PET$. In log changes the two factors add up exactly:")
+st.latex(r"\Delta\ln\frac{Y}{PET}=\underbrace{\Delta\ln P}_{\text{output per worker}}"
+         r"+\underbrace{\Delta\ln E}_{\text{employment rate}}.")
+st.markdown(
+    "The change in output per worker is split by sector, as on the *Period decompositions* page, into growth "
+    "within sectors at initial employment shares and structural change, the shift of employment between sectors "
+    "(itself the sum of a static and a dynamic term):")
+st.latex(r"\Delta P=\underbrace{\sum_i s_{i,0}\,\Delta p_i}_{\text{within}}"
+         r"+\underbrace{\sum_i p_{i,0}\,\Delta s_i}_{\text{static}}"
+         r"+\underbrace{\sum_i \Delta p_i\,\Delta s_i}_{\text{dynamic}}.")
+st.markdown(
+    "The shift-share terms are in levels and have no exact log form, so each, as a share of $P_0$, is multiplied by the same factor, "
+    "$\\Delta\\ln P\\,/\\,(\\Delta P/P_0)$, so that within and structural change add up to $\\Delta\\ln P$. The chart therefore shows three terms "
+    "that sum to the growth of output per working-age person: within-sector productivity, structural change and "
+    "the employment rate, in log points per year. Value added is at initial-year prices of each period. Two "
+    "further terms are shown in the data table but are not part of this sum: the change in the working-age share "
+    "of the population, $\\Delta\\ln(PET/N)$, which added to the total gives the growth of output per person, and the gain "
+    "from the terms of trade, which added to output per person gives real income.")
 
 t = load_extra("ladder", "terms")
 if t.empty:
@@ -55,7 +74,7 @@ show(fig, x[[c for c in cols if c in x.columns]].rename(columns=cols).round(2),
              "the trade balance deflated by import prices; the data table also gives the result with the average of "
              "export and import prices, which differs little.")
 
-st.subheader("How much does the employment rate matter, and over what horizon?")
+st.subheader("Output per worker and the employment rate over windows of different length")
 h = load_extra("ladder", "horizon")
 samples = list(dict.fromkeys(h["sample"]))
 smp = st.radio("Countries", samples, horizontal=True, key="hz_sample")

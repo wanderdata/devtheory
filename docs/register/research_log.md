@@ -4,6 +4,18 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-11 — Session 38: decomposition of output per working-age person written out in the productivity app
+
+**Prompt (user):** after a discussion of an email thread in the Division on whether productive development should be defined by labour productivity alone or by output per working-age person, make the decomposition Y/PET = (Y/L)(L/PET), with Y/L expanded by sector, clear in the outward-facing app; decide between a note, a changed chart or a new one.
+
+**Done:** the existing *Output per working-age person* page already charts within, structural and employment-rate terms and the horizon statistics, so no chart was added. The page now writes the identities in LaTeX and states the log rescaling of the shift-share terms as implemented; the *Ladder* page states that its area is Y/PET and links to the decomposition; the horizon heading is no longer a question (D-088). Checked with AppTest and browser screenshots of both pages.
+
+**Key results (read from `empirics/output/lac_lp/ladder/horizon.csv`, all countries, pooled windows 1991–2024):** the productivity and employment-rate terms have opposite signs in 0.50 of 1-year windows and 0.41 of 20-year windows; the employment-rate term is the larger in 0.34 and 0.13; its share of the variance of growth of output per working-age person is 0.27 and 0.08; productivity rose while output per working-age person fell in 0.06 and 0.02.
+
+**What failed:** nothing.
+
+---
+
 ## 2026-12-10 — Session 37: findings page of the Caribbean PDP app
 
 **Prompt (user):** a dashboard built around the messages of the note to Nicolo (dispersion, distribution across fields, evaluation, scarce modern instruments against common tax incentives, regional initiatives), plus a sector message; dispersion as nested circles of countries, bodies and initiatives, not a treemap.
