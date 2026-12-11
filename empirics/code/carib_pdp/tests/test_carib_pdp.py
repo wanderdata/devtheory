@@ -204,7 +204,7 @@ def test_inventory_specs(mods):
 
 
 def test_full_period_terms():
-    """2000-2024 chained terms (D-088): year-weighted mean of the sub-periods; pooled ones also computed directly."""
+    """2000-2024 chained terms (D-089): year-weighted mean of the sub-periods; pooled ones also computed directly."""
     import pandas as pd
     from config import DATA
     g = pd.read_csv(DATA / "g1_decomposition.csv")

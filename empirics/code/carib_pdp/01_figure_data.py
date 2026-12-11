@@ -10,7 +10,7 @@
     box1_sectors.csv       Box 1: sector contributions to the within and structural terms, tourism and
                            services economies pooled, 2000-2019 and 2019-2024, three price bases (D-073)
     g1_full_period.csv     McMillan-Rodrik terms (pp/yr) for 2000-2024 at chained prices, by country and pooled
-                           by production type (D-088). Pooled terms are computed over the whole span; country
+                           by production type (D-089). Pooled terms are computed over the whole span; country
                            terms, which the lp pipeline reports only by sub-period, are the year-weighted mean
                            of 2000-2019 and 2019-2024, exact because chained terms are means of annual terms.
     box1_relprices.csv     Box 1: change in relative productivity of trade, restaurants and hotels and of
@@ -88,7 +88,7 @@ FULL = (2000, 2024)
 
 
 def full_period(panel, g1):
-    """2000-2024 at chained prices (D-088). Chained terms are means of annual contributions, so the full-span
+    """2000-2024 at chained prices (D-089). Chained terms are means of annual contributions, so the full-span
     term equals the year-weighted mean of the sub-period terms; pooled terms are computed directly and checked."""
     t0, T = FULL
     subs = [p for p in PERIODS if p[0] >= t0 and p[1] <= T]

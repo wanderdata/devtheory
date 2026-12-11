@@ -4,6 +4,18 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-11 — Session 39: presentation for Port of Spain (14 December 2026)
+
+**Prompt (user):** a 10-minute presentation following Marco Llinás and Sheldon Mc Lean: a Caribbean productivity diagnostic and the PDP inventory; then 2000–2024 instead of 2000–2019 for the productivity slides.
+
+**Done:** 12-slide PowerPoint deck built from the generated outputs (not committed; delivered to the author). Added a 2000–2024 decomposition table to the carib_pdp pipeline with an identity check (D-089).
+
+**Key results:** 2000–2024, chained prices: resource and energy economies 3.07 percent a year, almost all Guyana (11.59); tourism and services 0.20; mixed −0.39; Dominican Republic and Haiti pooled 1.65; six of twelve economies negative. Reallocation adds at most 0.29 points, entirely through other services in the tourism economies.
+
+**What failed:** the first draft of the deck said initiatives per country ranged from 11 to 44 (Cuba has 8) and that trade received no initiatives; both corrected before delivery.
+
+---
+
 ## 2026-12-11 — Session 38: decomposition of output per working-age person written out in the productivity app
 
 **Prompt (user):** after a discussion of an email thread in the Division on whether productive development should be defined by labour productivity alone or by output per working-age person, make the decomposition Y/PET = (Y/L)(L/PET), with Y/L expanded by sector, clear in the outward-facing app; decide between a note, a changed chart or a new one.
@@ -13,18 +25,6 @@ One entry per work session, newest first.
 **Key results (read from `empirics/output/lac_lp/ladder/horizon.csv`, all countries, pooled windows 1991–2024):** the productivity and employment-rate terms have opposite signs in 0.50 of 1-year windows and 0.41 of 20-year windows; the employment-rate term is the larger in 0.34 and 0.13; its share of the variance of growth of output per working-age person is 0.27 and 0.08; productivity rose while output per working-age person fell in 0.06 and 0.02.
 
 **What failed:** nothing.
-
----
-
-## 2026-12-11 — Session 38: presentation for Port of Spain (14 December 2026)
-
-**Prompt (user):** a 10-minute presentation following Marco Llinás and Sheldon Mc Lean: a Caribbean productivity diagnostic and the PDP inventory; then 2000–2024 instead of 2000–2019 for the productivity slides.
-
-**Done:** 12-slide PowerPoint deck built from the generated outputs (not committed; delivered to the author). Added a 2000–2024 decomposition table to the carib_pdp pipeline with an identity check (D-088).
-
-**Key results:** 2000–2024, chained prices: resource and energy economies 3.07 percent a year, almost all Guyana (11.59); tourism and services 0.20; mixed −0.39; Dominican Republic and Haiti pooled 1.65; six of twelve economies negative. Reallocation adds at most 0.29 points, entirely through other services in the tourism economies.
-
-**What failed:** the first draft of the deck said initiatives per country ranged from 11 to 44 (Cuba has 8) and that trade received no initiatives; both corrected before delivery.
 
 ---
 
