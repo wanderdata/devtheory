@@ -201,3 +201,17 @@ def test_inventory_specs(mods):
     assert ((g11 > 0).sum(axis=0) <= 1).all()                             # one production type per country
     xml, _ = mods["charts"].word_chart_parts(s["graph9"])
     assert b"<c:grouping val=\"stacked\"/>" in xml and b'val="-' not in xml
+
+
+def test_full_period_terms():
+    """2000-2024 chained terms (D-089): year-weighted mean of the sub-periods; pooled ones also computed directly."""
+    import pandas as pd
+    from config import DATA
+    g = pd.read_csv(DATA / "g1_decomposition.csv")
+    f = pd.read_csv(DATA / "g1_full_period.csv")
+    ch = g[g["base"] == "chained"].pivot_table(index=["unit", "name"], columns="period", values="growth_pp")
+    exp = (19 * ch["2000–2019"] + 5 * ch["2019–2024"]) / 24
+    got = f.set_index(["unit", "name"])["growth_pp"]
+    assert (got - exp.loc[got.index]).abs().max() < 1e-9
+    assert len(f) == len(ch)
+    assert ((f["within_pp"] + f["struct_pp"] - f["growth_pp"]).abs() < 1e-6).all()
