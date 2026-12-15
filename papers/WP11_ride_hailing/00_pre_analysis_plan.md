@@ -1,0 +1,69 @@
+# WP11 pre-analysis plan: entry of a foreign ride-hailing platform in Mexican cities, 2013–2019
+
+Paul Wander, devtheory. Plan written 2026-12-15, before any outcome below was computed (D-090). Decisions D-090 to D-093; propositions P55 to P60.
+
+## Question
+
+What does the arrival of a foreign-owned ride-hailing platform do to the variables that matter for economic development: employment and its formality, earnings, productivity, prices, national income, the external accounts, public revenue, and the employment from which learning comes? The theory ([`01_theory.md`](01_theory.md)) covers all of them. The survey can test only the labour-market part, and this plan concerns that part. The model, its six analytical propositions and its default parameters were written before this plan; its calibration targets come from pre-entry data (below).
+
+## What was seen before this plan
+
+From ENOE: the number of persons interviewed by city and quarter; which occupation and industry codes appear among workers in passenger transport; the share of industry 4850 in employment pooled over all cities for 2005–2012, before any entry; and the unweighted number of passenger-transport drivers in the first quarter of 2013. From the literature: published estimates for Brazil and the United States, among them no significant effect on city unemployment and lower monthly income of drivers in Brazilian capitals (Gesteira de Souza et al. 2025). No outcome was computed by city, by treatment status or after 2012.
+
+## Treatment
+
+The date on which the first foreign ride-hailing platform with private cars, Uber, began service in each city, compiled from company notices and the press ([`platform_entry.csv`](../../empirics/code/ride_hailing/inputs/platform_entry.csv), one source per city). Event quarter 1 is the first full quarter of service; the quarter of launch is dropped. After the service was withdrawn in Campeche (December 2017) and suspended in Cancún (December 2017), later quarters of those cities are dropped. Other platforms (Cabify, Easy Taxi, and DiDi from April 2018) are not coded, so the treatment is the arrival of the first large platform and what followed, including its competitors.
+
+Entry was not random. The platform went first to large cities, and it stayed out of or was delayed in states whose governments or taxi organisations opposed it: in Durango it was announced for August 2016 together with Torreón and Saltillo, withdrawn after threats of arrest, and started in April 2019 after a court ruling. City effects absorb permanent differences. The identifying assumption is that, without entry, outcomes in entered cities would have followed the same path as in cities not yet entered.
+
+## Sample and outcomes
+
+ENOE, persons aged 15 and over in self-represented cities, 2010Q1–2019Q4. The panel has the 32 cities observed in every quarter. La Laguna, Ciudad Juárez, Mexicali, Reynosa, Coatzacoalcos, Ciudad del Carmen and Tapachula enter the survey too late. Twenty-four cities are entered in the window (Durango in 2019); Acapulco, Colima, Oaxaca, Pachuca, Tampico (December 2019), Tlaxcala, Tuxtla Gutiérrez and Veracruz are not entered before the last quarter. The median city has about 5,000 persons per quarter.
+
+A passenger driver works in land passenger transport (ENOE industry 4850) with a driver's occupation (codes 5520 and 5521 to 2012Q2, 8342 and 8344 afterwards). ENOE does not identify app drivers, and bus drivers share the code of taxi drivers. All outcomes are survey-weighted.
+
+Primary outcomes:
+
+1. Passenger drivers, main job, percent of the population aged 15+.
+2. Share of passenger drivers with 12 or more years of schooling, percent.
+3. Mean log hourly earnings of passenger drivers with reported earnings.
+4. Formal employment, percent of the population aged 15+.
+5. Employment, percent of the population aged 15+.
+6. Employment of women, percent of women aged 15+.
+
+Secondary outcomes: informal employment rate; informal share of employment; unemployment rate; mean log hourly earnings of informal own-account workers outside transport, and of all workers; hours of passenger drivers; own-account share of passenger drivers; employment in manufacturing and agriculture that is formal (the learning-relevant employment of the model).
+
+Placebo outcomes: employment and log hourly earnings in road freight (industry 4840), which the platform should not affect.
+
+## A proxy for the size of the shock
+
+Entry dates say when the shock began and not how large it was. No trip or driver counts by city are public. The survey offers an indirect measure: app drivers are known from company surveys to be more educated than taxi drivers and to combine driving with another job. App-type drivers are defined as passenger drivers in the main job with 12 or more years of schooling, plus persons whose second job is passenger driving. Their number as a percent of the population aged 15+ is the proxy. It is used in two ways. First, its own response to entry is reported next to outcome 1. Second, across entered cities, the change in each labour-market outcome is related to the change in the proxy. Because both come from the same sample, shared sampling error would create a correlation (D-067); the sample is therefore split into two halves by sampling unit, and the change in the proxy in one half instruments the change in the other. This second use is descriptive, since adoption responds to local conditions.
+
+Two external measures would validate the proxy and are not in hand: Google Trends search intensity for the platform's name by state, used for the same purpose in the United States by Hall, Palsson and Price (2018), and the number of platform workers registered by state with the social security institute (IMSS) since July 2025.
+
+## Estimator and inference
+
+The imputation estimator of Borusyak, Jaravel and Spiess (2024): city and quarter effects are fitted on observations not yet treated, and effects are differences between observed and fitted outcomes. Cities are weighted equally. The main estimate averages event quarters 1 to 12; averages for quarters 1–4, 5–8 and 9–12 are also reported. Intervals are 90% percentile intervals from a bootstrap over cities (999 draws, stratified by whether the city is entered in the window, seed 20261215). As a check that does not rely on many clusters, entry records are reassigned between cities at random (999 draws) to obtain randomisation p-values, with Holm's adjustment across the six primary outcomes.
+
+Pre-trends: coefficients for event quarters −4 to −1 and −8 to −5 relative to earlier quarters, estimated on untreated observations. If either 90% interval excludes zero, the verdict on that outcome is reported as not interpretable, whatever the estimate.
+
+Robustness: dropping Mexico City; the sample from 2005; population weights; a linear trend in log city population interacted with time; excluding the oil cities (Villahermosa, Campeche); ending in 2018Q4, before the 2019 minimum wage and border policies; and dates moved 12 quarters earlier with post-entry data removed, as a placebo.
+
+## Propositions and decision rules
+
+Intervals are 90%. The minimum detectable effect, 2.49 times the bootstrap standard error (5% one-sided test, 80% power), is reported for each.
+
+| | Proposition | Supported | Rejected |
+|---|---|---|---|
+| P55 | Entry raises the number of passenger drivers (manipulation check). | interval above 0 | upper end < 0.10 percentage points |
+| P56 | Entry raises the share of passenger drivers with 12+ years of schooling. | interval above 0 | upper end < 3 points |
+| P57 | Entry lowers hourly earnings of passenger drivers. | interval below 0 | lower end > −0.05 log points |
+| P58 | Entry reduces formal employment. | interval below 0 | lower end > −0.5 points |
+| P59 | Entry raises the employment rate. | interval above 0 | upper end < 0.5 points |
+| P60 | Entry raises the employment rate of women. | interval above 0 | upper end < 0.5 points |
+
+Anything else is inconclusive. The company reported about 230,000 active drivers in 35 cities in mid-2017 and 250,000 in 44 cities at the end of 2018, or roughly half a percent of the population aged 15+ of those cities, most of them part-time. An effect of that size on outcome 1 should be detectable. An effect on total or formal employment of at most one job per driver is at the edge of what 32 cities can show, so P58 to P60 may well end inconclusive, and a failure to reject is not evidence of no effect. If P55 is not supported, P56 to P60 are reported but not interpreted as effects of the platform.
+
+## From the estimates to the model
+
+Calibration targets are pooled means over the 32 cities for 2012Q3–2013Q2, before the first entry: employment shares of the five activities, the tradable share of formal employment, and relative hourly earnings times hours. The size of the shock in the main simulation is set from the company's counts converted to full-time equivalents, and not from the estimates, with a range from half to twice that size. The estimates for P55 and P58 are compared with the model's predictions per platform job. No parameter is adjusted to improve the fit; if the model and the estimates disagree, the paper says so.

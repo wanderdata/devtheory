@@ -92,3 +92,16 @@ See `03_defining_productive_development.md` and WP08. Numbering continues from P
 | P54 | Countries led by a council or office at the centre of government do not have lower public R&D funding relative to public spending than countries with a dedicated ministry. | WP10 plan | 90% interval for the centre-of-government coefficient above −0.25 log points | 90% interval below zero | same; PWT 11.0 |
 
 Status (2026-11-30, WP10 first version, sourced points and transcribed RICYT data): P52 inconclusive (one of four events beyond noise); P53 rejected (pooled −0.058 log points, MDE 0.170); P54 rejected (−0.84 log points, 90% interval −1.45 to −0.23, n = 15; an association, likely reflecting which countries create ministries). To be re-run on official series (OQ-92).
+
+## Propositions on a ride-hailing platform (WP11, added 2026-12-15)
+
+Decision rules are in the WP11 plan. Intervals are 90%.
+
+| # | Proposition | Source | Evidence that would support | Evidence that would reject | Status |
+|---|---|---|---|---|---|
+| P55 | Entry of the platform raises the number of passenger drivers (manipulation check). | WP11 plan | interval above 0 | upper end < 0.10 percentage points of the population 15+ | To be tested |
+| P56 | Entry raises the share of passenger drivers with 12 or more years of schooling. | WP11 plan | interval above 0 | upper end < 3 points | To be tested |
+| P57 | Entry lowers hourly earnings of passenger drivers. | WP11 plan | interval below 0 | lower end > −0.05 log points | To be tested |
+| P58 | Entry reduces formal employment. | WP11 plan | interval below 0 | lower end > −0.5 points | To be tested |
+| P59 | Entry raises the employment rate. | WP11 plan | interval above 0 | upper end < 0.5 points | To be tested |
+| P60 | Entry raises the employment rate of women. | WP11 plan | interval above 0 | upper end < 0.5 points | To be tested |

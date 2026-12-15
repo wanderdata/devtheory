@@ -1,0 +1,91 @@
+"""Tests for WP11: model identities and propositions, and the staggered-entry estimator on
+synthetic data with known effects."""
+import importlib.util
+import sys
+from pathlib import Path
+
+import numpy as np
+import pytest
+
+CODE = Path(__file__).resolve().parents[1]
+
+
+def load(name):
+    spec = importlib.util.spec_from_file_location(f"rh_{name}", CODE / f"{name}.py")
+    m = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = m
+    spec.loader.exec_module(m)
+    return m
+
+
+pm, dl = load("platform_model"), load("did_lib")
+
+
+@pytest.mark.parametrize("kw", [{}, {"foreign": False}, {"rent0": 0.0}, {"sigma": 5.0}, {"ss_P": 0.2}])
+def test_equilibrium_reproduces_targets_and_walras(kw):
+    c = pm.calibrate(pm.params(**kw))
+    b, e = pm.solve(c), pm.solve_entry(c, 0.004)
+    for j in ("F", "I", "T"):
+        assert b[f"L_{j}"] == pytest.approx(c["p"][f"L_{j}"], abs=1e-9)
+    for o in (b, e):
+        assert abs(o["walras"]) < 1e-9
+        assert sum(o[f"L_{j}"] for j in "HFITP") == pytest.approx(1)
+    assert e["L_P"] == pytest.approx(0.004, abs=1e-9)
+    inc = pm.incidence(c, b, e)
+    assert sum(v for k, v in inc.items() if k != "total") == pytest.approx(inc["total"], abs=1e-10)
+
+
+def test_licences_bind_for_small_entry_and_not_for_large():
+    c = pm.calibrate(pm.params())
+    small, large = pm.solve_entry(c, 5e-4), pm.solve_entry(c, 0.006)
+    assert small["licences_bind"] and small["L_T"] == pytest.approx(c["Lbar"]) and small["R"] < c["p"]["rent0"]
+    assert not large["licences_bind"] and abs(large["R"]) < 1e-9 and large["L_T"] < c["Lbar"]
+
+
+@pytest.mark.parametrize("kw", [{}, {"foreign": False}, {"ss_P": 0.2}])
+@pytest.mark.parametrize("policy", ["t_P", "fee", "ss_P"])
+def test_proposition_1_wedge_formula(kw, policy):
+    """The welfare change from a small policy change equals quantity changes valued at wedges."""
+    c, c2 = pm.calibrate(pm.params(**kw)), pm.calibrate(pm.params(**kw))
+    e = pm.solve_entry(c, 0.003)
+    c2["p"][policy] += 1e-5
+    e2 = pm.solve(c2, wP=e["omega_P"], guess=e["x"])
+    assert e2["welfare"] - e["welfare"] == pytest.approx(sum(pm.wedge_formula(c, e, e2).values()), rel=1e-4)
+
+
+def synthetic(effect=0.5, n_treated=24, n_never=12, nt=40, seed=1, trend=0.0):
+    """Two-way effects plus noise; staggered entry with effects that grow with exposure."""
+    rng = np.random.default_rng(seed)
+    nc = n_treated + n_never
+    start = np.full(nc, np.nan)
+    start[:n_treated] = rng.integers(16, 34, n_treated)
+    t = np.arange(nt)
+    E = t[None, :] - start[:, None]
+    ramp = np.clip(E, 0, 12) / 12 * effect
+    Y = rng.normal(0, 2, nc)[:, None] + np.cumsum(rng.normal(0, .3, nt))[None, :] + rng.normal(0, .1, (nc, nt))
+    Y = Y + np.nan_to_num(np.where(E >= 0, ramp, 0)) + trend * np.isfinite(start)[:, None] * t
+    return Y, E, np.where(E >= 0, ramp, 0)
+
+
+def test_imputation_recovers_heterogeneous_effects():
+    Y, E, truth = synthetic()
+    p = dl.Panel(Y, E)
+    s = dl.statistics(p)
+    true = dl.average(np.where(np.nan_to_num(E, nan=-9) >= 0, truth, np.nan), E, p.w, 1, 12)
+    assert s["main"] == pytest.approx(true, abs=0.04)
+    assert abs(s["lead_4_1"]) < 0.06 and abs(s["lead_8_5"]) < 0.06
+    lo, hi = dl.interval(dl.bootstrap(p, 200, 3)["main"])
+    assert lo < true < hi and lo > 0
+
+
+def test_leads_detect_a_differential_trend():
+    Y, E, _ = synthetic(effect=0.0, trend=0.03)
+    assert dl.statistics(dl.Panel(Y, E))["lead_4_1"] > 0.15
+
+
+def test_randomisation_p_value_is_small_with_effect_and_large_without():
+    for eff, check in ((0.5, lambda p: p < 0.02), (0.0, lambda p: p > 0.05)):
+        Y, E, _ = synthetic(effect=eff, seed=4)
+        build = lambda en: (np.array(en), np.ones_like(Y, bool))
+        _, _, p = dl.randomisation(Y, np.ones_like(Y), list(E), build, 199, 5)
+        assert check(p)
