@@ -78,6 +78,24 @@ def test_imputation_recovers_heterogeneous_effects():
     assert lo < true < hi and lo > 0
 
 
+def test_fast_fixed_effects_match_dummy_regression():
+    """The reduced normal equations give the same fit and slopes as a regression on dummies, with
+    weights, missing observations and a covariate."""
+    Y, E, _ = synthetic(n_treated=8, n_never=4, nt=20, seed=7)
+    rng = np.random.default_rng(0)
+    M = rng.uniform(0.5, 2, Y.shape) * (rng.random(Y.shape) > 0.2)
+    X = rng.normal(size=(*Y.shape, 2))
+    a, g, s = dl.fit_fe(Y, M, X)
+    c, t = np.nonzero(M)
+    D = np.zeros((len(c), 12 + 20 + 2))
+    D[np.arange(len(c)), c] = 1
+    D[np.arange(len(c)), 12 + t] = 1
+    D[:, 32:] = X[c, t]
+    w = np.sqrt(M[c, t])
+    b = np.linalg.lstsq(D * w[:, None], Y[c, t] * w, rcond=None)[0]
+    assert np.allclose((a[:, None] + g[None] + X @ s)[c, t], D @ b, atol=1e-9) and np.allclose(s, b[32:], atol=1e-9)
+
+
 def test_leads_detect_a_differential_trend():
     Y, E, _ = synthetic(effect=0.0, trend=0.03)
     assert dl.statistics(dl.Panel(Y, E))["lead_4_1"] > 0.15

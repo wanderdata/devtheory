@@ -8,19 +8,31 @@ ever treated in the sample, and randomisation inference that reassigns entry dat
 import numpy as np
 
 
-def fit_fe(y, c, t, w, nc, nt, X=None):
-    """Weighted least squares of y on city effects, quarter effects and optional columns X.
-    Returns (city effects, quarter effects, slopes). Minimum-norm solution, so an effect without
-    any untreated observation is returned as NaN by the caller's support check."""
-    n = len(y)
-    D = np.zeros((n, nc + nt + (0 if X is None else X.shape[1])))
-    D[np.arange(n), c] = 1
-    D[np.arange(n), nc + t] = 1
-    if X is not None:
-        D[:, nc + nt:] = X
-    s = np.sqrt(w)
-    b = np.linalg.lstsq(D * s[:, None], y * s, rcond=None)[0]
-    return b[:nc], b[nc:nc + nt], b[nc + nt:]
+def fit_fe(Y, M, X):
+    """Weighted two-way regression on a city x quarter grid. Y: outcome; M: weights, zero where an
+    observation is not used; X: city x quarter x k covariates (k may be 0). City effects are
+    eliminated from the normal equations and the remaining system in quarter effects and slopes is
+    solved by minimum-norm least squares. Returns (city effects, quarter effects, slopes), with NaN
+    for a city or quarter without observations."""
+    nt, k = Y.shape[1], X.shape[2]
+    Y = np.where(M > 0, Y, 0.0)
+    wc, wt = M.sum(1), M.sum(0)
+    ic = np.where(wc > 0, 1 / np.where(wc > 0, wc, 1), 0.0)
+    MX = M[:, :, None] * X
+    C = np.concatenate([M, MX.sum(1)], axis=1)                # city block against quarters and X
+    A = np.zeros((nt + k, nt + k))
+    A[np.arange(nt), np.arange(nt)] = wt
+    A[:nt, nt:] = MX.sum(0)
+    A[nt:, :nt] = A[:nt, nt:].T
+    A[nt:, nt:] = np.einsum("ctk,ctl->kl", MX, X)
+    r = np.concatenate([(M * Y).sum(0), np.einsum("ctk,ct->k", MX, Y)])
+    yc = (M * Y).sum(1)
+    A -= C.T @ (ic[:, None] * C)
+    r -= C.T @ (ic * yc)
+    sol = np.linalg.lstsq(A, r, rcond=1e-10)[0]
+    a = ic * (yc - C @ sol)
+    g = np.where(wt > 0, sol[:nt], np.nan)
+    return np.where(wc > 0, a, np.nan), g, sol[nt:]
 
 
 class Panel:
@@ -38,24 +50,16 @@ class Panel:
         """City x quarter treatment effects (NaN where not treated or not identified). With
         lead_bins [(a, b), ...] also returns coefficients on event times a..b before entry,
         estimated on untreated observations."""
-        E = self.E
-        treated = np.nan_to_num(E, nan=-999.0) >= 0
-        un = self.use & ~treated
-        c, t = np.nonzero(un)
-        # effects are identified only for cities and quarters with untreated observations
-        X = None if self.X is None else self.X[c, t]
-        a, g, s = fit_fe(self.Y[c, t], c, t, self.w[c, t], self.nc, self.nt, X)
-        a[~un.any(1)], g[~un.any(0)] = np.nan, np.nan
-        fit = a[:, None] + g[None, :]
-        if self.X is not None:
-            fit = fit + self.X @ s
-        T = np.where(treated & self.use, self.Y - fit, np.nan)
+        E = np.nan_to_num(self.E, nan=-9999.0)
+        treated = E >= 0
+        M = np.where(self.use & ~treated, self.w, 0.0)
+        X = np.zeros((self.nc, self.nt, 0)) if self.X is None else self.X
+        a, g, s = fit_fe(self.Y, M, X)
+        T = np.where(treated & self.use, self.Y - (a[:, None] + g[None, :] + X @ s), np.nan)
         if lead_bins is None:
             return T
-        L = np.column_stack([((E[c, t] >= lo) & (E[c, t] <= hi)).astype(float) for lo, hi in lead_bins])
-        XL = L if X is None else np.column_stack([L, X])
-        _, _, sl = fit_fe(self.Y[c, t], c, t, self.w[c, t], self.nc, self.nt, XL)
-        return T, sl[:L.shape[1]]
+        L = np.stack([((E >= lo) & (E <= hi)).astype(float) for lo, hi in lead_bins], axis=2)
+        return T, fit_fe(self.Y, M, np.concatenate([L, X], axis=2))[2][:L.shape[2]]
 
 
 def average(T, E, w, lo, hi):
