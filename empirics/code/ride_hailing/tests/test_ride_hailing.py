@@ -107,3 +107,25 @@ def test_randomisation_p_value_is_small_with_effect_and_large_without():
         build = lambda en: (np.array(en), np.ones_like(Y, bool))
         _, _, p = dl.randomisation(Y, np.ones_like(Y), list(E), build, 199, 5)
         assert check(p)
+
+
+def test_published_values():
+    """Numbers quoted in the paper (changing one is a decision, see CLAUDE.md)."""
+    import pandas as pd
+    out = CODE.parents[2] / "empirics" / "output" / "ride_hailing"
+    e = pd.read_csv(out / "estimates.csv").set_index("outcome")
+    assert e.loc["driver", ["est", "lo", "hi"]].round(2).tolist() == [0.22, 0.14, 0.30]
+    assert e.loc["driver_ed12", ["est", "lo", "hi"]].round(1).tolist() == [5.5, 3.1, 7.6]
+    assert e.loc["driver_lnw", ["est", "lo", "hi"]].round(2).tolist() == [0.02, -0.02, 0.06]
+    assert e["verdict"].dropna().tolist() == ["supported", "supported", "rejected", "not interpretable (pre-trend)",
+                                              "inconclusive", "inconclusive"]
+    s = pd.read_csv(out / "origin_shares.csv").set_index("origin")
+    assert s.loc["F", ["share_additional_entries", "lo", "hi"]].astype(float).round(2).tolist() == [0.33, 0.21, 0.43]
+    m = pd.read_csv(out / "model_main.csv").set_index("shock")["welfare_per_job"].round(2)
+    assert m["Foreign platform"] == 1.86 and m["Domestic platform"] == 1.95 and m["Foreign platform, survey-matched demand"] == 1.71
+
+
+def test_entry_records_are_complete():
+    import pandas as pd
+    d = pd.read_csv(CODE / "inputs" / "platform_entry.csv", dtype=str)
+    assert len(d) == 39 and d["cd_a"].is_unique and d["source"].str.startswith("http").all()

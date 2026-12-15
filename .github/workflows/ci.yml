@@ -32,5 +32,7 @@ jobs:
         run: python empirics/code/carib_pdp/run_all.py
       - name: Rebuild STI institutions and budgets outputs (WP10, D-074)
         run: python empirics/code/sti_gov/run_all.py
+      - name: Rebuild ride-hailing platform estimates and model (WP11, D-093)
+        run: python empirics/code/ride_hailing/run_all.py
       - name: Compare rebuilt outputs with committed outputs
         run: python scripts/check_outputs.py

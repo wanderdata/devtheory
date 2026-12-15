@@ -3,10 +3,10 @@ cd_a,city,states,entry,exit,reentry,precision,source,note
 2,Guadalajara,14,2014-07-04,,,day,https://www.milenio.com/estados/uber-y-usuarios-una-historia-de-enamoramiento-y-crisis,El Universal (2015) says August 2014; same quarter.
 3,Monterrey,19,2014-12-12,,,day,https://www.uber.com/mx/es/newsroom/monterrey-your-uber-has-arrived/,Official launch; trial rides earlier.
 4,Puebla,21;29,2015-09,,,month,https://www.nber.org/system/files/working_papers/w28145/w28145.pdf,The text gives September 2015; press of June 2015 announces it as imminent.
-5,Leon,11,2015-10-20,,,week,https://terceravia.mx/2015/10/en-la-capital-mundial-del-zapato-ya-opera-uber/,Announced on 13 October 2015 for one week later.
-6,La Laguna (Torreon),5;10,2016-08-02,,,day,https://www.informador.mx/Economia/Uber-inicia-operaciones-en-Saltillo-y-Torreon-20160802-0010.html,"The Durango side (Gomez Palacio, Lerdo) was served from April 2019."
-7,San Luis Potosi,24,2016-03-08,,,day,https://www.debate.com.mx/mexico/Seis-ciudades-de-Mexico-amaneceran-con-Uber-20160307-0227.html,
-8,Merida,31,2016-03-08,,,day,https://www.debate.com.mx/mexico/Seis-ciudades-de-Mexico-amaneceran-con-Uber-20160307-0227.html,
+5,León,11,2015-10-20,,,week,https://terceravia.mx/2015/10/en-la-capital-mundial-del-zapato-ya-opera-uber/,Announced on 13 October 2015 for one week later.
+6,La Laguna (Torreón),5;10,2016-08-02,,,day,https://www.informador.mx/Economia/Uber-inicia-operaciones-en-Saltillo-y-Torreon-20160802-0010.html,"The Durango side (Gómez Palacio, Lerdo) was served from April 2019."
+7,San Luis Potosí,24,2016-03-08,,,day,https://www.debate.com.mx/mexico/Seis-ciudades-de-Mexico-amaneceran-con-Uber-20160307-0227.html,
+8,Mérida,31,2016-03-08,,,day,https://www.debate.com.mx/mexico/Seis-ciudades-de-Mexico-amaneceran-con-Uber-20160307-0227.html,
 9,Chihuahua,8,2016-06-24,,,day,https://www.uber.com/es-MX/blog/chihuahua/chihlanza/,
 10,Tampico,28;30,2019-12-03,,,day,https://www.elmanana.com/llega-uber-a-tampico-zona-conurbada-taxi-transporte/4975654,
 12,Veracruz,30,2020-12-15,,,day,https://lasillarota.com/veracruz/reportajes/2024/8/22/uber-competencia-desleal-para-taxistas-en-xalapa-410299.html,An attempt in July 2018 was not allowed to operate.
@@ -16,12 +16,12 @@ cd_a,city,states,entry,exit,reentry,precision,source,note
 16,Toluca,15,2015-12-11,,,day,https://adnoticias.mx/inicia-uber-operaciones-en-toluca-61653/,A launch on 23 November 2015 was stopped by the state government.
 17,Saltillo,5,2016-08-02,,,day,https://www.informador.mx/Economia/Uber-inicia-operaciones-en-Saltillo-y-Torreon-20160802-0010.html,
 18,Villahermosa,27,2016-09-05,,,day,https://www.proceso.com.mx/nacional/estados/2016/9/5/gobierno-de-tabasco-desata-caceria-contra-uber-170084.html,Vehicles impounded from the first day.
-19,Tuxtla Gutierrez,7,2021-10,,,month,https://alertachiapas.com/2026/10/19/uber-arranca-tapachula-chiapas-movilidad-no-autorizado/,
-20,Ciudad Juarez,8,2016-06-24,,,day,https://www.uber.com/es-MX/blog/chihuahua/chihlanza/,
+19,Tuxtla Gutiérrez,7,2021-10,,,month,https://alertachiapas.com/2026/10/19/uber-arranca-tapachula-chiapas-movilidad-no-autorizado/,
+20,Ciudad Juárez,8,2016-06-24,,,day,https://www.uber.com/es-MX/blog/chihuahua/chihlanza/,
 21,Tijuana,2,2014-08-14,,,day,https://www.uber.com/mx/es/newsroom/tijuana-tu-uber-esta-llegando/,
-24,Culiacan,25,2016-10-04,,,day,https://riodoce.mx/2018/09/25/uber-al-estilo-culiacan-taxis-piratas-y-exigencia-de-pago-en-efectivo/,"About 900 vehicles registered by September 2018, against some 2,200 taxi licences."
+24,Culiacán,25,2016-10-04,,,day,https://riodoce.mx/2018/09/25/uber-al-estilo-culiacan-taxis-piratas-y-exigencia-de-pago-en-efectivo/,"About 900 vehicles registered by September 2018, against some 2,200 taxi licences."
 25,Hermosillo,26,2016-03-08,,,day,https://www.debate.com.mx/mexico/Seis-ciudades-de-Mexico-amaneceran-con-Uber-20160307-0227.html,
-26,Durango,10,2019-04-17,,,day,https://www.milenio.com/estados/uber-llega-hoy-a-la-ciudad-de-durango,Announced for 2 August 2016 with Torreon and Saltillo and withdrawn after threats of arrest by the state government; entered in 2019 after a court ruling.
+26,Durango,10,2019-04-17,,,day,https://www.milenio.com/estados/uber-llega-hoy-a-la-ciudad-de-durango,Announced for 2 August 2016 with Torreón and Saltillo and withdrawn after threats of arrest by the state government; entered in 2019 after a court ruling.
 27,Tepic,18,2017-06-27,,,day,http://www.nayaritenlinea.mx/2017/06/27/ya-arranco-el-servicio-de-uber-en-tepic-bahia-de-banderas-y-puerto-vallarta?vid=97235,
 28,Campeche,4,2016-10,2017-12,,month,https://www.poresto.com/campeche/2024/4/10/cuantos-vehiculos-de-uber-fueron-retenidos-multados-en-campeche.html,"Proceso gives 9 March 2016 but also 15 months of service before the exit of December 2017, which agrees with October 2016. Service ended in December 2017."
 29,Cuernavaca,17,2016-03-08,,,day,https://www.debate.com.mx/mexico/Seis-ciudades-de-Mexico-amaneceran-con-Uber-20160307-0227.html,
@@ -29,10 +29,10 @@ cd_a,city,states,entry,exit,reentry,precision,source,note
 31,Oaxaca,20,,,,none by December 2019,https://imparcialoaxaca.mx/la-capital/798477/fracasa-uber-taxi-en-oaxaca,"Only a service with licensed taxis, from 2020 (another platform) and 2021-22; state rules block private cars."
 32,Zacatecas,32,2016-09-05,,,day,https://zacatecasonline.com.mx/uber-en-zacatecas/,
 33,Colima,6,,,,none by December 2019,https://amp.milenio.com/estados/los-estados-y-ciudades-de-mexico-en-los-que-hay-uber,Colima listed without service in December 2019.
-36,Queretaro,22,2015-06-15,,,day,https://codiceinformativo.com/2015/06/uber-inicia-operaciones-en-queretaro/,
+36,Querétaro,22,2015-06-15,,,day,https://codiceinformativo.com/2015/06/uber-inicia-operaciones-en-queretaro/,
 39,Tlaxcala,29,,,,none by December 2019,https://amp.milenio.com/estados/los-estados-y-ciudades-de-mexico-en-los-que-hay-uber,Tlaxcala listed without service in December 2019.
 40,La Paz,3,2017-11-06,,,day,https://www.eluniversal.com.mx/estados/uber-llega-la-paz-baja-california-sur/,
-41,Cancun,23,2016-09-16,2017-12-27,2019-06-06,day,https://sipse.com/novedades/uber-regresa-cancun-servicio-transporte-movilidad-334888.html,Service suspended from 27 December 2017 to 6 June 2019.
+41,Cancún,23,2016-09-16,2017-12-27,2019-06-06,day,https://sipse.com/novedades/uber-regresa-cancun-servicio-transporte-movilidad-334888.html,Service suspended from 27 December 2017 to 6 June 2019.
 42,Ciudad del Carmen,4,,,,none found,https://amp.milenio.com/estados/los-estados-y-ciudades-de-mexico-en-los-que-hay-uber,Campeche's only listed city in December 2019 is the state capital.
 43,Pachuca,13,,,,none by October 2026,https://lasillarota.com/hidalgo/local/2026/10/2/es-cierto-que-llega-uber-a-pachuca-esto-es-lo-que-se-sabe-531157.html,
 44,Mexicali,2,2016-03-08,,,day,https://www.debate.com.mx/mexico/Seis-ciudades-de-Mexico-amaneceran-con-Uber-20160307-0227.html,

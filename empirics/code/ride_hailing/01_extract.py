@@ -53,7 +53,7 @@ def process(job):
     dest = INTERIM / f"q_{y}_{q}.parquet"
     if dest.exists():
         return y, q, "cached"
-    s = table(y, q, "sdem", set(KEY + ["tipo", "mun", "upm"] + NUM))
+    s = table(y, q, "sdem", set(KEY + ["n_ent", "tipo", "mun", "upm"] + NUM))
     keys = KEY + (["tipo"] if "tipo" in s.columns else [])
     for k in keys:
         s[k] = pd.to_numeric(s[k], errors="coerce")
@@ -66,12 +66,13 @@ def process(job):
         s = s.merge(c.drop_duplicates(keys), on=keys, how="left")
     assert len(s) == n0
     s["year"], s["q"] = y, q
+    s["n_ent"] = pd.to_numeric(s["n_ent"], errors="coerce")
     for c in NUM + ["p3", "p4a", "p3r_anio", "p7a", "p7c", "mun"]:
         s[c] = pd.to_numeric(s[c], errors="coerce") if c in s.columns else float("nan")
     s["w"] = s["fac_tri"].where(s["fac_tri"].notna(), s["fac"])
     s = s[(s["r_def"] == 0) & s["c_res"].isin([1, 3]) & s["eda"].between(15, 97) & (s["cd_a"] <= MAX_CITY)]
     s["upm"] = s["upm"].astype(str).str.strip()
-    keep = ["year", "q", "cd_a", "ent", "mun", "upm", "w", "sex", "eda", "anios_esc", "clase1", "clase2", "emp_ppal",
+    keep = ["con", "v_sel", "n_hog", "h_mud", "n_ren", "n_ent", "year", "q", "cd_a", "ent", "mun", "upm", "w", "sex", "eda", "anios_esc", "clase1", "clase2", "emp_ppal",
             "pos_ocu", "ingocup", "hrsocup", "t_tra", "p3", "p4a", "p3r_anio", "p7a", "p7c"]
     s[keep].to_parquet(dest, index=False)
     return y, q, len(s)

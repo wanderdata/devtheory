@@ -199,7 +199,7 @@ def _root(f, z, what):
     r = f(z)
     for _ in range(80):
         n = np.abs(r).max()
-        if n < 1e-11:
+        if n < 1e-15:
             break
         J = np.empty((len(z), len(z)))
         for j in range(len(z)):
@@ -214,7 +214,7 @@ def _root(f, z, what):
             rn = f(z + a * step)
             if np.all(np.isfinite(rn)) and np.abs(rn).max() < n:
                 break
-            a /= 2
+            a = a / 2 if n > 1e-12 else 0.0      # converged: stop when a full step no longer improves
         else:
             break
         z, r = z + a * step, rn

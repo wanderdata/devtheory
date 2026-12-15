@@ -41,7 +41,7 @@ def flags(d):
     h = d["hrsocup"].where(d["hrsocup"] > 0)
     inc = d["ingocup"].where(d["ingocup"] > 0)
     f["hours"], f["income"] = h, inc
-    f["lnw"] = np.log(inc / (h * 4.3))
+    f["lnw"], f["lninc"] = np.log(inc / (h * 4.3)), np.log(inc)
     return f
 
 
@@ -54,11 +54,17 @@ def cell(d, f):
     def mean(x, of):
         k = (of & f[x].notna()).to_numpy()
         return float(np.average(f[x].to_numpy()[k], weights=w[k])) if k.any() else np.nan
+    def sd(x, of):
+        k = (of & f[x].notna()).to_numpy()
+        v, u = f[x].to_numpy()[k], w[k]
+        return float(np.sqrt(np.average((v - np.average(v, weights=u)) ** 2, weights=u))) if k.sum() > 1 else np.nan
     own_inf = f["informal"] & f["own"] & ~d["p4a"].between(4800, 4999)
     return {"n": len(d), "pop": W, "n_driver": int(f["driver"].sum()), "n_app": int(f["app"].sum()),
             "driver": rate(f["driver"]), "second": rate(f["second"]), "app": rate(f["app"]),
             "driver_ed12": share(f["ed12"], f["driver"]), "driver_own": share(f["own"], f["driver"]),
             "driver_hours": mean("hours", f["driver"]), "driver_lnw": mean("lnw", f["driver"]),
+            "driver_lnw_lt12": mean("lnw", f["driver"] & ~f["ed12"]), "driver_lninc": mean("lninc", f["driver"]),
+            "driver_lnw_sd": sd("lnw", f["driver"]),
             "driver_report": share(f["income"].notna(), f["driver"]),
             "emp": rate(f["emp"]), "formal": rate(f["formal"]), "informal": rate(f["informal"]),
             "informal_share": share(f["informal"], f["emp"]), "unemp": share(f["unemp"], f["emp"] | f["unemp"]),
