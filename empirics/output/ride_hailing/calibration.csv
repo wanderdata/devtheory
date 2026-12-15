@@ -1,0 +1,29 @@
+parameter,description,value,basis
+L_F,"Formal employment, share of population 15+",0.301159,ENOE
+L_I,"Informal services employment, share of population 15+",0.2733166,ENOE; includes passenger drivers other than taxis
+L_T,"Taxi drivers, share of population 15+",0.0091944,ENOE x assumed taxi share
+x_share,Tradable share of formal employment,0.21917,ENOE
+y_I,Informal earnings relative to the formal wage,0.4974044444444444,"ENOE, take-home pay converted"
+y_T,Taxi drivers' earnings relative to the formal wage,0.6871484444444445,"ENOE, take-home pay converted"
+alpha,Labour exponent of formal firms,0.65,"see paper, Table A1"
+c_T,Vehicle costs per taxi driver (formal wages),0.45,"see paper, Table A1"
+c_P,Vehicle costs per platform driver (formal wages),0.55,"see paper, Table A1"
+rent0,Licence rent per taxi (formal wages),0.15,"see paper, Table A1"
+util,Utilisation relative to taxis,1.3,"see paper, Table A1"
+eps,Demand elasticity of rides,1.1,"see paper, Table A1"
+sigma,"Substitution, taxi and platform rides",2.5,"see paper, Table A1"
+e_part,Participation elasticity,0.25,"see paper, Table A1"
+e_mid,"Elasticity, formal against self-directed work",1.5,"see paper, Table A1"
+e_low,Elasticity within self-directed work,5.0,"see paper, Table A1"
+psi,Tradable share of spending other than rides,0.1680937288814659,solved: services market clears
+tau,"Labour taxes and contributions, share of formal labour cost",0.2,"see paper, Table A1"
+beta,Share of contributions valued by workers,0.5,"see paper, Table A1"
+t_P,"Taxes withheld, share of the fare",0.0,"see paper, Table A1"
+ss_P,Contribution on platform earnings,0.0,"see paper, Table A1"
+t_pi,Tax on the plant's profits,0.2,"see paper, Table A1"
+fee,"Commission, share of the fare",0.25,"see paper, Table A1"
+fee_cost,"Resource cost, share of the commission",0.8,"see paper, Table A1"
+dom_spend,"Domestic services bought, share of the commission",0.15,"see paper, Table A1"
+foreign,Foreign owner,True,"see paper, Table A1"
+learn,Learning per unit of tradable formal employment,0.371,"see paper, Table A1"
+share_N,Learning weight of other formal employment,0.15,"see paper, Table A1"

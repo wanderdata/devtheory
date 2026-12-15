@@ -1,0 +1,106 @@
+shock,year,formal_productivity_pct
+Foreign platform,0,0.0
+Foreign platform,1,0.03628571076681464
+Foreign platform,2,0.0725845880616971
+Foreign platform,3,0.1088966366621813
+Foreign platform,4,0.14522186134762194
+Foreign platform,5,0.18156026689901683
+Foreign platform,6,0.21791185809914015
+Foreign platform,7,0.25427663973252024
+Foreign platform,8,0.29065461658537295
+Foreign platform,9,0.3270457934456905
+Foreign platform,10,0.3634501751031749
+Foreign platform,11,0.39986776634932664
+Foreign platform,12,0.4362985719772894
+Foreign platform,13,0.47274259678200536
+Foreign platform,14,0.5091998455601487
+Foreign platform,15,0.5456703231101478
+Foreign platform,16,0.5821540342321629
+Foreign platform,17,0.6186509837280418
+Foreign platform,18,0.6551611764014753
+Foreign platform,19,0.6916846170578195
+Foreign platform,20,0.7282213105041846
+Domestic platform,0,0.0
+Domestic platform,1,0.03282268744995154
+Domestic platform,2,0.06565614818800913
+Domestic platform,3,0.09850038575027753
+Domestic platform,4,0.1313554036739939
+Domestic platform,5,0.16422120549752783
+Domestic platform,6,0.19709779476049238
+Domestic platform,7,0.22998517500358862
+Domestic platform,8,0.26288334976871663
+Domestic platform,9,0.295792322598909
+Domestic platform,10,0.3287120970384194
+Domestic platform,11,0.36164267663258975
+Domestic platform,12,0.39458406492798304
+Domestic platform,13,0.42753626547229473
+Domestic platform,14,0.46049928181439714
+Domestic platform,15,0.4934731175043172
+Domestic platform,16,0.5264577760932809
+Domestic platform,17,0.5594532611336245
+Domestic platform,18,0.5924595761789053
+Domestic platform,19,0.6254767247838133
+Domestic platform,20,0.6585047105042152
+Foreign tradable plant,0,0.0
+Foreign tradable plant,1,0.025299292152070052
+Foreign tradable plant,2,0.05060498484596998
+Foreign tradable plant,3,0.07591707970100448
+Foreign tradable plant,4,0.1012355783368557
+Foreign tradable plant,5,0.12656048237364992
+Foreign tradable plant,6,0.15189179343191306
+Foreign tradable plant,7,0.17722951313254853
+Foreign tradable plant,8,0.20257364309692605
+Foreign tradable plant,9,0.22792418494679278
+Foreign tradable plant,10,0.2532811403042956
+Foreign tradable plant,11,0.27864451079202546
+Foreign tradable plant,12,0.30401429803295077
+Foreign tradable plant,13,0.32939050365046185
+Foreign tradable plant,14,0.3547731292683709
+Foreign tradable plant,15,0.3801621765108898
+Foreign tradable plant,16,0.4055576470026523
+Foreign tradable plant,17,0.4309595423686696
+Foreign tradable plant,18,0.45636786423441933
+Foreign tradable plant,19,0.4817826142257564
+Foreign tradable plant,20,0.5072037939689356
+"Foreign platform, survey-matched demand",0,0.0
+"Foreign platform, survey-matched demand",1,0.04226861929197412
+"Foreign platform, survey-matched demand",2,0.08455510494571605
+"Foreign platform, survey-matched demand",3,0.12685946451309604
+"Foreign platform, survey-matched demand",4,0.16918170554915957
+"Foreign platform, survey-matched demand",5,0.21152183561217175
+"Foreign platform, survey-matched demand",6,0.25387986226355075
+"Foreign platform, survey-matched demand",7,0.2962557930679566
+"Foreign platform, survey-matched demand",8,0.3386496355932467
+"Foreign platform, survey-matched demand",9,0.38106139741040934
+"Foreign platform, survey-matched demand",10,0.4234910860937413
+"Foreign platform, survey-matched demand",11,0.46593870922062575
+"Foreign platform, survey-matched demand",12,0.5084042743717321
+"Foreign platform, survey-matched demand",13,0.550887789130905
+"Foreign platform, survey-matched demand",14,0.5933892610851865
+"Foreign platform, survey-matched demand",15,0.6359086978248607
+"Foreign platform, survey-matched demand",16,0.6784461069433645
+"Foreign platform, survey-matched demand",17,0.7210014960373767
+"Foreign platform, survey-matched demand",18,0.7635748727067959
+"Foreign platform, survey-matched demand",19,0.806166244554718
+"Foreign platform, survey-matched demand",20,0.8487756191874807
+"Domestic platform, survey-matched demand",0,0.0
+"Domestic platform, survey-matched demand",1,0.03880025580826896
+"Domestic platform, survey-matched demand",2,0.07761556621503907
+"Domestic platform, survey-matched demand",3,0.11644593706154893
+"Domestic platform, survey-matched demand",4,0.1552913741912798
+"Domestic platform, survey-matched demand",5,0.1941518834499778
+"Domestic platform, survey-matched demand",6,0.2330274706856983
+"Domestic platform, survey-matched demand",7,0.2719181417486949
+"Domestic platform, survey-matched demand",8,0.3108239024915527
+"Domestic platform, survey-matched demand",9,0.3497447587690994
+"Domestic platform, survey-matched demand",10,0.3886807164384498
+"Domestic platform, survey-matched demand",11,0.4276317813589614
+"Domestic platform, survey-matched demand",12,0.46659795939232307
+"Domestic platform, survey-matched demand",13,0.505579256402422
+"Domestic platform, survey-matched demand",14,0.5445756782554989
+"Domestic platform, survey-matched demand",15,0.583587230819993
+"Domestic platform, survey-matched demand",16,0.6226139199666969
+"Domestic platform, survey-matched demand",17,0.6616557515686017
+"Domestic platform, survey-matched demand",18,0.700712731501052
+"Domestic platform, survey-matched demand",19,0.7397848656416128
+"Domestic platform, survey-matched demand",20,0.7788721598701809

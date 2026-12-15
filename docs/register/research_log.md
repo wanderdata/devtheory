@@ -4,6 +4,18 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-15 — Session 40: WP11, a foreign-owned ride-hailing platform in a dual economy
+
+**Prompt (user):** model the shock of ride-hailing jobs supplied through a foreign-owned company and what it does to the variables relevant for development, with theory and empirical tests; store theory and data in GitHub, the paper there, and the model and tests on Streamlit. Scope set by the author's answers: Mexico with LAC scenarios, ride-hailing only, the company named only where needed, and a creative proxy for the size of the shock (D-090).
+
+**Done:** theory with six propositions and proofs (`papers/WP11_ride_hailing/01_theory.md`); a static general-equilibrium model whose welfare proposition is checked numerically; launch dates for 39 survey cities with a source each; pre-analysis plan committed before any outcome (commit f55a03b) and one addendum (commits 594bdfb and 03f6b40, before the analyses it covers); staggered-entry estimates on 32 ENOE cities, 2010–2019; origin of new drivers from linked interviews; paper, app with eight pages, and a CI step that rebuilds everything from committed aggregates.
+
+**Key results:** entry raised passenger drivers by 0.22 points of the population 15+ (0.14 to 0.30; base 1.29) and the share with 12+ years of schooling by 5.5 points; hourly earnings of drivers +0.02 log points (−0.02 to 0.06); a third of additional entries came from formal jobs, with nearly as many additional exits to formal jobs; employment effects undetectable (MDE 1.1 points); the effect on formal employment is not identified. Model (after the audit): welfare equivalent to 1.3 to 1.4 annual formal wages per full-time job, 0.6 to 3.8 over the range of the taxi–platform substitution; a domestic owner would add 0.07 if the platform's profit is 5 percent of the fare.
+
+**What failed:** the first version of the labour-supply block (one-level logit) implied that each platform job drew two to four people into work; replaced before the plan by a three-level nest. The first extraction ran out of time and memory and was rewritten to read only the needed columns. An independent audit agent reproduced the survey estimates and the tables and reported 19 findings, the main ones a post-2020 tax applied to a 2018 shock, undisclosed longer pre-trends, and coding noise in the flows; all were fixed (D-097). The baseline model overpredicts the displacement of taxi drivers (D-095). The pre-trend test fails for formal employment. The IDB driver surveys could not be opened, so average hours come from a search extract.
+
+---
+
 ## 2026-12-11 — Session 39: presentation for Port of Spain (14 December 2026)
 
 **Prompt (user):** a 10-minute presentation following Marco Llinás and Sheldon Mc Lean: a Caribbean productivity diagnostic and the PDP inventory; then 2000–2024 instead of 2000–2019 for the productivity slides.
