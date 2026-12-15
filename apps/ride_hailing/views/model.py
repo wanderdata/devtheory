@@ -26,12 +26,12 @@ STY = {"Foreign platform": (BLUE, "circle-open"), "Domestic platform": (ORANGE, 
 
 f = rows["Foreign platform"]
 st.markdown(
-    f"With these settings one full-time platform job raises real income by {num(f['welfare_per_job'])} annual formal take-home wages. Riders gain "
+    f"With these settings one full-time platform job raises welfare by the equivalent of {num(f['welfare_per_job'])} annual formal wages. Riders gain "
     f"{num(f['inc_rides'])}, licence holders lose {num(-f['inc_licence_holders'])}, the treasury gains {num(f['inc_treasury'])}, and "
-    f"{num(f['leaves_country_per_job'])} leaves the country. The same number of jobs in a foreign tradable plant raises real income by "
+    f"{num(f['leaves_country_per_job'])} leaves the country. The same number of jobs in a foreign tradable plant raises welfare by the equivalent of "
     f"{num(rows['Foreign tradable plant']['welfare_per_job'])}, before any learning.")
 
-st.subheader("Who gains: real income per job")
+st.subheader("Who gains: welfare per job")
 LAB = [("rides", "Riders"), ("wages", "Wages, profits and services prices"), ("licence_holders", "Taxi licence holders"), ("treasury", "Treasury"),
        ("domestic_fee_income", "Domestic owner's profit"), ("total", "Total")]
 
@@ -44,11 +44,12 @@ fig = go.Figure()
 for n, r in rows.items():
     fig.add_trace(go.Scatter(x=[val(r, k) for k, _ in LAB], y=[t for _, t in LAB], mode="markers", name=n,
                              marker=dict(size=17 if "open" in STY[n][1] else 10, color=STY[n][0], symbol=STY[n][1], line=dict(width=2.5 if "open" in STY[n][1] else 0)), hovertemplate="%{y}: %{x:.2f}<extra>" + n + "</extra>"))
-base_layout(fig, xtitle="annual formal take-home wages per full-time job", height=400)
+base_layout(fig, xtitle="annual formal wages per full-time job", height=400)
 fig.update_xaxes(zeroline=True, zerolinecolor=INK, zerolinewidth=1)
 fig.update_yaxes(autorange="reversed", type="category")
 show(fig, pd.DataFrame({"Group": [t for _, t in LAB], **{n: [round(val(r, k), 3) for k, _ in LAB] for n, r in rows.items()}}), key="inc",
-     caption="Wages, profits and services prices are combined because a lower price of services is a gain for buyers and a loss for sellers.")
+     caption="A formal wage is annual take-home pay plus the benefits workers value, about 103,000 pesos of 2012-13. Wages, profits and services prices are combined because a lower "
+             "price of services is a gain for buyers and a loss for sellers. Fares are untaxed, as before 2020.")
 
 st.subheader("Where the workers come from and go: change in persons per 1,000 jobs")
 EMP = [("formal_per_1000", "Formal employment"), ("tradable_per_1000", "of which tradables"), ("informal_services_per_1000", "Informal services"),
@@ -65,8 +66,8 @@ show(fig, pd.DataFrame({"Group": [t for _, t in EMP], **{n: [round(r[k]) for k, 
              "construction in the two platform columns.")
 
 st.subheader("Full list of variables")
-VAR = [("welfare_per_job", "Real income per job (formal wages)", 2), ("employment_per_1000", "Employed persons per 1,000 jobs", 0),
-       ("informality_rate_pp", "Informal share of employment (points)", 2), ("formal_wage_real_pct", "Real formal take-home wage (%)", 2),
+VAR = [("welfare_per_job", "Welfare per job (equivalent income, formal wages)", 2), ("real_gni_per_job", "Real national income per job (formal wages)", 2), ("employment_per_1000", "Employed persons per 1,000 jobs", 0),
+       ("informality_rate_pp", "Informal share of employment (points)", 2), ("formal_wage_real_pct", "Real formal wage (%)", 2),
        ("informal_earnings_real_pct", "Real earnings in informal services (%)", 2), ("taxi_earnings_nominal_pct", "Nominal earnings of taxi drivers (%)", 1),
        ("taxi_fare_pct", "Taxi fare (%)", 1), ("services_price_pct", "Price of other services relative to tradables (%)", 2),
        ("treasury_per_job", "Public revenue per job (formal wages)", 2), ("leaves_country_per_job", "Leaves the country per job (formal wages)", 2),

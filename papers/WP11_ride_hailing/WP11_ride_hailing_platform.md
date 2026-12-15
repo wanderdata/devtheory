@@ -4,9 +4,9 @@
 
 ## Abstract
 
-This paper studies what the arrival of a foreign-owned ride-hailing platform does to the variables that matter for economic development. A general-equilibrium model of a small open economy with formal, informal and taxi employment shows that aggregate gains come from the value of the service and from labour that moves into or out of taxed formal work, and not from the number of jobs created. The labour-market predictions are tested with the staggered arrival of the platform in 24 of 32 Mexican cities, using the labour-force survey for 2010–2019 and a plan written before the estimates. Entry raised the number of passenger drivers by 0.22 percentage points of the population aged 15 and over (90% interval 0.14 to 0.30), or 17% of the base, and the share of drivers with at least 12 years of schooling by 5.5 points (3.1 to 7.6). Mean hourly earnings of drivers did not fall (0.02 log points, −0.02 to 0.06), although fewer drivers reported their earnings after entry and the worst case allows a fall of 7%. About a third of the additional entries into driving came directly from formal jobs (21% to 43%), but additional exits to formal jobs were nearly as many. Effects on total and women's employment are not detectable; the sample could detect only changes of 1.1 and 1.3 points. The effect on formal employment cannot be identified, because formal employment was already growing faster in the cities the platform entered.
+This paper studies what the arrival of a foreign-owned ride-hailing platform does to the variables that matter for economic development. A general-equilibrium model of a small open economy with formal, informal and taxi employment shows that aggregate gains come from the value of the service and from labour that moves into or out of taxed formal work, and not from the number of jobs created. The labour-market predictions are tested with the staggered arrival of the platform in 24 of 32 Mexican cities, using the labour-force survey for 2010–2019 and a plan written before the estimates. Entry raised the number of passenger drivers by 0.22 percentage points of the population aged 15 and over (90% interval 0.14 to 0.30), or 17% of the base, and the share of drivers with at least 12 years of schooling by 5.5 points (3.1 to 7.6). Mean hourly earnings of drivers did not fall (0.02 log points, −0.02 to 0.06), although fewer drivers reported their earnings after entry and the worst case allows a fall of 8%. Formal jobs were the origin of about a third of the additional recorded moves into driving (21% to 43%) and the destination of a similar number of additional exits; part of these moves may be errors in occupation codes. Effects on total and women's employment are not detectable; the sample could detect only changes of 1.1 and 1.3 points. The effect on formal employment cannot be identified, because formal employment was already growing faster in the cities the platform entered.
 
-In the calibrated model, one full-time platform job raises real income by 1.7 to 1.9 annual formal take-home wages, almost all of it through cheaper and better rides, and eliminates the rents of taxi licences. The size of the gain depends on how closely riders substitute between taxis and the platform, which the data do not measure: it ranges from 0.9 to 4.7 over plausible values. Payments abroad are 0.38 wages per job, but a domestic owner with the same costs would add only 0.09. The platform creates services that are consumed at home and no learning or exports of its own, so its contribution is a one-time gain in the level of income.
+In the calibrated model, one full-time platform job raises welfare by the equivalent of 1.3 to 1.4 annual formal wages, through cheaper and better rides, and eliminates the rents of taxi licences. The size of the gain depends on how closely riders substitute between taxis and the platform, which the data do not measure: it ranges from 0.6 to 3.8 over the values considered. Payments abroad are 0.32 wages per job, of which a domestic owner with the same costs would retain 0.07 if the platform's profit is 5% of the fare, and more if it is higher. The platform creates services that are consumed at home and no learning or exports of its own, so its contribution is a change in the level of income.
 
 ## 1. Introduction
 
@@ -20,7 +20,7 @@ Research on high-income countries finds that platform drivers carry passengers f
 
 The full model, with proofs, is in the [theory appendix](01_theory.md). The economy is small and open. Formal firms produce tradables and services; informal workers produce services on their own account; taxis operate under a fixed number of licences, which earn a rent. The platform enters with a service that riders regard as a different and possibly better product than a taxi. Anyone can drive for it by bearing the cost of a vehicle. It keeps a commission, of which a part pays for real costs and the rest is profit that goes abroad when the owner is foreign. Labour taxes create a gap between what a formal worker produces and what the worker receives. People choose between formal work, informal services, taxi driving, platform driving and not working, with tastes that make these choices imperfect substitutes.
 
-Six results follow. First, for a small shock the change in welfare is the value of the improvement in the service, plus the changes in the quantities that taxes or licences had distorted, less any increase in what is paid abroad per ride. The number of jobs does not appear: a driver adds the value of the rides net of the vehicle, the intermediation and the driver's next best use of time. Second, the losses of licence holders are a transfer to riders and drivers, and do not reduce aggregate income. Third, the fiscal balance improves only if fewer formal jobs are lost per platform job than a threshold, which equals the taxes collected per platform driver divided by those collected per formal worker. The threshold is zero when platform income is not taxed, as in Mexico before 2020. Fourth, foreign ownership costs the host country the platform's profit and not its commission, because a domestic platform would also have to pay for software, support and insurance. Fifth, payments abroad and imported vehicles must be financed with tradables, so a home-consumed service intermediated from abroad requires more exports or fewer imports elsewhere. Sixth, the commission combines market power over riders and over drivers.
+Six results follow. First, for a small shock the change in welfare is the value of the improvement in the service, plus the changes in the quantities that taxes or licences had distorted, less any increase in the cost of intermediation per ride, most of which is paid abroad. The number of jobs does not appear: a driver adds the value of the rides net of the vehicle, the intermediation and the driver's next best use of time. Second, the losses of licence holders are a transfer to riders and drivers, and do not reduce aggregate income. Third, the fiscal balance improves only if fewer formal jobs are lost per platform job than a threshold, which equals the taxes collected per platform driver divided by the fiscal surplus per formal worker (labour taxes less the benefits workers value), at constant prices. The threshold is zero when platform income is not taxed, as in Mexico before 2020. Fourth, foreign ownership costs the host country the platform's profit and not its commission, because a domestic platform would also have to pay for software, support and insurance. Fifth, payments abroad and imported vehicles must be financed with tradables, so a home-consumed service intermediated from abroad requires more exports or fewer imports elsewhere. Sixth, the commission combines market power over riders and over drivers.
 
 The model is static. To connect it with growth, productivity of formal firms depends on employment in tradables and, with a lower weight, in other formal firms, using the learning equation of [WP04](../WP04_trap_model/WP04_segment_trap_model.md). Platform driving is assumed to generate no learning.
 
@@ -30,7 +30,7 @@ The labour-market data come from Mexico's labour-force survey (ENOE), which repr
 
 Entry dates were compiled from company notices and the press for this paper, with one source per city ([`platform_entry.csv`](../../empirics/code/ride_hailing/inputs/platform_entry.csv)). The first large foreign platform, Uber, began in Mexico City in August 2013, reached Guadalajara, Tijuana and Monterrey in 2014, four more cities of the sample in 2015, and 16 between March 2016 and April 2019. Eight cities were not entered before the last quarter of 2019. The order reflects city size and politics. In Durango the service was announced for August 2016, withdrawn after threats of arrest, and started in April 2019 after a court ruling; in Campeche it was withdrawn in December 2017; in Cancún it was suspended from December 2017 to June 2019.
 
-No public source gives trips or drivers by city. The paper therefore uses an indirect measure built from the survey: app-type drivers are passenger drivers with 12 or more years of schooling plus people whose second job is passenger driving. Before the first entry they were 0.38% of the population aged 15 and over in the cities later entered. For the size of the shock in the model, the company's count of 250,000 drivers at the end of 2018, with the 19 hours a week on average reported in a four-country survey of its drivers (Inter-American Development Bank 2019), gives 0.29% of the population aged 15 and over of the served cities in full-time equivalents.
+No public source gives trips or drivers by city. The paper therefore uses an indirect measure built from the survey: app-type drivers are passenger drivers with 12 or more years of schooling plus people whose second job is passenger driving. Before the first entry they were 0.38% of the population aged 15 and over in the cities later entered. For the size of the shock in the model, the company's count of 250,000 drivers at the end of 2018, with the 19 hours a week on average reported in a four-country survey of its drivers (Inter-American Development Bank 2019), gives 0.29% of the population aged 15 and over in full-time equivalents. The denominator is the population of the 22 survey cities served at that date (36 million), while the company's count covers 44 cities, so the share is overstated by an unknown amount.
 
 ## 4. Method
 
@@ -56,19 +56,19 @@ The plan fixed outcomes, decision rules and robustness checks before any outcome
 | Own-account share of drivers, % | 26.7 | 7.1 | 4.2 to 10.0 | | pass | 4.5 |
 | Road freight workers, % of population 15+ (placebo) | 0.50 | −0.00 | −0.05 to 0.05 | 0.958 | pass | 0.12 |
 
-*32 cities, 24 entered, 2010Q1–2019Q4. Base: mean of entered cities before 2013Q3. Detectable effect: 2.49 standard errors. The first six rows are the pre-specified primary outcomes; p-values are unadjusted, and with Holm's adjustment the first two are 0.006 and the others 0.38 or higher.*
+*32 cities, 24 entered, 2010Q1–2019Q4. Pre-trends: pass if the 90% intervals for both of the two years before entry include zero. A randomisation p-value of 0.001 is the lowest possible with 999 draws. Base: mean of entered cities before 2013Q3. Detectable effect: 2.49 standard errors. The first six rows are the pre-specified primary outcomes; p-values are unadjusted, and with Holm's adjustment the first two are 0.006 and the others 0.38 or higher.*
 
 ![Effects of entry by year](figures/F1_event_study.png)
 
 *Figure 1. Effects of platform entry by year relative to entry, with 90% intervals. Grey: years before entry, relative to more than three years before. Blue: years after entry, from the imputation. The two sets have different reference periods and should not be read as one series.*
 
-The number of passenger drivers rose by 0.13 points of the population in the first year, 0.22 in the second and 0.33 in the third, with no difference in the three years before entry. The added drivers have the profile expected of app drivers: they are more educated, more often work on their own account, and more of them drive as a second job. Employment in road freight, which shares most national shocks with passenger transport, did not change; hourly earnings in road freight did not change either (0.01, −0.03 to 0.05), although their pre-trend test fails. The estimate for drivers stays between 0.20 and 0.24 when Mexico City or the two oil cities are dropped, the sample starts in 2005 or ends in 2018, cities are weighted by population, or larger cities are allowed a different trend. Entry dates moved three years earlier, with later data removed, give 0.01 (−0.09 to 0.12), but in that exercise the coefficient for the year before the fictitious entry is positive (0.16, 0.08 to 0.26), a sign that the number of drivers in these cities was not flat in the more distant past. With a separate linear trend for each city, the estimate is 0.17 (0.03 to 0.29).
+The number of passenger drivers rose by 0.13 points of the population in the first year, 0.22 in the second and 0.33 in the third, with no difference in the three years before entry. The added drivers have the profile expected of app drivers: they are more educated, more often work on their own account, and more of them drive as a second job. Employment in road freight, which shares most national shocks with passenger transport, did not change; hourly earnings in road freight did not change either (0.01, −0.03 to 0.05), although their pre-trend test fails. The estimate for drivers stays between 0.20 and 0.24 when Mexico City or the two oil cities are dropped, the sample starts in 2005 or ends in 2018, cities are weighted by population, or larger cities are allowed a different trend. Entry dates moved three years earlier, with later data removed, give 0.01 (−0.09 to 0.12), but in that exercise the coefficient for the year before the fictitious entry is positive (0.16, 0.08 to 0.26), a sign that the number of drivers in these cities was not flat in the more distant past. With a separate linear trend for each city, the estimate is 0.17 (0.03 to 0.29), but that specification fails its own pre-trend test. The increase in the share of educated drivers is smaller, 3.5 points (1.6 to 7.1), when cities are weighted by population.
 
 ### 5.2 Earnings of drivers
 
 Hourly earnings of passenger drivers did not fall. The estimate is 0.02 log points (−0.02 to 0.06) for all drivers and −0.01 (−0.04 to 0.03) for those with less than 12 years of schooling, who are closer to the incumbent taxi and bus drivers. Monthly earnings give the same picture.
 
-One qualification matters. The share of drivers who report their earnings fell by 3.8 points after entry (−6.1 to −1.5) from 82%. If all the additional non-reporters were at the bottom of the distribution, the mean would have changed by −0.03 (−0.07 to 0.01). A fall of up to 7% therefore cannot be excluded under that assumption, which is extreme. ENOE also records what workers say they earn and not fares or vehicle costs, so a rise in costs borne by drivers would not necessarily appear.
+One qualification matters. The share of drivers who report their earnings fell by 3.8 points after entry (−6.1 to −1.5) from 82%. If all the additional non-reporters were at the bottom of the distribution, the mean would have changed by −0.03 (−0.08 to 0.01, allowing for the uncertainty in both estimates). A fall of up to 8% therefore cannot be excluded under that assumption, which is extreme. ENOE also records what workers say they earn and not fares or vehicle costs, so a rise in costs borne by drivers would not necessarily appear.
 
 ### 5.3 Where new drivers came from
 
@@ -82,15 +82,19 @@ One qualification matters. The share of drivers who report their earnings fell b
 | Out of the labour force | 0.21 (0.12 to 0.29) | 0.14 (0.03 to 0.25) | 0.07 (0.00 to 0.13) |
 | All | 1.00 (0.65 to 1.33) | 0.68 (0.37 to 1.02) | 0.31 (0.18 to 0.45) |
 
-*Persons linked between consecutive quarters (92.5% of those eligible). Analysis added after the main estimates. 90% intervals. Pre-trend intervals include zero for every gross flow; they exclude zero for the net flow in total and for formal jobs, so the net column is less secure.*
+*Persons linked between consecutive quarters (92.5% of those eligible), by recorded occupation. Analysis added after the main estimates. 90% intervals. Pre-trend intervals include zero for every gross flow; they exclude zero for the net flow in total and for formal jobs, so the net column is less secure.*
 
-Entries into driving rose by 1.0 per 1,000 persons and quarter, from a base of 2.1. A third of the additional entries came directly from a formal job (33%, 21% to 43%), about the same as the share of formal jobs among entries before the platform arrived (31%). Exits rose too, by 0.7, and the largest group of those leaving moved to a formal job. Net of exits, most of the increase in drivers is matched by informal work, unemployment and inactivity. Driving became a more frequent and shorter activity, which some people use between formal jobs.
+Recorded entries into driving rose by 1.0 per 1,000 persons and quarter, from a base of 2.1. A third of the additional entries came directly from a formal job (33%, 21% to 43%), about the same as the share of formal jobs among entries before the platform arrived (31%). Exits rose too, by 0.7, and the largest group of those leaving moved to a formal job. Net of exits, most of the increase in drivers is matched by informal work, unemployment and inactivity.
+
+These flows contain coding errors. A driver whose occupation is coded differently in one interview is recorded as leaving and entering, and since such errors are roughly proportional to the number of drivers, they rise with it and are not fully removed by the comparison between cities. A check is possible for moves between a fourth and a first quarter, when the survey asks in which year the current job began. Counting only entries into jobs that began in the current or the previous year, the base falls from 2.3 to 0.8 per 1,000, the effect of the platform is 0.51 (0.23 to 0.74), and the share of formal jobs among the additional entries is 41% (23% to 60%). The platform therefore did raise genuine entry into driving, and formal jobs were among its sources, but the gross flows in Table 2 overstate turnover and the data do not show how long drivers stay.
 
 ### 5.4 Employment and formality
 
-Total employment and the employment of women did not change detectably. These tests have little power. If every additional driver had been without work, total employment would have risen by about 0.2 points, and the sample can detect 1.1. The results exclude large effects and cannot distinguish a small gain from none. Among the secondary outcomes, the unemployment rate fell by 0.5 points (−0.8 to −0.1) from 5.6%. The coefficients before entry have the same sign and about half the size, with intervals that include zero, and the p-value is not adjusted for the number of outcomes, so this is at most suggestive. Informal employment and the informal share also fell, but fail the pre-trend test like formal employment.
+Total employment and the employment of women did not change detectably. These tests have little power. If every additional driver had been without work, total employment would have risen by about 0.2 points, and the sample can detect 1.1. The results exclude large effects and cannot distinguish a small gain from none. Both outcomes pass the pre-specified pre-trend test but not a longer one: in the third and second years before entry, employment in the cities later entered was 0.7 and 0.6 points above its earlier level relative to the others (intervals 0.2 to 1.1 and 0.0 to 1.2), and women's employment 0.8 in both years. The comparison for aggregate employment is therefore weak for reasons other than precision.
 
-The estimate for formal employment is positive, but formal employment had been rising in the cities the platform later entered for several years before entry (by 1.2 points in the year before, 0.6 to 1.8). It should not be read as an effect. Two diagnostics show how much depends on the treatment of that trend. Relative to the year before entry, the change is 0.50 (−0.20 to 1.16). With a linear trend for each city it is −0.70 (−1.32 to −0.10). The last figure is three times the total increase in drivers, so it cannot be explained by formal workers moving into driving, and probably reflects growth that was slowing in those cities for other reasons. The linked data, which observe moves directly, show no significant net loss of formal jobs to driving.
+Among the secondary outcomes, the unemployment rate was 0.5 points lower after entry (−0.8 to −0.1). Most of that difference was already present: relative to more than three years before, it was −0.3 to −0.4 points in each of the three years before entry, with intervals that exclude zero. It is not evidence of an effect. Informal employment and the informal share also fell, and fail the pre-specified test like formal employment.
+
+The estimate for formal employment is positive, but formal employment had been rising in the cities the platform later entered for several years before entry (by 1.2 points in the year before, 0.6 to 1.8). It should not be read as an effect. Two diagnostics show how much depends on the treatment of that trend. Relative to the year before entry, the change is 0.50 (−0.20 to 1.16). With a linear trend for each city it is −0.70 (−1.32 to −0.10). The last figure is three times the total increase in drivers, so it cannot be explained by formal workers moving into driving, and probably reflects growth that was slowing in those cities for other reasons. The linked data show no significant net flow from formal jobs to driving.
 
 Across entered cities, the effect on the app-driver proxy and the effect on all drivers are related, with a slope of 1.5 (0.9 to 4.4) when one half of the sample instruments the other. For employment, formality and earnings the intervals of the same exercise are too wide to be informative.
 
@@ -102,9 +106,11 @@ Under the rules of the plan, P55 (more passenger drivers) and P56 (a higher shar
 
 ### 6.1 Calibration
 
-Employment shares, the tradable share of formal employment and relative earnings are those of the survey's cities in 2012Q3–2013Q2. Other parameters come from the literature or are assumptions, listed in Table A1. The platform is given the size described in Section 3, and the attractiveness of its service is set so that this number of drivers finds enough riders.
+Employment shares, the tradable share of formal employment and relative earnings are those of the survey's cities in 2012Q3–2013Q2. Other parameters come from the literature or are assumptions, listed in Table A1. The platform is given the size described in Section 3, and the attractiveness of its service is set so that this number of drivers finds enough riders. Platform fares are untaxed in the baseline, as they were in Mexico until 2020. Amounts are expressed in annual formal wages, defined as take-home pay plus the benefits that workers value (about 103,000 pesos of 2012–13).
 
-The baseline fails one comparison with the survey. It predicts that 84 taxi drivers leave for every 100 full-time platform jobs, so that the total number of drivers hardly rises. In the survey the total rises by about 76 per 100 (49 to 103), taking the company's count as the size of the shock. This suggests that the platform drew more of its rides from buses, private cars and trips not previously made than a demand elasticity of 1.1 implies. A variant with the elasticity at which the model matches the survey, 1.54, is shown next to the baseline. It was chosen after the estimates were seen.
+Because the number of platform jobs is given, anything that makes the service more expensive to provide, such as vehicle costs or taxes, implies a more attractive service and a larger gain. Comparisons across parameter values in Section 6.5 should be read with this in mind. The policy experiments of Section 6.3 hold the quality of the service fixed and let the number of drivers respond.
+
+The baseline predicts that 70 taxi drivers leave for every 100 full-time platform jobs, so the total number of drivers rises by 30. In the survey the total rises by about 76 per 100 (49 to 103) on average over the first three years, taking the company's count as the size of the shock, and by 115 in the third year. The comparison is rough. The survey counts persons in their main job and the model full-time jobs, the size of the shock is uncertain, and the model cannot produce a rise above 100. It nevertheless suggests that the platform drew more of its rides from outside the taxi market than a demand elasticity of 1.1 implies. A variant with an elasticity of 1.45, at which the model reproduces a rise of 76, is shown next to the baseline as an illustration; at the lower bound of 49 the elasticity would be 1.24. It was introduced after the estimates were seen.
 
 ### 6.2 Development variables
 
@@ -112,29 +118,30 @@ The baseline fails one comparison with the survey. It predicts that 84 taxi driv
 
 | Variable | Foreign platform, baseline | Foreign platform, survey-matched | Domestic platform, baseline | Foreign tradable plant |
 |---|---|---|---|---|
-| Real income per job (annual formal take-home wages) | 1.86 | 1.71 | 1.95 | 0.14 |
-| of which riders' gain | 2.14 | 1.93 | 2.14 | −0.05 |
+| Welfare per job (equivalent income, annual formal wages) | 1.42 | 1.33 | 1.50 | 0.14 |
+| of which riders' gain | 1.83 | 1.71 | 1.83 | −0.04 |
+| Real national income per job | 1.66 | 1.63 | 1.73 | 0.28 |
 | Rent per taxi licence, % | −100 | −100 | −100 | 4 |
-| Earnings of taxi drivers, nominal, % | −5.1 | −1.9 | −5.0 | 1.1 |
-| Taxi fare, % | −13.8 | −12.0 | −13.7 | 1.1 |
-| Taxi drivers, per 1,000 jobs | −838 | −241 | −836 | 0 |
-| Informal services workers, per 1,000 jobs | −192 | −752 | −185 | −42 |
-| Formal workers, per 1,000 jobs | 440 | 381 | 432 | 148 |
-| Employed persons, per 1,000 jobs | 409 | 388 | 411 | 106 |
-| Tradable formal employment, per 1,000 jobs | 332 | 423 | 288 | 246 |
-| Public revenue per job | 0.13 | 0.11 | 0.14 | 0.27 |
-| Leaves the country per job | 0.38 | 0.38 | 0.29 | 0.48 |
-| Additional vehicle costs per job | 0.17 | 0.44 | 0.17 | 0 |
+| Earnings of taxi drivers, nominal, % | −4.2 | −1.8 | −4.1 | 1.1 |
+| Taxi fare, % | −13.9 | −12.6 | −13.8 | 1.1 |
+| Taxi drivers, per 1,000 jobs | −697 | −241 | −695 | 0 |
+| Informal services workers, per 1,000 jobs | −351 | −780 | −346 | −49 |
+| Formal workers, per 1,000 jobs | 408 | 370 | 403 | 157 |
+| Employed persons, per 1,000 jobs | 361 | 349 | 362 | 108 |
+| Tradable formal employment, per 1,000 jobs | 322 | 394 | 285 | 247 |
+| Public revenue per job | −0.01 | −0.03 | −0.01 | 0.27 |
+| Leaves the country per job | 0.32 | 0.32 | 0.24 | 0.48 |
+| Additional vehicle costs per job | 0.24 | 0.44 | 0.24 | 0 |
 
-*Amounts per job in annual formal take-home wages of 2012–13 (about 92,000 pesos). The plant hires the same number of workers at the market wage, sells tradables and takes its after-tax profit abroad. Its gain excludes the learning effects discussed in the text.*
+*Welfare counts consumption and the value people attach to their activity, including not working; national income counts only goods and services, and rises more because more people work. The plant hires the same number of workers at the market wage, sells tradables and takes its after-tax profit abroad. Its gain excludes the learning effects discussed in the text.*
 
 ![Incidence by group](figures/F3_incidence.png)
 
-*Figure 2. Change in real income per full-time job, by group. Wages, profits and services prices are combined because a lower price of services is a gain for buyers and a loss for the informal and formal workers who sell them.*
+*Figure 2. Change in welfare per full-time job, by group. Wages, profits and services prices are combined because a lower price of services is a gain for buyers and a loss for the informal and formal workers who sell them.*
 
-Riders receive the gain. One full-time platform job raises real income by 1.9 annual formal take-home wages in the baseline and by 1.7 in the survey-matched variant. Riders gain 1.9 to 2.1, of which about 0.5 is taken from the holders of taxi licences, whose rents disappear. For the country as a whole, the 250,000 drivers reported at the end of 2018, equivalent to about 106,000 full-time jobs, imply a gain of 17 to 18 billion pesos of 2013, or about 0.1% of GDP. Shares of model income would be larger, because incomes reported in the survey cover only part of national income.
+Riders receive the gain. One full-time platform job raises welfare by the equivalent of 1.4 annual formal wages in the baseline and by 1.3 in the survey-matched variant. Riders gain 1.7 to 1.8, of which about 0.5 is taken from the holders of taxi licences, whose rents disappear. For the country as a whole, the 250,000 drivers reported at the end of 2018, equivalent to about 106,000 full-time jobs, imply a gain of about 15 billion pesos of 2013, or about 0.1% of GDP. Shares of model income would be larger, because incomes reported in the survey cover only part of national income.
 
-Workers as a group gain mainly as riders. Entry into driving is free, so a driver earns roughly what the next best option pays, adjusted for the preference for flexible hours; most of the platform's value passes to prices. The model predicts a fall of 2% to 5% in the earnings of taxi drivers, within the survey's interval once non-reporting is allowed for. Figure 3 shows that the incumbents' losses change in nature with the size of the platform. Up to about 0.1% of the population, the number of taxis is unchanged and only the licence rent falls. Beyond that point rents are exhausted, and taxi drivers leave or earn less.
+Workers as a group gain mainly as riders. Entry into driving is free, so a driver earns roughly what the next best option pays, adjusted for preferences over activities, and most of the platform's value passes to prices. The model predicts a fall of 2% to 4% in the earnings of taxi drivers, within the survey's interval for drivers with less than 12 years of schooling (−4% to 3%). It also predicts that platform drivers earn less per full-time job than taxi drivers did, so that the average over all passenger drivers falls by 5%. That is outside the survey's interval for all drivers unless the extreme assumption about non-reporting holds, and is a second point on which the model does not fit. Figure 3 shows that the incumbents' losses change in nature with the size of the platform. Up to about 0.1% of the population, the number of taxis is unchanged and only the licence rent falls. Beyond that point rents are exhausted, and taxi drivers leave or earn less.
 
 ![Size of the shock](figures/F4_size.png)
 
@@ -144,35 +151,37 @@ Formal employment rises in the model. Cheaper rides raise the real value of wage
 
 ### 6.3 Ownership, commissions and taxes
 
-Payments abroad are 0.38 wages per job. Replacing the foreign owner by a domestic one with the same costs reduces them to 0.29 and raises national income by 0.09, because most of the commission pays for intermediation that a domestic firm would also have to buy. The case for domestic ownership on grounds of national income therefore rests on the platform's profit margin, here assumed to be 5% of the fare, or on lower costs. With a higher margin it would grow in proportion.
+Payments abroad are 0.32 wages per job. If the owner were domestic and had the same costs, they would be 0.24, and welfare would be higher by 0.07. The difference is small because the calibration assumes that 80% of the commission pays for intermediation that a domestic firm would also have to buy, which leaves a profit of 5% of the fare. The assumption matters. The gain from domestic ownership rises in proportion to the profit margin, to 0.15 for a margin of 10% of the fare and 0.37 if the whole commission were profit. A margin of 5% is also far below what Proposition 6 implies for a platform with market power: in the model's equilibrium the residual demand elasticity is about 2, for which a profit-maximising margin would be about 50% of the fare, while a margin of 5% would need an elasticity of 20. Either competition between platforms and the threat of entry kept the commission low in this period, or the platform priced below its static optimum to grow. If the second is true, commissions and the cost of foreign ownership could rise as the market matures.
 
 *Table 4. Policies applied to the platform at given service quality, baseline calibration*
 
-| Policy | Platform jobs, % | Fare, % | Earnings of platform drivers, % | Real income per baseline job | Public revenue | Leaves the country |
+| Policy | Platform jobs, % | Fare, % | Earnings of platform drivers, % | Welfare per baseline job | Public revenue | Leaves the country |
 |---|---|---|---|---|---|---|
-| Baseline | 0 | 0 | 0 | 1.86 | 0.13 | 0.38 |
-| Commission capped at 15% | 25.1 | −11.1 | 3.9 | 2.14 | 0.16 | 0.22 |
-| Commission of 35% | −23.4 | 14.6 | −4.6 | 1.58 | 0.11 | 0.49 |
-| Social security contribution of 20% | −8.9 | 5.0 | −1.6 | 1.82 | 0.19 | 0.36 |
-| No tax withheld on fares | 19.8 | −9.2 | 3.0 | 1.93 | −0.01 | 0.41 |
+| Baseline | 0 | 0 | 0 | 1.42 | −0.01 | 0.32 |
+| Commission capped at 15% | 23.2 | −10.1 | 3.7 | 1.62 | −0.00 | 0.19 |
+| Commission of 35% | −21.6 | 12.9 | −4.2 | 1.22 | −0.02 | 0.41 |
+| Taxes of 8% withheld on fares | −17.3 | 10.1 | −3.2 | 1.37 | 0.10 | 0.29 |
+| Social security contribution of 20% | −8.8 | 4.8 | −1.6 | 1.40 | 0.05 | 0.30 |
 
-*Amounts in annual formal take-home wages per baseline platform job. Intermediation costs per peso of fare are unchanged. Earnings of platform drivers are net of commission, taxes and vehicle costs and, for the contribution, include the part that workers value.*
+*Amounts in annual formal wages per baseline platform job. Intermediation costs per peso of fare are unchanged. Earnings of platform drivers are net of commission, taxes and vehicle costs and, for the contribution, include the part that workers value.*
 
-A cap of 15%, a level that has been proposed in Mexico (El Imparcial 2026), would benefit riders and drivers as long as the platform continued to operate with the same quality. Under the assumed cost of 20% of the fare it would operate at a loss, so the result holds only if actual costs are below 15%. That cost is not public, and is the number a regulator would need. A social security contribution of 20% reduces platform jobs by 9% and real income by 0.04 per job, and raises public revenue by 0.06 per job; these costs are small because workers are assumed to value half of the contribution. Without the taxes withheld since 2020, the platform reduces public revenue slightly, as Proposition 3 implies when platform income is untaxed.
+Untaxed, the platform reduces public revenue slightly. Formal employment rises in the model, so Proposition 3, which holds prices constant, would imply a small gain; the loss comes from a fall in formal wages relative to the price of tradables, which lowers payroll revenue. Withholding 8% of fares, close to the scheme in force since 2020, raises 0.10 per job at a welfare cost of 0.05. A social security contribution of 20% of net earnings reduces platform jobs by 9% and welfare by 0.02 per job, and raises 0.06 in revenue; these costs are small because workers are assumed to value half of the contribution.
+
+A cap of 15%, a level that has been proposed in Mexico (El Imparcial 2026), would benefit riders and drivers as long as the platform continued to operate with the same quality. Under the assumed cost of 20% of the fare it would operate at a loss, so the result holds only if actual costs are below 15%. That cost is not public, and is the number a regulator would need.
 
 The present system illustrates the difficulty of extending coverage to part-time work. In August 2026, 199,454 of the 1.77 million platform workers (delivery included) covered by the reform, or 11%, earned enough in the month to be registered as holding a job with full social security (IMSS 2026).
 
 ### 6.4 Growth
 
-The platform has no direct learning or export content. The plant used for comparison has both, yet in the model its net effect on tradable employment (246 per 1,000 jobs) is below that of the platform (332 to 423). The plant competes with other exporters for labour, while the platform's imported inputs must be paid for by exporting more. The second effect is an accounting consequence of balanced trade. It would be absent if the payments were financed by borrowing or remittances, and it is a cost that the country bears and not a contribution by the platform. With the learning rate of WP04, the implied change in formal productivity after twenty years is below 1% in every case, and the ranking should not be used to prefer a platform to a plant on grounds of growth. The model omits the supplier links and training through which foreign plants are found to raise productivity elsewhere (WP03), and which a platform largely lacks.
+The platform has no direct learning or export content. The plant used for comparison has both, yet in the model its net effect on tradable employment (247 per 1,000 jobs) is below that of the platform (322 to 394). The plant competes with other exporters for labour, while the platform's imported inputs must be paid for by exporting more. The second effect is an accounting consequence of balanced trade. It would be absent if the payments were financed by borrowing or remittances, and it is a cost that the country bears and not a contribution by the platform. With the learning rate of WP04 held constant, which overstates it because learning slows as productivity approaches the frontier, the implied change in formal productivity after twenty years is below 1% in every case. The ranking should not be used to prefer a platform to a plant on grounds of growth. The model omits the supplier links and training through which foreign plants are found to raise productivity elsewhere (WP03), and which a platform largely lacks. In the survey, formal employment in tradables was 0.6 points higher after entry (0.2 to 1.1), but the pre-trend test fails.
 
 ### 6.5 Sensitivity
 
-The gain per job is most sensitive to the substitution between taxis and platform rides. It is 4.7 wages if they are poor substitutes (elasticity 1.5) and 0.9 if they are close ones (5.0). No source in hand measures this parameter for Mexico. Changing the demand elasticity, licence rents, vehicle costs, participation and labour-tax parameters one at a time within the ranges of the generated tables leaves the gain between 1.5 and 2.3, and doubling the size of the shock raises it to 2.8. In illustrative economies with higher or lower formality than Mexico, the gain per job hardly changes (1.7 to 1.9), since it depends on the ride market. The formal employment response is larger where informality is higher.
+The gain per job is most sensitive to the substitution between taxis and platform rides. It is 3.8 wages if they are poor substitutes (elasticity 1.5) and 0.6 if they are close ones (5.0). No source in hand measures this parameter for Mexico. Changing one at a time the demand elasticity, licence rents, vehicle costs, the taxi share of drivers, taxes on fares, the labour tax wedge, the technology of formal firms and the labour-supply elasticities leaves the gain between 1.3 and 1.8. Half the size of the shock gives 1.2, and twice the size 2.0. In illustrative economies with higher or lower formality than Mexico, the gain per job hardly changes (1.3 to 1.4), since it depends on the ride market. The formal employment response is larger where informality is higher.
 
 ## 7. Limitations
 
-The entry of the platform was a decision of the company and of state governments. The tests before entry support the comparison for drivers, and they reject it for formal employment. Twenty-four entered and eight comparison cities limit what can be learned about aggregate outcomes, and most of the comparison cities are in the south, with other economic conditions. The comparison is between cities and misses national effects. The treatment is the arrival of the first large platform and includes the competitors that followed it, some of which already operated in Mexico City.
+The entry of the platform was a decision of the company and of state governments. The tests before entry support the comparison for drivers, and they reject it for formal employment. Twenty-four entered and eight comparison cities limit what can be learned about aggregate outcomes, and several of the comparison cities are in the south, with other economic conditions. The comparison is between cities and misses national effects. The treatment is the arrival of the first large platform and includes the competitors that followed it, some of which already operated in Mexico City.
 
 App drivers are not identified in the survey, and the proxy counts any educated or part-time driver. Drivers whose second job is driving are probably under-recorded. The size of the shock rests on a count published by the company and on average hours taken from a survey commissioned in cooperation with it, for four countries and not for Mexico alone.
 
@@ -180,9 +189,9 @@ The model treats incomes as pooled and says nothing about inequality between ind
 
 ## 8. Conclusions
 
-A foreign ride-hailing platform gave Mexican cities a service that people value, and drew in workers who are more educated than the usual driver and who move in and out of driving often. It did not measurably lower what drivers report earning, and its effect on employment as a whole is too small to see in these data. In the model the gains are large per job and modest for the country, they go to riders, and the losses fall on the owners of taxi licences.
+A foreign ride-hailing platform gave Mexican cities a service that people value, and drew in workers who are more educated than the usual driver and of whom about a third came from formal jobs. It did not measurably lower what drivers report earning, and its effect on employment as a whole is too small to see in these data. In the model the gains per job are about one to one and a half formal wages and about 0.1% of GDP for the country, they go to riders, and the losses fall on the owners of taxi licences.
 
-For development policy the comparison that matters is with activities that raise productivity over time. Nothing in the evidence suggests that ride-hailing does so. It raises income once, through a better non-traded service, as other foreign firms in consumer markets do. The terms on which it operates affect how the gain is divided: taxation of fares determines whether the treasury gains or loses, the commission determines what drivers and riders pay for intermediation, and ownership matters only to the extent that the platform earns profits above its costs. Three pieces of information would improve this assessment most: the platform's cost per ride, the number of trips and drivers by city, and the substitution between taxis, public transport and platform rides.
+For development policy the comparison that matters is with activities that raise productivity over time. Nothing in the evidence suggests that ride-hailing does so. It raises income once, through a better non-traded service, as other foreign firms in consumer markets do. The terms on which it operates affect how the gain is divided: taxation of fares determines whether the treasury gains or loses, the commission determines what drivers and riders pay for intermediation, and ownership matters to the extent that the platform earns profits above its costs, which may grow as the market matures. Three pieces of information would improve this assessment most: the platform's cost per ride, the number of trips and drivers by city, and the substitution between taxis, public transport and platform rides.
 
 ## Annex A. Calibration
 
@@ -192,29 +201,49 @@ For development policy the comparison that matters is with activities that raise
 |---|---|---|
 | Formal, informal and taxi employment, % of population 15+ | 30.1, 27.3, 0.9 | ENOE 2012Q3–2013Q2; drivers × assumed taxi share of 0.6 |
 | Tradable share of formal employment | 0.22 | ENOE (agriculture, mining, manufacturing) |
-| Earnings relative to formal take-home pay: informal, drivers | 0.56, 0.77 | ENOE, monthly |
+| Earnings relative to formal take-home pay: informal, drivers | 0.56, 0.77 | ENOE, monthly; multiplied by 0.89 in the model, whose unit includes valued benefits |
 | Demand elasticity of point-to-point rides | 1.1 | Alvarez and Argente, experiments with riders in Mexico |
 | Substitution between taxi and platform rides | 2.5 (1.5 to 5) | assumption |
 | Utilisation relative to taxis | 1.3 | Cramer and Krueger (2016), 30% higher by time in US cities |
 | Commission, % of fare | 25 | press and driver interviews (Expansión 2022) |
-| Taxes withheld, % of fare | 8 | rounded from the 2.1% income tax and 8 points of VAT withheld since 2020, net of credits (assumption) |
+| Taxes withheld, % of fare | 0 (8 in the policy case) | none before 2020; since then 2.1% income tax and 8 points of VAT, rounded down for credits (assumption) |
 | Resource cost of intermediation, % of commission | 80 | assumption |
 | Vehicle costs per driver: taxi, platform (formal wages) | 0.45, 0.55 | assumption |
-| Licence rent per taxi (formal wages) | 0.15 | assumption |
+| Licence rent per taxi (annual formal wages) | 0.15 | assumption |
 | Labour taxes and contributions, % of formal labour cost; share valued by workers | 20, 50 | approximate, from memory; WP04 |
 | Labour exponent of formal firms | 0.65 | WP04 |
 | Elasticities of participation, formal against self-directed work, and within self-directed work | 0.25, 1.5, 5 | assumptions |
 | Learning per unit of tradable formal employment | 0.371 a year | WP04, at its calibrated productivity |
 
-The baseline applies the taxes withheld since 2020 to a platform of the size reported in 2018; Table 4 shows the case without them. With the number of platform jobs given, relative utilisation only changes the unit in which platform rides are measured and has no effect on the results.
+With the number of platform jobs given, relative utilisation only changes the unit in which platform rides are measured and has no effect on the results.
 
-## Annex B. Implementation and departures from the plan
+## Annex B. Secondary outcomes
 
-1. The analyses of Section 5.3, the checks on earnings in Section 5.2 and the diagnostics for formal employment in Section 5.4 were specified in an addendum after the main estimates were seen and before they were computed (D-094).
+*Table B1. Effects on secondary outcomes, mean of the first twelve full quarters*
+
+| Outcome | Base | Effect | 90% interval | Pre-trend |
+|---|---|---|---|---|
+| Driving as a second job, % of population 15+ | 0.04 | 0.02 | 0.01 to 0.04 | pass |
+| Weekly hours of drivers | 61.8 | −0.5 | −1.4 to 0.4 | pass |
+| Drivers who report earnings, % | 81.6 | −3.8 | −6.1 to −1.5 | pass |
+| Informal employment, % of population 15+ | 26.02 | −0.74 | −1.27 to −0.28 | fail |
+| Informal share of employment, % | 44.31 | −1.28 | −2.28 to −0.33 | fail |
+| Unemployment rate, % | 5.55 | −0.47 | −0.82 to −0.12 | pass |
+| Log hourly earnings, informal own-account work outside transport | 3.185 | 0.013 | −0.012 to 0.038 | pass |
+| Log hourly earnings, all workers | 3.283 | 0.010 | −0.008 to 0.027 | fail |
+| Formal employment in tradables, % of population 15+ | 6.72 | 0.61 | 0.16 to 1.09 | fail |
+| Log hourly earnings in road freight (placebo) | 3.431 | 0.007 | −0.029 to 0.047 | fail |
+
+*Unadjusted 90% intervals. Pre-trend: the pre-specified test on the two years before entry. Hours of drivers fell in the third year after entry (−1.3 a week, −2.5 to −0.1).*
+
+## Annex C. Implementation and departures from the plan
+
+1. The analyses of Section 5.3, the checks on earnings in Section 5.2 and the diagnostics for formal employment in Section 5.4 were specified in an addendum after the main estimates were seen and before they were computed (D-094). The check of entries against the reported start of the job was added later, after an independent audit (D-097).
 2. The survey-matched demand elasticity was introduced after the baseline model was compared with the estimates (D-095). The baseline keeps the planned value.
-3. The plan said the shock would range from half to twice its main size; both are in the sensitivity table. It also said that the estimates for P55 and P58 would be compared with the model per platform job. This is done for P55; for P58 the comparison is not informative, because the estimate is not identified.
-4. The standard deviation used for the bounds on earnings is the mean within-city standard deviation of log hourly earnings before entry (0.53).
-5. Two external validations of the proxy remain to be done: internet searches for the platform's name by state, and the number of platform workers registered with IMSS by state (OQ-97).
+3. The plan gave the model's parameters as written before the estimates. Two were corrected after the audit (D-097). Taxes withheld on platform fares were 8% in the first version, which applied the scheme of 2020 to a platform of 2018, and are now zero. Survey earnings, which are take-home pay, are now converted to the model's unit. The gain per job changed from 1.86 to 1.42 in the baseline and from 1.71 to 1.33 in the survey-matched variant. The survey estimates are unaffected.
+4. The plan said that the estimates for P55 and P58 would be compared with the model per platform job. This is done for P55; for P58 the comparison is not informative, because the estimate is not identified.
+5. The bounds on earnings use the mean within-city standard deviation of log hourly earnings before entry (0.53) and a joint bootstrap of the two estimates.
+6. Two external validations of the proxy remain to be done: internet searches for the platform's name by state, and the number of platform workers registered with IMSS by state (OQ-97).
 
 ## References
 

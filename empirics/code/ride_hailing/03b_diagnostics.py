@@ -53,6 +53,29 @@ def origins(p, recs):
     print(pd.DataFrame(rows).round(3).to_string(), "\n", pd.DataFrame(sh).round(3).to_string())
 
 
+def origins_tenure(p, recs):
+    """Entries into driving between a fourth and a first quarter whose job is reported to have begun
+    in the current or the previous year. Added after the audit."""
+    f = pd.read_csv(OUT / "flows.csv")
+    cities, t, E, use = es.setup(p, recs)
+    q1 = (t % 4 == 0) & (t > t[0])
+    cols = ["rin_all", *[f"rin_{s}" for s in STATES], "in_all"]
+    pans = [dl.Panel(es.wide(f, c, cities, t)[:, q1], E[:, q1], use[:, q1]) for c in cols]
+    d = dl.bootstrap(pans[0], es.REPS, SEED, extra=pans[1:])
+    pre, ent = t[q1] < tindex(2013, 3), np.isfinite(E).any(1)
+    est = [dl.statistics(q) for q in pans]
+    rows = []
+    for k, c in enumerate(cols):
+        lo, hi = dl.interval(d[k]["main"])
+        r = {"flow": c, "base": float(np.nanmean(pans[k].Y[ent][:, pre])), "est": est[k]["main"], "lo": lo, "hi": hi}
+        if c.startswith("rin_") and c != "rin_all":
+            a, b = dl.interval(d[k]["main"] / d[0]["main"])
+            r.update(share_base=r["base"] / rows[0]["base"], share_additional=est[k]["main"] / est[0]["main"], share_lo=a, share_hi=b)
+        rows.append(r)
+    pd.DataFrame(rows).to_csv(OUT / "origins_tenure.csv", index=False)
+    print(pd.DataFrame(rows).round(3).to_string())
+
+
 def earnings(p, recs):
     cities, t, E, use = es.setup(p, recs)
     rows = []
@@ -68,10 +91,17 @@ def earnings(p, recs):
     z = NormalDist().inv_cdf(share)
     shift = sd * NormalDist().pdf(z) / (1 - share)
     m = d["driver_lnw"]
+    # joint bootstrap: the shift is recomputed in each draw, so the interval reflects the uncertainty
+    # of the reporting change as well
+    A, R = (dl.Panel(es.wide(p, c, cities, t), E, use) for c in ("driver_lnw", "driver_report"))
+    da, dr = dl.bootstrap(A, es.REPS, SEED, extra=[R])
+    sh = np.clip(-dr["main"] / d["driver_report"]["base"], 1e-9, None)
+    sf = np.array([sd * NormalDist().pdf(NormalDist().inv_cdf(v)) / (1 - v) for v in sh])
+    low, high = dl.interval(da["main"] - sf), dl.interval(da["main"] + sf)
     rows.append({"outcome": "driver_lnw, extra non-reporters all from the bottom", "base": share, "est": m["est"] - shift,
-                 "lo": m["lo"] - shift, "hi": m["hi"] - shift})
+                 "lo": low[0], "hi": low[1]})
     rows.append({"outcome": "driver_lnw, extra non-reporters all from the top", "base": share, "est": m["est"] + shift,
-                 "lo": m["lo"] + shift, "hi": m["hi"] + shift})
+                 "lo": high[0], "hi": high[1]})
     pd.DataFrame(rows).to_csv(OUT / "earnings.csv", index=False)
     print(pd.DataFrame(rows).round(3).to_string())
 
@@ -115,6 +145,7 @@ def main():
     recs, _ = es.entry_records()
     assert math.isclose(es.T1 - es.T0 + 1, 40)
     origins(p, recs)
+    origins_tenure(p, recs)
     earnings(p, recs)
     formal(p, recs)
     return 0

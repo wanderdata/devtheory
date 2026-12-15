@@ -122,7 +122,7 @@ def test_published_values():
     s = pd.read_csv(out / "origin_shares.csv").set_index("origin")
     assert s.loc["F", ["share_additional_entries", "lo", "hi"]].astype(float).round(2).tolist() == [0.33, 0.21, 0.43]
     m = pd.read_csv(out / "model_main.csv").set_index("shock")["welfare_per_job"].round(2)
-    assert m["Foreign platform"] == 1.86 and m["Domestic platform"] == 1.95 and m["Foreign platform, survey-matched demand"] == 1.71
+    assert m["Foreign platform"] == 1.42 and m["Domestic platform"] == 1.50 and m["Foreign platform, survey-matched demand"] == 1.33
 
 
 def test_entry_records_are_complete():

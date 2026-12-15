@@ -28,7 +28,7 @@ A platform driver supplies $e_P$ rides. The platform keeps a commission $\phi$ o
 
 $$y_P = \big[1 - s(1-\beta)\big]\big[(1-\phi-t_P)\,p_P e_P - c_P\big].$$
 
-Entry is free, so $L_P$ is set by labour supply. Of each unit of commission, $\kappa$ is the resource cost of intermediation (software, support, insurance, marketing), of which $d$ is bought from domestic services and $\kappa - d$ is imported; $1-\kappa$ is profit. A foreign owner takes the profit abroad. Let $\Phi = \phi\, p_P e_P L_P$ denote total commissions.
+Entry is free, so $L_P$ is set by labour supply. Of each unit of commission, $\kappa$ is the resource cost of intermediation (software, support, insurance, marketing), of which $\nu$ is bought from domestic services and $\kappa - \nu$ is imported; $1-\kappa$ is profit. A foreign owner takes the profit abroad. Let $\Phi = \phi\, p_P e_P L_P$ denote total commissions.
 
 ### Preferences
 
@@ -46,9 +46,9 @@ By the Williams–Daly–Zachary theorem $\partial S/\partial(y_j/P_C) = L_j$. B
 
 ### Equilibrium
 
-Given $\omega$ and policies, an equilibrium is a vector $(W, P, p_T, p_P, y_T)$ and either $R$ or $L_T$ such that formal labour demand equals $L_F$, the markets for services, taxi rides and platform rides clear, and the licence condition holds. The services market includes the platform's domestic purchases $d\Phi$. The tradable market then clears by Walras' law:
+Given $\omega$ and policies, an equilibrium is a vector $(W, P, p_T, p_P, y_T)$ and either $R$ or $L_T$ such that formal labour demand equals $L_F$, the markets for services, taxi rides and platform rides clear, and the licence condition holds. The services market includes the platform's domestic purchases $\nu\Phi$. The tradable market then clears by Walras' law:
 
-$$Y_X - C_X - c_T L_T - c_P L_P = (\kappa - d)\Phi + (1-\kappa)\Phi\cdot\mathbb 1[\text{foreign owner}]. \tag{1}$$
+$$Y_X - C_X - c_T L_T - c_P L_P = (\kappa - \nu)\Phi + (1-\kappa)\Phi\cdot\mathbb 1[\text{foreign owner}]. \tag{1}$$
 
 The left side is the trade surplus in goods once vehicle costs are met. The right side is what the platform takes out of the country.
 
@@ -56,11 +56,11 @@ The left side is the trade surplus in goods once vehicle costs are met. The righ
 
 ### Proposition 1 (welfare)
 
-Let $f$ be the payment per ride that is not domestic income, $f = \Phi(1 - \pi_d)/Q_P$, with $Q_P = e_P L_P$ and $\pi_d$ equal to $1-\kappa$ for a domestic owner and zero for a foreign one, and let $\theta_P$ be taxes plus domestic profit per platform ride. For a small change in $\omega$ or in policy,
+Let $f$ be the cost of intermediation per ride net of domestic profit (resource costs, whether bought at home or abroad, and foreign profit), $f = \Phi(1 - \pi_d)/Q_P$, with $Q_P = e_P L_P$ and $\pi_d$ equal to $1-\kappa$ for a domestic owner and zero for a foreign one, and let $\theta_P$ be taxes plus domestic profit per platform ride. For a small change in $\omega$ or in policy,
 
-$$P_C\, d\mathcal W = \underbrace{C_M\text{-value of } d\omega}_{\text{ride quality}} + \tau_e W\, dL_F + R\, dL_T + \theta_P\, dQ_P - Q_P\, df + d\,\Phi\,\frac{dP}{P},$$
+$$P_C\, d\mathcal W = \underbrace{C_M\text{-value of } d\omega}_{\text{ride quality}} + \tau_e W\, dL_F + R\, dL_T + \theta_P\, dQ_P - Q_P\, df + \nu\,\Phi\,\frac{dP}{P},$$
 
-where the last term uses the share $d$ of commissions spent on domestic services and is negligible in the calibration.
+where the last term uses the share $\nu$ of commissions spent on domestic services and is negligible in the calibration.
 
 Proof. Differentiate $\mathcal W = S + \Lambda/P_C$. With $I$ total income, Shephard's lemma gives $I\, dP_C/P_C = \sum_g C_g\, dp_g - B\,d\omega$, where $B\,d\omega$ is the value of the quality change at given prices. Using $\partial S/\partial (y_j/P_C) = L_j$,
 
@@ -68,7 +68,7 @@ $$P_C\,d\mathcal W = \sum_j L_j\, dy_j + d\Lambda - \sum_g C_g\, dp_g + B\, d\om
 
 Price changes of services and taxi rides are transfers between buyers and sellers and cancel: formal profits change by $Y_N\,dP - (L_X+L_N)\,dW$ by Hotelling's lemma, informal earnings by $a_I\,dP$ per worker, and $L_T\,dy_T + d(RL_T) = Q_T\,dp_T + R\,dL_T$. The change in formal take-home pay and payroll revenue is $L_F\,dW + \tau_e W\,dL_F$. For the platform, $L_P\,dy_P$ plus the change in taxes and domestic profit equals $Q_P\,dp_P - Q_P\,df + \theta_P\,dQ_P$, because the fare covers earnings, vehicle costs, $f$ and $\theta_P$. Services sold to the platform are the one sale without a domestic buyer, which gives the last term. Adding up leaves the expression above. $\blacksquare$
 
-The proposition orders the channels. Apart from the quality of the service, aggregate welfare moves only through quantities that were distorted to begin with (formal employment, taxis under binding licences, taxed rides) and through the price paid abroad for intermediation. Gross job creation does not appear: a driver is worth to the economy the ride value net of the vehicle, the intermediation and the next best use of the driver's time.
+The proposition orders the channels. Apart from the quality of the service, aggregate welfare moves only through quantities that were distorted to begin with (formal employment, taxis under binding licences, taxed rides) and through the cost of intermediation per ride. Gross job creation does not appear: a driver is worth to the economy the ride value net of the vehicle, the intermediation and the next best use of the driver's time.
 
 ### Proposition 2 (incumbents)
 
@@ -82,7 +82,7 @@ Let $\delta_F = -dL_F/dL_P$ be the number of formal jobs lost per platform job. 
 
 $$\delta_F < \delta_F^{*} = \frac{t_P\, p_P e_P + s(1-\beta)\,\tilde y_P}{\tau_e W},$$
 
-with $\tilde y_P$ earnings net of vehicle costs. When platform rides are untaxed, as in Mexico before the 2020 withholding scheme, $\delta_F^* = 0$: any diversion from formal work has a fiscal cost.
+with $\tilde y_P$ earnings net of vehicle costs. When platform rides are untaxed, as in Mexico before the 2020 withholding scheme, $\delta_F^* = 0$: any diversion from formal work has a fiscal cost. In general equilibrium payroll revenue also moves with $W$, which the proposition holds constant; in the calibrated model this effect dominates.
 
 ### Proposition 4 (ownership)
 
@@ -92,7 +92,7 @@ Proof. The owner changes $\pi_d$ from $0$ to $1-\kappa$ in (1) and in $\Lambda$;
 
 ### Proposition 5 (external balance and structural change)
 
-By (1), payments abroad and vehicle costs must be met with tradables. If spending on tradables does not fall by as much, $Y_X$ and $L_X$ must rise, which requires a lower $P$ or $W$ in units of tradables. A service that is consumed at home and intermediated from abroad is therefore financed by more tradable output or less tradable consumption. This is the reverse of the effect of a resource windfall in WP04, and it is a cost of the service and not a gain in itself.
+By (1), payments abroad and vehicle costs must be met with tradables. If spending on tradables does not fall by as much, $Y_X$ and $L_X$ must rise, which by the first-order condition requires a lower $W$ in units of tradables; a lower $P$ releases labour from services and brings it about. A service that is consumed at home and intermediated from abroad is therefore financed by more tradable output or less tradable consumption. This is the reverse of the effect of a resource windfall in WP04, and it is a cost of the service and not a gain in itself.
 
 ### Proposition 6 (commission)
 
@@ -100,7 +100,7 @@ Let a platform with constant marginal intermediation cost $\mu$ per ride face re
 
 $$\frac{p_P - w - \mu}{p_P} = \frac{1}{\epsilon_r} + \frac{w}{p_P}\,\frac{1}{\eta_P}.$$
 
-With $\mu = \kappa\phi p_P$ the left side is $(1-\kappa)\phi$. An observed commission thus implies a residual elasticity. The markup has two sources: market power over riders and market power over drivers, and the second falls on the driver. The main model takes $\phi$ as given and does not impose this condition.
+With $\mu = \kappa\phi p_P$ the left side is $(1-\kappa)\phi$. An observed commission thus implies a residual elasticity. The markup has two sources: market power over riders and market power over drivers, and the second falls on the driver. The main model takes $\phi$ as given and does not impose this condition, which its calibration violates: the assumed margin of 5% of the fare would require $\epsilon_r \ge 20$, against about 2 in the model's equilibrium. Section 6.3 of the paper discusses what follows for ownership.
 
 ## 3. Growth
 

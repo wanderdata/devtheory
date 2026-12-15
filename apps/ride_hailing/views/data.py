@@ -10,7 +10,8 @@ schooling, plus persons whose second job is passenger driving.
 
 Effects are estimated with the imputation estimator of Borusyak, Jaravel and Spiess (2024). Intervals are 90% intervals from a bootstrap over cities (999 draws). Randomisation p-values reassign entry
 records between cities. Outcomes, decision rules and robustness checks were fixed in a pre-analysis plan. The origin of new drivers, the earnings bounds, the diagnostics for formal employment and the
-survey-matched demand elasticity were added after the main estimates had been seen.
+check of entries against job start dates and the survey-matched
+demand elasticity were added after the main estimates had been seen.
 
 The model is a static general equilibrium of a small open economy with formal, informal, taxi and platform employment. Employment shares and relative earnings are those of the survey's cities in the year
 before the first entry. Several parameters are assumptions, among them the substitution between taxis and platform rides, licence rents, vehicle costs and the cost of intermediation.

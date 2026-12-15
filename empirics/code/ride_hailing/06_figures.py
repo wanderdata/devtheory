@@ -75,7 +75,7 @@ def incidence():
     for v in y[:-1]:
         ax.axhline(v - 0.5, color="#e1e0d9", lw=0.6)
     ax.plot([0, 0], [-0.6, 5.5], color=INK, lw=0.6)
-    ax.set(yticks=y, yticklabels=[n for _, n in rows], xlabel="change in real income per full-time job, in annual formal take-home wages", ylim=(-0.6, 6.6))
+    ax.set(yticks=y, yticklabels=[n for _, n in rows], xlabel="change in welfare per full-time job, in annual formal wages", ylim=(-0.6, 6.6))
     ax.legend(loc="upper center", ncols=2)
     fig.savefig(FIG / "F3_incidence.png")
     plt.close(fig)
@@ -86,7 +86,7 @@ def size():
     s = pd.read_csv(OUT / "shock_size.csv").set_index("item").loc["fte_share", "value"]
     fig, ax = plt.subplots(1, 3, figsize=(7.2, 2.4), layout="constrained")
     x = 100 * d["jobs_share"]
-    for a, (y, t, u) in zip(ax, ((d["licence_rent"], "Licence rent per taxi", "formal take-home wages"),
+    for a, (y, t, u) in zip(ax, ((d["licence_rent"], "Licence rent per taxi", "annual formal wages"),
                                  (d["taxi_earnings_nominal_pct"], "Earnings of taxi drivers", "% change"),
                                  (100 * d["L_T"], "Taxi drivers", "% of population 15+"))):
         a.plot(x, y, color=BLUE, lw=1.8)

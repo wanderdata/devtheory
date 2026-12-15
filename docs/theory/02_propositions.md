@@ -101,7 +101,7 @@ Decision rules are in the WP11 plan. Intervals are 90%.
 |---|---|---|---|---|---|
 | P55 | Entry of the platform raises the number of passenger drivers (manipulation check). | WP11 plan | interval above 0 | upper end < 0.10 percentage points of the population 15+ | Supported (2026-12-15): +0.22 points (0.14 to 0.30), base 1.29 |
 | P56 | Entry raises the share of passenger drivers with 12 or more years of schooling. | WP11 plan | interval above 0 | upper end < 3 points | Supported (2026-12-15): +5.5 points (3.1 to 7.6) |
-| P57 | Entry lowers hourly earnings of passenger drivers. | WP11 plan | interval below 0 | lower end > −0.05 log points | Rejected (2026-12-15): +0.02 log points (−0.02 to 0.06); inconclusive if all extra non-reporters were low earners (−0.07 to 0.01) |
+| P57 | Entry lowers hourly earnings of passenger drivers. | WP11 plan | interval below 0 | lower end > −0.05 log points | Rejected (2026-12-15): +0.02 log points (−0.02 to 0.06); inconclusive if all extra non-reporters were low earners (−0.08 to 0.01) |
 | P58 | Entry reduces formal employment. | WP11 plan | interval below 0 | lower end > −0.5 points | Not interpretable (2026-12-15): pre-trend test fails; estimate +0.92 (0.12 to 1.76) |
 | P59 | Entry raises the employment rate. | WP11 plan | interval above 0 | upper end < 0.5 points | Inconclusive (2026-12-15): +0.18 points (−0.51 to 0.89), MDE 1.08 |
 | P60 | Entry raises the employment rate of women. | WP11 plan | interval above 0 | upper end < 0.5 points | Inconclusive (2026-12-15): +0.07 points (−0.74 to 0.91), MDE 1.26 |

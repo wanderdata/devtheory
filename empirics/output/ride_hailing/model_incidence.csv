@@ -1,41 +1,41 @@
 shock,group,per_job
-Foreign platform,rides,2.1442410333287074
-Foreign platform,services_prices,0.8842488634283784
-Foreign platform,earnings,-0.7700692125124587
-Foreign platform,licence_holders,-0.47540953043457945
-Foreign platform,formal_profits,-0.05271689467583111
+Foreign platform,rides,1.8348605813254422
+Foreign platform,services_prices,0.8456403134094446
+Foreign platform,earnings,-0.7092620892528065
+Foreign platform,licence_holders,-0.47512863043567494
+Foreign platform,formal_profits,-0.06197745357963825
 Foreign platform,domestic_fee_income,0.0
-Foreign platform,treasury,0.133375859480833
-Foreign platform,total,1.8636701186149816
-Domestic platform,rides,2.140890430571628
-Domestic platform,services_prices,0.7262130997932317
-Domestic platform,earnings,-0.6549483696157535
-Domestic platform,licence_holders,-0.4752430747729892
-Domestic platform,formal_profits,-0.015381841470670784
-Domestic platform,domestic_fee_income,0.0894860186683912
-Domestic platform,treasury,0.14032100216772989
-Domestic platform,total,1.951337265341566
-Foreign tradable plant,rides,-0.046064436959436364
-Foreign tradable plant,services_prices,-2.17746142089557
-Foreign tradable plant,earnings,1.8542276228672274
-Foreign tradable plant,licence_holders,0.01926123516320821
-Foreign tradable plant,formal_profits,0.22032525612017065
+Foreign platform,treasury,-0.011510098521928172
+Foreign platform,total,1.422622622944764
+Domestic platform,rides,1.8324081099770961
+Domestic platform,services_prices,0.7171409657741342
+Domestic platform,earnings,-0.6171063208366068
+Domestic platform,licence_holders,-0.47498998002402887
+Domestic platform,formal_profits,-0.030450166638344073
+Domestic platform,domestic_fee_income,0.07513207116071288
+Domestic platform,treasury,-0.005655030947126914
+Domestic platform,total,1.496479648465764
+Foreign tradable plant,rides,-0.043300738396180566
+Foreign tradable plant,services_prices,-2.1135991176865114
+Foreign tradable plant,earnings,1.7833455065828998
+Foreign tradable plant,licence_holders,0.019449910592921987
+Foreign tradable plant,formal_profits,0.22459588683242024
 Foreign tradable plant,domestic_fee_income,0.0
-Foreign tradable plant,treasury,0.27332881296632944
-Foreign tradable plant,total,0.14361706926191128
-"Foreign platform, survey-matched demand",rides,1.9323570055571588
-"Foreign platform, survey-matched demand",services_prices,1.269348735314739
-"Foreign platform, survey-matched demand",earnings,-0.9557648330301207
-"Foreign platform, survey-matched demand",licence_holders,-0.47558828763588806
-"Foreign platform, survey-matched demand",formal_profits,-0.17348515221439137
+Foreign tradable plant,treasury,0.27412167071205845
+Foreign tradable plant,total,0.1446131186375386
+"Foreign platform, survey-matched demand",rides,1.7070504620913445
+"Foreign platform, survey-matched demand",services_prices,1.1350334622074876
+"Foreign platform, survey-matched demand",earnings,-0.852554108162071
+"Foreign platform, survey-matched demand",licence_holders,-0.4752995311861128
+"Foreign platform, survey-matched demand",formal_profits,-0.15296711717076839
 "Foreign platform, survey-matched demand",domestic_fee_income,0.0
-"Foreign platform, survey-matched demand",treasury,0.11093771587429878
-"Foreign platform, survey-matched demand",total,1.7078051838658075
-"Domestic platform, survey-matched demand",rides,1.928981458737937
-"Domestic platform, survey-matched demand",services_prices,1.1117742048310997
-"Domestic platform, survey-matched demand",earnings,-0.8407762922731802
-"Domestic platform, survey-matched demand",licence_holders,-0.47542209510114336
-"Domestic platform, survey-matched demand",formal_profits,-0.13624205438964218
-"Domestic platform, survey-matched demand",domestic_fee_income,0.08947994297145265
-"Domestic platform, survey-matched demand",treasury,0.11786581293910514
-"Domestic platform, survey-matched demand",total,1.795660977715581
+"Foreign platform, survey-matched demand",treasury,-0.028408178903151792
+"Foreign platform, survey-matched demand",total,1.3328549888766608
+"Domestic platform, survey-matched demand",rides,1.7045663449191943
+"Domestic platform, survey-matched demand",services_prices,1.006839340329138
+"Domestic platform, survey-matched demand",earnings,-0.7604956557524458
+"Domestic platform, survey-matched demand",licence_holders,-0.47516103265213183
+"Domestic platform, survey-matched demand",formal_profits,-0.12150726130036685
+"Domestic platform, survey-matched demand",domestic_fee_income,0.07513360176880697
+"Domestic platform, survey-matched demand",treasury,-0.022565634241493968
+"Domestic platform, survey-matched demand",total,1.406809703070641

@@ -15,11 +15,11 @@ TABLES = [("estimates", "Effects of platform entry (main specification)"), ("eve
           ("robustness", "Robustness of the primary outcomes"), ("cities", "Effects by city, mean of event quarters 1-12"),
           ("dose", "Effects against the app-driving proxy across cities (split-sample instrument)"),
           ("origins", "Flows into and out of passenger driving, per 1,000 persons 15+ and quarter"),
-          ("origin_shares", "Origin of entries into driving"), ("earnings", "Earnings of passenger drivers"),
+          ("origin_shares", "Origin of entries into driving"), ("origins_tenure", "Flows with a reported recent job start, fourth to first quarter"), ("earnings", "Earnings of passenger drivers"),
           ("formal_diagnostics", "City trends and the year before entry"), ("calibration_targets", "Pre-entry targets, 2012Q3-2013Q2"),
           ("calibration", "Model parameters"), ("shock_size", "Size of the shock"), ("matched_elasticity", "Survey-matched demand elasticity"),
           ("model_main", "Model: development variables by shock"), ("model_aggregates", "Model: national totals"), ("model_incidence", "Model: incidence per job"),
-          ("model_policies", "Model: policies at given ride quality"), ("model_sensitivity", "Model: sensitivity"),
+          ("model_policies", "Model: policies at given ride quality"), ("model_ownership", "Model: domestic ownership by profit margin"), ("model_consistency", "Model: commission and earnings checks"), ("model_sensitivity", "Model: sensitivity"),
           ("model_path", "Model: size of the shock")]
 
 

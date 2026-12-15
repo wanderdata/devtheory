@@ -4,8 +4,8 @@
 
 Inputs: calibration_targets.csv and panel.csv (step 2). Outputs: calibration.csv, shock_size.csv,
 model_main.csv, model_incidence.csv, model_path.csv, model_policies.csv, model_sensitivity.csv,
-model_growth.csv, model_grid.csv. Amounts per job are in units of the pre-entry formal take-home
-wage; a job is a full-time equivalent.
+model_growth.csv, model_grid.csv. Amounts per job are in units of the pre-entry formal wage
+including the benefits workers value; a job is a full-time equivalent.
 """
 import importlib.util
 import sys
@@ -43,11 +43,19 @@ def save(rows, name):
     d.to_csv(OUT / name, index=False)
 
 
+def take_home_share():
+    """Take-home pay of a formal worker over the value of the job to the worker, (1-tau)/(1-tau(1-beta))."""
+    d = m.DEFAULTS
+    return (1 - d["tau"]) / (1 - d["tau"] * (1 - d["beta"]))
+
+
 def targets():
     t = pd.read_csv(OUT / "calibration_targets.csv").set_index("target")["value"]
     taxi = TAXI_SHARE * t["L_T"]
+    # ENOE records take-home pay; the model's unit is the formal wage including valued benefits
+    k = take_home_share()
     return {"L_F": t["L_F"], "L_I": t["L_I"] + t["L_T"] - taxi, "L_T": taxi, "x_share": t["x_share"],
-            "y_I": t["y_I"], "y_T": t["y_T"]}
+            "y_I": k * t["y_I"], "y_T": k * t["y_T"]}
 
 
 def shock_size():
@@ -84,7 +92,7 @@ def changes(c, b, e, jobs):
             "nonemployed_per_1000": per(e["L_H"] - b["L_H"]),
             "tradable_per_1000": per(e["tradable_emp"] - b["tradable_emp"]),
             "informality_rate_pp": 100 * (informal(e) / emp(e) - informal(b) / emp(b)),
-            "real_gni_pct": 100 * (real(e) / real(b) - 1),
+            "real_gni_pct": 100 * (real(e) / real(b) - 1), "real_gni_per_job": (real(e) - real(b)) / jobs,
             "real_gni_per_worker_pct": 100 * (real(e) / emp(e) / (real(b) / emp(b)) - 1),
             "gdp_less_gni_per_job": ((e["GDP_affiliate"] - e["GNI"]) - (b["GDP_affiliate"] - b["GNI"])) / jobs,
             "taxi_earnings_pct": 100 * ((e["yT"] / e["PC"]) / (b["yT"] / b["PC"]) - 1),
@@ -101,12 +109,12 @@ def changes(c, b, e, jobs):
 
 def aggregates(main_rows):
     """National totals: per-job results times the company's drivers in full-time equivalents and the
-    annual formal take-home wage of the calibration year, against UN national accounts GDP. Shares
+    annual formal wage (with valued benefits) of the calibration year, against UN national accounts GDP. Shares
     of model income are not used because survey incomes cover only part of national income."""
     t = pd.read_csv(OUT / "calibration_targets.csv").set_index("target")["value"]
     u = pd.read_csv(ROOT / "empirics" / "data" / "interim" / "lac_lp" / "un_va_cur_usd.csv")
     gdp = float(u[(u["iso3"] == "MEX") & (u["target"] == "GDP") & (u["year"] == 2013)]["value"].iloc[0]) * PESOS_PER_USD_2013
-    jobs, wage = COMPANY_DRIVERS * HOURS / FULL_TIME, 12 * t["income_F_pesos_month"]
+    jobs, wage = COMPANY_DRIVERS * HOURS / FULL_TIME, 12 * t["income_F_pesos_month"] / take_home_share()
     out = []
     for r in main_rows:
         for k in ("welfare_per_job", "ride_gain_per_job", "leaves_country_per_job", "treasury_per_job", "vehicle_imports_per_job"):
@@ -120,13 +128,13 @@ def matched_elasticity(base, s):
     survey estimate (main estimate of P55 over the size of the shock). Chosen after the estimates
     were seen (D-095); the baseline keeps the planned value."""
     est = pd.read_csv(OUT / "estimates.csv").set_index("outcome").loc["driver"]
-    net = {k: est[k] / 100 / s for k in ("est", "lo", "hi")}
+    net = {k: est[k] / 100 / s for k in ("est", "lo", "hi", "year1", "year3")}
 
     def gap(eps, target):
         c = m.calibrate(m.params(**base, eps=eps))
         b, e = m.solve(c), m.solve_entry(c, s)
         return 1 + (e["L_T"] - b["L_T"]) / s - target
-    return float(brentq(gap, 1.1, 12, args=(net["est"],))), net
+    return float(brentq(gap, 1.1, 12, args=(net["est"],))), float(brentq(gap, 1.0001, 12, args=(net["lo"],))), net
 
 
 def main():
@@ -136,10 +144,10 @@ def main():
     b = m.solve(c)
     p = c["p"]
     notes = {"L_F": "ENOE", "L_I": "ENOE; includes passenger drivers other than taxis", "L_T": "ENOE x assumed taxi share", "x_share": "ENOE",
-             "y_I": "ENOE", "y_T": "ENOE", "psi": "solved: services market clears"}
+             "y_I": "ENOE, take-home pay converted", "y_T": "ENOE, take-home pay converted", "psi": "solved: services market clears"}
     label = {"L_F": "Formal employment, share of population 15+", "L_I": "Informal services employment, share of population 15+",
              "L_T": "Taxi drivers, share of population 15+", "x_share": "Tradable share of formal employment",
-             "y_I": "Informal earnings relative to formal take-home pay", "y_T": "Taxi drivers' earnings relative to formal take-home pay",
+             "y_I": "Informal earnings relative to the formal wage", "y_T": "Taxi drivers' earnings relative to the formal wage",
              "alpha": "Labour exponent of formal firms", "c_T": "Vehicle costs per taxi driver (formal wages)",
              "c_P": "Vehicle costs per platform driver (formal wages)", "rent0": "Licence rent per taxi (formal wages)",
              "util": "Utilisation relative to taxis", "eps": "Demand elasticity of rides", "sigma": "Substitution, taxi and platform rides",
@@ -158,13 +166,13 @@ def main():
     cd = m.calibrate(m.params(**base, foreign=False))
     variants = {"Foreign platform": (c, b, e), "Domestic platform": (cd, m.solve(cd), m.solve_entry(cd, s)),
                 "Foreign tradable plant": (c, b, m.solve(c, LZ=s))}
-    eps, net = matched_elasticity(base, s)
+    eps, eps_lo, net = matched_elasticity(base, s)
     cm = m.calibrate(m.params(**base, eps=eps))
     bm = m.solve(cm)
     variants["Foreign platform, survey-matched demand"] = (cm, bm, m.solve_entry(cm, s))
     cmd = m.calibrate(m.params(**base, eps=eps, foreign=False))
     variants["Domestic platform, survey-matched demand"] = (cmd, m.solve(cmd), m.solve_entry(cmd, s))
-    pd.Series({"eps_matched": eps, **{f"net_drivers_per_job_{k}": v for k, v in net.items()},
+    pd.Series({"eps_matched": eps, "eps_at_lower_bound": eps_lo, **{f"net_drivers_per_job_{k}": v for k, v in net.items()},
                "net_drivers_per_job_baseline": 1 + (e["L_T"] - b["L_T"]) / s}, name="value").rename_axis("item").to_csv(
         OUT / "matched_elasticity.csv")
     for k, (cc, bb, ee) in variants.items():
@@ -189,7 +197,7 @@ def main():
     # policies: ride quality (omega_P) held at its main value, so platform employment responds
     pol = []
     for label, kw in {"Baseline": {}, "Commission capped at 15%": {"fee": 0.15}, "Domestic owner": {"foreign": False},
-                      "Social security contribution of 20% of net earnings": {"ss_P": 0.20}, "No tax withheld on fares": {"t_P": 0.0},
+                      "Social security contribution of 20% of net earnings": {"ss_P": 0.20}, "Taxes of 8% withheld on fares": {"t_P": 0.08},
                       "Commission of 35%": {"fee": 0.35}}.items():
         cp = m.calibrate(m.params(**base))
         cp["p"].update(kw)
@@ -200,9 +208,31 @@ def main():
         pol.append({"policy": label, "jobs_share": ee["L_P"], "jobs_vs_baseline_pct": 100 * (ee["L_P"] / e["L_P"] - 1),
                     "platform_earnings_pct": 100 * (ee["yP"] / e["yP"] - 1), "fare_pct": 100 * (ee["pP"] / e["pP"] - 1),
                     "welfare_per_baseline_job": (ee["welfare"] - b["welfare"]) / s,
-                    "treasury_per_baseline_job": (ee["T"] - b["T"]) / s, "leaves_country_per_baseline_job": ee["fee_out"] / s,
+                    "treasury_per_baseline_job": (ee["T"] - b["T"]) / s,
+                    "payroll_per_baseline_job": (ee["tax_payroll"] - b["tax_payroll"]) / s, "formal_per_1000": 1000 * (ee["L_F"] - b["L_F"]) / s, "leaves_country_per_baseline_job": ee["fee_out"] / s,
                     "platform_profit_share_of_fares": ee["fee"] / ee["fares"] - ee["cost"] / ee["fares"]})
     save(pol, "model_policies.csv")
+
+    # gain from a domestic owner by the platform's profit margin (share of the fare), same commission
+    own = []
+    for margin in (0.0, 0.05, 0.10, 0.15, 0.20, 0.25):
+        r = {}
+        for foreign in (True, False):
+            co = m.calibrate(m.params(**base, fee_cost=1 - margin / p["fee"], dom_spend=min(p["dom_spend"], 1 - margin / p["fee"]), foreign=foreign))
+            r[foreign] = m.incidence(co, m.solve(co), m.solve_entry(co, s))["total"] / s
+        own.append({"profit_margin_pct_fare": 100 * margin, "welfare_foreign": r[True], "welfare_domestic": r[False], "gain_domestic_owner": r[False] - r[True]})
+    save(own, "model_ownership.csv")
+    # residual demand elasticity facing the platform, and the profit-maximising margin it implies (Proposition 6,
+    # riders' side only)
+    sP = e["sh"]["P"] / (e["sh"]["P"] + e["sh"]["T"])
+    er = p["sigma"] * (1 - sP) + p["eps"] * sP
+    avg0, avg1 = b["yT"], (e["yT"] * e["L_T"] + e["yP"] * s) / (e["L_T"] + s)
+    pd.Series({"platform_share_of_ride_spending": sP, "residual_elasticity": er, "implied_margin_pct_fare": 100 / er,
+               "calibrated_margin_pct_fare": 100 * p["fee"] * (1 - p["fee_cost"]), "elasticity_needed": 1 / (p["fee"] * (1 - p["fee_cost"])),
+               "taxi_and_platform_earnings_pct": 100 * (avg1 / avg0 - 1),
+               "all_passenger_drivers_earnings_pct": 100 * ((avg1 * (e["L_T"] + s) + b["yT"] * (1 / TAXI_SHARE - 1) * b["L_T"])
+                                                            / (e["L_T"] + s + (1 / TAXI_SHARE - 1) * b["L_T"]) / avg0 - 1)},
+              name="value").rename_axis("item").to_csv(OUT / "model_consistency.csv")
 
     # sensitivity of the main results, one parameter at a time. With the number of platform jobs given,
     # utilisation only rescales the unit of platform rides, and the cost share of the commission
@@ -212,7 +242,7 @@ def main():
              ("rent0", "Licence rent before entry", (0.0, 0.3)),
              ("c_P", "Vehicle costs of platform drivers", (0.45, 0.75)),
              ("e_part", "Participation elasticity", (0.05, 0.45)), ("e_mid", "Formal versus self-directed supply elasticity", (1.0, 3.0)),
-             ("alpha", "Labour exponent of formal firms", (0.5, 0.75)), ("t_P", "Taxes withheld on fares", (0.0, 0.16)),
+             ("alpha", "Labour exponent of formal firms", (0.5, 0.75)), ("t_P", "Taxes withheld on fares", (0.0, 0.08)),
              ("tau", "Labour tax wedge", (0.1, 0.3)), ("taxi_share", "Share of passenger drivers who drive taxis", (0.4, 0.8)),
              ("size", "Size of the shock", (0.5 * s, 2 * s))]
     for key, label, vals in cases:

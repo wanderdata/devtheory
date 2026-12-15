@@ -22,4 +22,10 @@ fig.update_yaxes(tickvals=list(range(4)), ticktext=list(LAB.values()), range=[3.
 fig.update_xaxes(zeroline=True, zerolinecolor=INK, zerolinewidth=1)
 show(fig, o.reset_index().round(3), key="or", caption="Mean effect over the first twelve full quarters, 90% intervals. Pre-trend intervals include zero for all entries and exits, and exclude zero for the net flow in "
      "total and from formal jobs, so the net estimates are less secure. Coding errors in occupation create moves in both directions; the comparison removes the part that does not change.")
+z = out("origins_tenure").set_index("flow")
+f = z.loc["rin_F"]
+st.markdown(
+    f"Occupation-coding errors are recorded as moves and rise with the number of drivers, so the flows above overstate turnover. Between a fourth and a first quarter the survey also asks when the "
+    f"current job began. Counting only entries into jobs begun in the current or the previous year, the effect is {num(z.loc['rin_all', 'est'])} per 1,000 ({ci(z.loc['rin_all'])}) from a base of "
+    f"{num(z.loc['rin_all', 'base'])}, and formal jobs supply {100 * f['share_additional']:.0f}% of the additional entries ({100 * f['share_lo']:.0f}% to {100 * f['share_hi']:.0f}%).")
 footer()

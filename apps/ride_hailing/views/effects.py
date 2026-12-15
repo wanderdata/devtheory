@@ -12,8 +12,11 @@ e, v, r = out("estimates").set_index("outcome"), out("event_study"), out("robust
 k = st.selectbox("Outcome", list(OUTCOMES), format_func=lambda o: f"{OUTCOMES[o][0]} ({e.loc[o, 'role']})")
 name, unit, d = OUTCOMES[k]
 x = e.loc[k]
-pre = ("The coefficients for the two years before entry include zero." if x["pretrend_ok"] else
-       "At least one coefficient for the two years before entry excludes zero, so the estimate should not be read as an effect of the platform.")
+pre = ("It passes the pre-specified test: the coefficients for the two years before entry include zero." if x["pretrend_ok"] else
+       "It fails the pre-specified test: at least one coefficient for the two years before entry excludes zero, so the estimate should not be read as an effect of the platform.")
+lead = v[(v["outcome"] == k) & (v["to"] < 0)]
+if x["pretrend_ok"] and ((lead["lo"] > 0) | (lead["hi"] < 0)).any():
+    pre += " Measured against more than three years before entry, as in the chart, at least one earlier year differs from zero, which weakens the comparison."
 p = f" The randomisation p-value is {x['ri_p']:.3f}." if np.isfinite(x["ri_p"]) else ""
 st.markdown(f"{name}: the mean effect over the first twelve full quarters is {num(x['est'], d)} ({unit}; 90% interval {ci(x, d)}), from a base of {num(x['base'], d)}. "
             f"The smallest effect the design could detect is {num(x['mde'], d)}.{p} {pre}")
@@ -51,7 +54,8 @@ if len(q):
 if k in ("formal", "driver", "emp"):
     h = out("formal_diagnostics")
     h = h[h["outcome"] == k]
-    st.markdown("Added after the main estimates: " + "; ".join(f"{s['spec']}, {num(s['est'], d)} ({ci(s, d)})" for _, s in h.iterrows()) + ".")
+    note = " The specification with city trends fails its own pre-trend test." if k in ("driver", "emp") else ""
+    st.markdown("Added after the main estimates: " + "; ".join(f"{s['spec']}, {num(s['est'], d)} ({ci(s, d)})" for _, s in h.iterrows()) + "." + note)
 if k == "driver_lnw":
     st.subheader("Earnings under different assumptions (added after the main estimates)")
     w = out("earnings")

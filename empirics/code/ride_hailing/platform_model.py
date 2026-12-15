@@ -23,7 +23,7 @@ DEFAULTS = {
     # pre-entry targets (replaced by the ENOE values in calibration.csv)
     "L_F": 0.28, "L_I": 0.26, "L_T": 0.011,   # shares of population 15+
     "x_share": 0.35,                          # share of formal employment in tradables
-    "y_I": 0.62, "y_T": 0.80,                 # earnings relative to the perceived formal wage
+    "y_I": 0.62, "y_T": 0.80,                 # earnings relative to the formal wage incl. valued benefits
     # technology
     "alpha": 0.65,        # labour exponent of formal firms (specific factor fixed), as in WP04
     "c_T": 0.45, "c_P": 0.55,  # vehicle, fuel and insurance per driver, units of the formal wage
@@ -39,7 +39,7 @@ DEFAULTS = {
     # fiscal
     "tau": 0.20,          # labour taxes and contributions, share of formal labour cost
     "beta": 0.5,          # share of them that workers value as benefits
-    "t_P": 0.08,          # taxes withheld on platform fares (net VAT and income tax)
+    "t_P": 0.0,           # taxes withheld on platform fares: none before 2020, about 0.08 since (D-097)
     "ss_P": 0.0,          # social security contribution on platform drivers' earnings
     "t_pi": 0.20,         # effective tax on formal profits, used for the foreign plant comparison
     # platform

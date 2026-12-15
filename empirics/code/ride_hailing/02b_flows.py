@@ -34,7 +34,10 @@ def load(y, q, pm):
     f = pm.flags(d)
     d["state"] = np.select([f["formal"], f["informal"], f["unemp"]], ["F", "I", "U"], "N")
     d["driver"] = f["driver"]
-    return d[KEY + ["n_ent", "sex", "eda", "w", "state", "driver"]]
+    # start year of the current job (asked in first quarters): this year or the one before
+    d["recent"] = d["p3r_anio"].between(y - 1, y)
+    d["start_known"] = d["p3r_anio"].between(1930, y)
+    return d[KEY + ["n_ent", "sex", "eda", "w", "state", "driver", "recent", "start_known"]]
 
 
 def main():
@@ -55,6 +58,12 @@ def main():
                 for s in STATES:
                     r[f"in_{s}"] = 1000 * w[~d0 & d1 & (x["state_0"] == s).to_numpy()].sum() / w.sum()
                     r[f"out_{s}"] = 1000 * w[d0 & ~d1 & (x["state_1"] == s).to_numpy()].sum() / w.sum()
+                if q == 1:                 # entries confirmed by a recent job start (audit finding 7, D-097)
+                    k = ~d0 & d1 & x["recent_1"].to_numpy(bool)
+                    for s in STATES:
+                        r[f"rin_{s}"] = 1000 * w[k & (x["state_0"] == s).to_numpy()].sum() / w.sum()
+                    r["rin_all"] = 1000 * w[k].sum() / w.sum()
+                    r["entry_start_known"] = 1000 * w[~d0 & d1 & x["start_known_1"].to_numpy(bool)].sum() / w.sum()
                 rows.append(r)
         prev = cur
     f = pd.DataFrame(rows)
