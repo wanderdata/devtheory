@@ -16,6 +16,9 @@ demand elasticity were added after the main estimates had been seen.
 The model is a static general equilibrium of a small open economy with formal, informal, taxi and platform employment. Employment shares and relative earnings are those of the survey's cities in the year
 before the first entry. Several parameters are assumptions, among them the substitution between taxis and platform rides, licence rents, vehicle costs and the cost of intermediation.
 
+Searches for the platform and for its delivery service by state (Google Trends, share of all searches in the state) were added after the estimates. They are used to check the launch dates and to remove the
+period in which delivery was present. Across entered cities they do not predict the effect of entry on the proxy, so they say nothing about differences in the size of the platform.
+
 The estimates compare cities and miss effects common to all of them. The order of entry was a choice of the company and of state governments; the tests before entry support the comparison for drivers and
 reject it for formal employment. The model leaves out congestion, accidents, pollution, safety, access to jobs and inequality between individuals.
 """)

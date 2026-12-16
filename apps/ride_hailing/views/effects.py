@@ -1,4 +1,5 @@
 import numpy as np
+import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
@@ -51,6 +52,28 @@ if len(q):
     fig.update_yaxes(autorange="reversed", type="category")
     fig.update_xaxes(zeroline=True, zerolinecolor=INK, zerolinewidth=1)
     show(fig, q.round(3), key="rob", caption="The last row moves entry twelve quarters earlier and removes the observations after true entry; an effect there would be spurious.")
+s = out("search_robustness")
+s = s[s["outcome"] == k]
+if len(s):
+    st.subheader("Checks with internet searches (added after the main estimates)")
+    lab = {"1a": "Launch dates from searches, all cities", "1b": "Launch dates from searches, launches from 2016",
+           "3a": "Without quarters from the arrival of delivery", "3b": "Ending 2016Q2, before delivery"}
+    s = pd.concat([pd.DataFrame([{"label": "Main specification", "est": x["est"], "lo": x["lo"], "hi": x["hi"], "pretrend_ok": x["pretrend_ok"]}]),
+                   s.assign(label=s["spec"].str[:2].map(lab))[["label", "est", "lo", "hi", "pretrend_ok", "treated_obs"]]], ignore_index=True)
+    fig = go.Figure(interval_trace(s["label"], s["est"], s["lo"], s["hi"], name, BLUE, horizontal=True))
+    base_layout(fig, xtitle=unit, height=320, legend=False)
+    fig.update_yaxes(autorange="reversed", type="category")
+    fig.update_xaxes(zeroline=True, zerolinecolor=INK, zerolinewidth=1)
+    show(fig, s.round(3).rename(columns={"label": "Specification", "est": "Estimate", "lo": "Low", "hi": "High", "pretrend_ok": "Passes the pre-trend test",
+                                         "treated_obs": "City-quarters after entry"}), key="srch",
+         caption="Launch dates are the month of the largest rise in searches for the platform in the state (Google Trends). Delivery begins with the first month of sustained searches for it.")
+    failed = s.loc[~s["pretrend_ok"].astype(bool), "label"].tolist()
+    if failed:
+        st.markdown("These specifications fail the pre-trend test and should not be read as effects of the platform: " + "; ".join(failed) + ".")
+    c = out("search_same_cells")
+    c = c[(c["outcome"] == k) & (c["check"] == "3b") & (c["city_quarters"] == "kept")].iloc[0]
+    st.markdown(f"The sample that ends in 2016Q2 has {int(c['n'])} city-quarters after entry, with {num(c['mean_event_quarter'], 1)} quarters of service on average. "
+                f"The main specification gives {num(c['est'], d)} ({ci(c, d)}) for the same city-quarters.")
 if k in ("formal", "driver", "emp"):
     h = out("formal_diagnostics")
     h = h[h["outcome"] == k]
