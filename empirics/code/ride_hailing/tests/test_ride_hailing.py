@@ -171,3 +171,40 @@ def test_published_search_checks():
     assert c["timing: states with the largest rise within 3 months of launch"] == 15
     assert round(c["proxy: Pearson correlation, all states"], 2) == 0.65
     assert round(c["proxy: Pearson correlation, states with a launch by 2019-07"], 2) == 0.44
+
+
+def test_first_sustained_month():
+    import pandas as pd
+    sc = load("03d_search_checks")
+    i = pd.period_range("2016-01", periods=14, freq="M").astype(str)
+    x = pd.Series([0, 3, 0, 0, 0, 0, 2, 0, 1, 1, 1, 1, 1, 1], index=i, dtype=float)      # one isolated month first
+    assert sc.first_sustained(x) == "2016-07"
+    assert sc.first_sustained(x * 0) is None
+
+
+def test_anderson_rubin_covers_the_slope_and_is_unbounded_with_a_weak_instrument():
+    sc = load("03d_search_checks")
+    rng = np.random.default_rng(0)
+    hits = 0
+    for _ in range(2000):
+        z, v = rng.normal(size=60), rng.normal(size=60)
+        x = z + v
+        lo, hi, ok = sc.anderson_rubin(2 * x + 0.8 * v + rng.normal(size=60), x, z, span=20, step=0.02)
+        hits += ok and lo <= 2 <= hi
+    assert 0.87 <= hits / 2000 <= 0.94
+    assert not sc.anderson_rubin(rng.normal(size=60), rng.normal(size=60), rng.normal(size=60), span=20, step=0.02)[2]
+
+
+def test_published_checks_with_searches():
+    """Numbers quoted in section 5.5 of the paper."""
+    import pandas as pd
+    out = CODE.parents[2] / "empirics" / "output" / "ride_hailing"
+    r = pd.read_csv(out / "search_robustness.csv")
+    r["k"] = r["spec"].str[:2]
+    r = r.set_index(["k", "outcome"])
+    for k, v in {"1a": [0.27, 0.18, 0.36], "1b": [0.22, 0.15, 0.30], "3a": [0.18, 0.09, 0.26], "3b": [0.04, -0.09, 0.17]}.items():
+        assert r.loc[(k, "driver"), ["est", "lo", "hi"]].astype(float).round(2).tolist() == v
+    assert [r.loc[(k, "driver"), "verdict"] for k in ("1a", "1b", "3a", "3b")] == ["supported"] * 3 + ["inconclusive"]
+    assert r.loc[("3b", "driver"), "treated_obs"] == 47
+    d = pd.read_csv(out / "search_dose.csv")
+    assert (d["first_stage_F"] < 1).all() and not d["iv_informative"].dropna().astype(bool).any()

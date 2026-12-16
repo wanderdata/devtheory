@@ -1,10 +1,10 @@
 # A Foreign-Owned Ride-Hailing Platform in a Dual Economy: Model and Evidence from Mexican Cities
 
-*Paul Wander. Working draft v0.1, 2026-12-15. Pre-analysis plan: [`00_pre_analysis_plan.md`](00_pre_analysis_plan.md). Model and proofs: [`01_theory.md`](01_theory.md). Generated tables: [`results.md`](../../empirics/output/ride_hailing/results.md). App: [`apps/ride_hailing/`](../../apps/ride_hailing/README.md).*
+*Paul Wander. Working draft v0.2, 2026-12-16. Pre-analysis plan: [`00_pre_analysis_plan.md`](00_pre_analysis_plan.md). Model and proofs: [`01_theory.md`](01_theory.md). Generated tables: [`results.md`](../../empirics/output/ride_hailing/results.md). App: [`apps/ride_hailing/`](../../apps/ride_hailing/README.md).*
 
 ## Abstract
 
-This paper studies what the arrival of a foreign-owned ride-hailing platform does to the variables that matter for economic development. A general-equilibrium model of a small open economy with formal, informal and taxi employment shows that aggregate gains come from the value of the service and from labour that moves into or out of taxed formal work, and not from the number of jobs created. The labour-market predictions are tested with the staggered arrival of the platform in 24 of 32 Mexican cities, using the labour-force survey for 2010–2019 and a plan written before the estimates. Entry raised the number of passenger drivers by 0.22 percentage points of the population aged 15 and over (90% interval 0.14 to 0.30), or 17% of the base, and the share of drivers with at least 12 years of schooling by 5.5 points (3.1 to 7.6). Mean hourly earnings of drivers did not fall (0.02 log points, −0.02 to 0.06), although fewer drivers reported their earnings after entry and the worst case allows a fall of 8%. Formal jobs were the origin of about a third of the additional recorded moves into driving (21% to 43%) and the destination of a similar number of additional exits; part of these moves may be errors in occupation codes. Effects on total and women's employment are not detectable; the sample could detect only changes of 1.1 and 1.3 points. The effect on formal employment cannot be identified, because formal employment was already growing faster in the cities the platform entered.
+This paper studies what the arrival of a foreign-owned ride-hailing platform does to the variables that matter for economic development. A general-equilibrium model of a small open economy with formal, informal and taxi employment shows that aggregate gains come from the value of the service and from labour that moves into or out of taxed formal work, and not from the number of jobs created. The labour-market predictions are tested with the staggered arrival of the platform in 24 of 32 Mexican cities, using the labour-force survey for 2010–2019 and a plan written before the estimates. Entry raised the number of passenger drivers by 0.22 percentage points of the population aged 15 and over (90% interval 0.14 to 0.30), or 17% of the base, and the share of drivers with at least 12 years of schooling by 5.5 points (3.1 to 7.6). Mean hourly earnings of drivers did not fall (0.02 log points, −0.02 to 0.06), although fewer drivers reported their earnings after entry and the worst case allows a fall of 8%. Formal jobs were the origin of about a third of the additional recorded moves into driving (21% to 43%) and the destination of a similar number of additional exits; part of these moves may be errors in occupation codes. Without the quarters in which the platform's delivery service was also present, the effect on drivers is 0.18 points (0.09 to 0.26). Effects on total and women's employment are not detectable; the sample could detect only changes of 1.1 and 1.3 points. The effect on formal employment cannot be identified, because formal employment was already growing faster in the cities the platform entered.
 
 In the calibrated model, one full-time platform job raises welfare by the equivalent of 1.3 to 1.4 annual formal wages, through cheaper and better rides, and eliminates the rents of taxi licences. The size of the gain depends on how closely riders substitute between taxis and the platform, which the data do not measure: it ranges from 0.6 to 3.8 over the values considered. Payments abroad are 0.32 wages per job, of which a domestic owner with the same costs would retain 0.07 if the platform's profit is 5% of the fare, and more if it is higher. The platform creates services that are consumed at home and no learning or exports of its own, so its contribution is a change in the level of income.
 
@@ -36,7 +36,7 @@ No public source gives trips or drivers by city. The paper therefore uses an ind
 
 Effects are estimated with the imputation estimator of Borusyak, Jaravel and Spiess (2024). City and quarter effects are fitted on city-quarters without the platform, the fitted values are subtracted from the observed outcomes of city-quarters with the platform, and the differences are averaged over the first twelve full quarters of service. Cities have equal weight. Intervals are 90% intervals from a bootstrap over cities with 999 draws, and randomisation p-values come from reassigning entry records between cities. The identifying assumption is that outcomes in entered cities would otherwise have followed the same path as in cities not yet entered. It is examined with the two years before entry. The estimates are relative to other cities, and effects that reach all cities, for example through national prices, are not captured.
 
-The plan fixed outcomes, decision rules and robustness checks before any outcome was computed. Three analyses were added after the main estimates had been seen, and are marked as such: the origin of new drivers, the checks on earnings, and the diagnostics for formal employment.
+The plan fixed outcomes, decision rules and robustness checks before any outcome was computed. Four sets of analyses were added after the main estimates had been seen, and are marked as such: the origin of new drivers, the checks on earnings, the diagnostics for formal employment, and the checks with internet searches.
 
 ## 5. Results from the survey
 
@@ -98,9 +98,21 @@ The estimate for formal employment is positive, but formal employment had been r
 
 Across entered cities, the effect on the app-driver proxy and the effect on all drivers are related, with a slope of 1.5 (0.9 to 4.4) when one half of the sample instruments the other. For employment, formality and earnings the intervals of the same exercise are too wide to be informative.
 
-### 5.5 Verdicts on the propositions
+### 5.5 Checks with internet searches
 
-Under the rules of the plan, P55 (more passenger drivers) and P56 (a higher share of educated drivers) are supported. P57 (lower earnings of drivers) is rejected, since the interval excludes a fall of more than 5%; under the worst-case assumption about non-reporting it would be inconclusive. P58 (lower formal employment) is not interpretable because the pre-trend test fails. P59 (higher employment) and P60 (higher employment of women) are inconclusive.
+Searches for the platform's name by state (Google Trends, share of all searches in the state, monthly from 2012) are a source independent of the survey and of the press. They were obtained after the estimates had been completed, and three checks were specified in a second addendum before being computed. Table B2 gives the estimates.
+
+The first check replaces the recorded launch dates by the month in which searches rose most. Where the date is taken from searches only for launches from 2016, when interest rose abruptly, the effect on drivers is 0.22 points (0.15 to 0.30) and the effect on the share of educated drivers 4.9 points (2.6 to 7.1). With dates from searches in every city but Toluca, which is known to misdate the earliest markets, they are 0.27 (0.18 to 0.36) and 4.7 (2.1 to 7.0). Hourly earnings do not fall in either version. The results for drivers do not depend on the dates compiled from the press.
+
+The second check asks whether effects were larger where searches were more frequent. It is uninformative. Across 23 entered cities, the effect on the app-driver proxy is 0.01 points higher for each 10 points of searches in 2018–2019 (−0.04 to 0.06), so searches do not predict how much the proxy rose after entry and cannot serve as an instrument for it (first-stage F of 0.2). The slope for the number of drivers is also 0.01 (−0.07 to 0.07). Searches are measured for states and not cities, and people may stop searching for a service that they use. The result also gives no support to the proxy as a measure of differences in size between entered cities. The correlation between the two across all states (0.65, Annex C) mostly separates states with the service from states without it.
+
+The third check concerns the platform's delivery service, which the searches date from September 2016 in Mexico City and from 2018 or later in most other states. Delivery riders are not passenger drivers in the survey's classification, but delivery could affect employment, informality and the choices of drivers. Without the quarters after the arrival of delivery in each state, the effect on drivers is 0.18 points (0.09 to 0.26), the effect on the share of educated drivers 4.8 (2.3 to 7.0), and the conclusions on earnings and employment are the same. When the sample ends in 2016Q2, before delivery in any state, the effect on drivers is 0.04 (−0.09 to 0.17), and proposition P55 would be inconclusive. That version rests on 47 city-quarters after entry in 13 cities, at an average of less than four quarters of service, and could detect only effects of 0.20 or more. The main specification gives the same 0.04 for those city-quarters, so the difference comes from which quarters are averaged and not from a different comparison. Over three years of service the same 13 cities have an average effect of 0.20.
+
+Two qualifications follow. The additional drivers appeared mostly from the second half of 2016, and not in the first quarters of service of the cities entered earliest. And the effect is larger in the city-quarters with delivery (0.30, 0.21 to 0.40) than in those without (0.18), as expected if it grows with time since entry, which averages nine quarters in the first group and four in the second; the data cannot separate that growth from a contribution of delivery. The estimate of 0.18 is therefore the more cautious figure for the ride service alone.
+
+### 5.6 Verdicts on the propositions
+
+Under the rules of the plan, P55 (more passenger drivers) and P56 (a higher share of educated drivers) are supported. P57 (lower earnings of drivers) is rejected, since the interval excludes a fall of more than 5%; under the worst-case assumption about non-reporting it would be inconclusive. P58 (lower formal employment) is not interpretable because the pre-trend test fails. P59 (higher employment) and P60 (higher employment of women) are inconclusive. The checks of Section 5.5 leave these verdicts unchanged except in the short sample that ends in 2016Q2, where P55 is inconclusive, P59 and P60 are rejected and P58 is inconclusive, and in the version with all launch dates taken from searches, where P60 fails the pre-trend test.
 
 ## 6. Results from the model
 
@@ -185,7 +197,7 @@ The entry of the platform was a decision of the company and of state governments
 
 App drivers are not identified in the survey, and the proxy counts any educated or part-time driver. Drivers whose second job is driving are probably under-recorded. The size of the shock rests on a count published by the company and on average hours taken from a survey commissioned in cooperation with it, for four countries and not for Mexico alone.
 
-The model treats incomes as pooled and says nothing about inequality between individuals. It leaves out congestion, accidents, pollution, safety and the effect of easier travel on access to jobs, which could go in either direction. The share of passenger drivers who drive taxis, licence rents, vehicle costs and the cost of intermediation are assumptions. The estimates end in 2019, before the pandemic, delivery work and the 2020 and 2025 reforms.
+The model treats incomes as pooled and says nothing about inequality between individuals. It leaves out congestion, accidents, pollution, safety and the effect of easier travel on access to jobs, which could go in either direction. The share of passenger drivers who drive taxis, licence rents, vehicle costs and the cost of intermediation are assumptions. The estimates end in 2019, before the pandemic and the 2020 and 2025 reforms. They overlap with the arrival of the platform's delivery service from late 2016, which is treated in Section 5.5.
 
 ## 8. Conclusions
 
@@ -236,6 +248,21 @@ With the number of platform jobs given, relative utilisation only changes the un
 
 *Unadjusted 90% intervals. Pre-trend: the pre-specified test on the two years before entry. Hours of drivers fell in the third year after entry (−1.3 a week, −2.5 to −0.1).*
 
+*Table B2. Effects of entry with launch dates and delivery taken from internet searches*
+
+| Outcome | Main | 1a. All launch dates from searches | 1b. Launch dates from searches, launches from 2016 | 3a. Without quarters from the arrival of delivery | 3b. Ending 2016Q2, before delivery |
+|---|---|---|---|---|---|
+| Passenger drivers, % of population 15+ | 0.22 (0.14 to 0.30) | 0.27 (0.18 to 0.36) | 0.22 (0.15 to 0.30) | 0.18 (0.09 to 0.26) | 0.04 (−0.09 to 0.17) |
+| Drivers with 12+ years of schooling, % of drivers | 5.5 (3.1 to 7.6) | 4.7 (2.1 to 7.0) | 4.9 (2.6 to 7.1) | 4.8 (2.3 to 7.0) | 2.6 (0.0 to 5.6) |
+| Log hourly earnings of drivers | 0.02 (−0.02 to 0.06) | 0.03 (−0.01 to 0.07) | 0.03 (−0.01 to 0.06) | 0.02 (−0.02 to 0.06) | 0.01 (−0.02 to 0.04) |
+| Formal employment, % of population 15+ | 0.92 (0.12 to 1.76) † | 1.48 (0.63 to 2.26) † | 0.91 (0.14 to 1.73) † | 0.69 (−0.10 to 1.52) † | 0.10 (−0.55 to 0.90) |
+| Employment, % of population 15+ | 0.18 (−0.51 to 0.89) | 0.55 (−0.16 to 1.24) | 0.15 (−0.52 to 0.84) | −0.01 (−0.66 to 0.65) | −0.50 (−0.99 to 0.03) |
+| Employment of women, % of women 15+ | 0.07 (−0.74 to 0.91) | 0.44 (−0.36 to 1.25) † | −0.02 (−0.80 to 0.79) | −0.09 (−0.87 to 0.67) | −0.51 (−1.22 to 0.17) |
+| Informal employment, % of population 15+ | −0.74 (−1.27 to −0.28) † |  |  | −0.70 (−1.17 to −0.28) † | −0.60 (−1.32 to 0.06) † |
+| Informal share of employment, % | −1.28 (−2.28 to −0.33) † |  |  | −1.09 (−2.01 to −0.23) † | −0.69 (−1.84 to 0.36) † |
+
+*Mean of the first twelve full quarters, 32 cities, 90% intervals. † fails the pre-trend test. City-quarters after entry in the average: 260, 250, 159 and 47 in the four checks, and 253 in the main specification. Check 2 is described in Section 5.5.*
+
 ## Annex C. Implementation and departures from the plan
 
 1. The analyses of Section 5.3, the checks on earnings in Section 5.2 and the diagnostics for formal employment in Section 5.4 were specified in an addendum after the main estimates were seen and before they were computed (D-094). The check of entries against the reported start of the job was added later, after an independent audit (D-097).
@@ -244,6 +271,7 @@ With the number of platform jobs given, relative utilisation only changes the un
 4. The plan said that the estimates for P55 and P58 would be compared with the model per platform job. This is done for P55; for P58 the comparison is not informative, because the estimate is not identified.
 5. The bounds on earnings use the mean within-city standard deviation of log hourly earnings before entry (0.53) and a joint bootstrap of the two estimates.
 6. The proxy and the launch dates were compared with internet searches for the platform's name by state (Google Trends, share of all searches in the state, searches for its delivery service excluded) after the estimates were complete (D-098). In 23 states with a launch by July 2019, leaving out the State of Mexico, which shares the market of Mexico City, the largest six-month rise in searches falls within three months of the launch in 15 and the median difference is zero months. Across 31 states, the rise of the proxy between 2010–2012 and 2018–2019 has a correlation of 0.65 with mean searches in 2018–2019 (90% interval 0.47 to 0.78), and of 0.44 (0.08 to 0.69) among the 23 states with a launch. The comparison is descriptive and its rules were set after the search series had been seen. Searches date the arrival of the service better than its size: in Mexico City they fall after 2016 while the proxy rises. The number of platform workers registered with IMSS by state remains to be compared (OQ-97).
+7. The checks of Section 5.5 were specified in addendum 2 to the plan, after every other estimate and the search series had been seen and before any estimate that combines them (D-099). The comparison of the city-quarters kept and removed by the third check was added after its result was seen (D-100). Version 0.1 of this paper stated that the sample ends before delivery work, which the searches contradict; the sentence is corrected in Section 7.
 
 ## References
 
@@ -266,6 +294,8 @@ Expansión (2022). [¿Conviene trabajar en Uber o Didi?](https://expansion.mx/te
 Gesteira de Souza, P., Pero, V., Razafindrakoto, M. et al. (2025). Driving toward freedom and precarity: assessing the impact of ride sharing apps on labor market outcomes in Brazil. *EconomiA*. [doi](https://doi.org/10.1108/econ-04-2025-0063)
 
 Hall, J. D., Palsson, C. and Price, J. (2018). Is Uber a substitute or complement for public transit? *Journal of Urban Economics*. [doi](https://doi.org/10.1016/j.jue.2018.09.003) (not read in full)
+
+Google (2026). [Google Trends](https://trends.google.com/trends/explore), interest over time by state, Mexico, terms "uber -eats" and "uber eats", 2012–2026, downloaded 15 December 2026.
 
 IMSS (2026). Puestos de trabajo afiliados al Instituto Mexicano del Seguro Social, [communication 479/2026](https://www.imss.gob.mx/prensa/archivo/202609/479).
 

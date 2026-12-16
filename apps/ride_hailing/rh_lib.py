@@ -64,5 +64,5 @@ def interval_trace(x, est, lo, hi, name, color, symbol="circle", horizontal=Fals
 
 def footer():
     credit("Sources: INEGI, Encuesta Nacional de Ocupación y Empleo (ENOE), microdata processed by the author; launch dates from company "
-           "notices and the press, listed on the page of entry dates; model parameters in the paper, Table A1. Method: devtheory WP11, "
+           "notices and the press, listed on the page of entry dates; searches by state, Google Trends; model parameters in the paper, Table A1. Method: devtheory WP11, "
            "pre-analysis plan of 2026-12-15.")

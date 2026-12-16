@@ -10,7 +10,7 @@ Run locally: `streamlit run apps/ride_hailing/app.py`. Streamlit Community Cloud
 | The model | 1. Development variables by shock | Foreign platform, domestic platform and foreign tradable plant with the same number of jobs; choice of economy, size and two elasticities |
 | | 2. Size of the platform | Licence rents, taxi earnings and other variables by size; sensitivity |
 | | 3. Ownership, commission and taxes | Policy experiments |
-| The evidence | 4. Effects of entry in Mexican cities | Event study, group means, robustness for every outcome |
+| The evidence | 4. Effects of entry in Mexican cities | Event study, group means, robustness for every outcome; checks with internet searches |
 | | 5. Where new drivers came from | Flows into and out of driving by origin and destination |
 | | 6. Entry dates and city estimates | Launch dates with sources; estimates by city |
 | Method | Data, method and limits | Sources, estimator, parameters |

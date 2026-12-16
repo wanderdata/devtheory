@@ -4,6 +4,18 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-16 — Session 42: checks of WP11 with the search series
+
+**Prompt (user):** whether the search series can serve as a robustness check and what the next steps are; then, to carry out the proposed steps: addendum to the plan, three checks, update of the paper and the app.
+
+**Done:** addendum 2 to the plan, committed before any estimate that combines searches and effects (f474702, D-099); step `03d_search_checks.py` with tests; Section 5.5, Table B2 and corrections in the paper (v0.2); checks shown on the app's page of effects (D-100).
+
+**Key results:** drivers +0.22 points (0.15 to 0.30) with launch dates from searches for launches from 2016, and +0.18 (0.09 to 0.26) without the quarters with delivery; the share of educated drivers +4.9 and +4.8 points. In the sample that ends in 2016Q2, before delivery anywhere, drivers +0.04 (−0.09 to 0.17), from 47 city-quarters with a minimum detectable effect of 0.20; the main specification gives the same value for those city-quarters. Searches do not predict the rise of the proxy across entered cities (first-stage F 0.2), so the check on the size of the shock is uninformative.
+
+**What failed:** the second check, for lack of a relation between searches and the proxy; this also limits what the correlation of 0.65 reported in D-098 can be taken to show, since it mostly separates served from unserved states. Version 0.1 of the paper wrongly stated that the sample ends before delivery work.
+
+---
+
 ## 2026-12-15 — Session 41: searches for the platform by state (Google Trends)
 
 **Prompt (user):** how to build a panel of searches for the platform by state while the IMSS site is down; then, with the final downloads, clean them and store them in the repository.
