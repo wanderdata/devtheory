@@ -3,7 +3,7 @@ import streamlit as st
 from rh_lib import ci, footer, num, out
 
 st.title("A foreign-owned ride-hailing platform in a dual economy")
-st.markdown("Paul Wander · Division of Production, Productivity and Management, UN-ECLAC · devtheory WP11 (first version, 15 December 2026)")
+st.markdown("Paul Wander · Division of Production, Productivity and Management, UN-ECLAC · devtheory WP11 (version 0.3, 16 December 2026)")
 st.markdown(
     "This dashboard presents a general-equilibrium model of what a foreign-owned ride-hailing platform does to the variables relevant for "
     "economic development, and tests of its labour-market side with the arrival of the platform in 24 of 32 Mexican cities between 2013 "
@@ -13,7 +13,16 @@ e = out("estimates").set_index("outcome")
 m = out("model_main").set_index("shock")
 s = out("origin_shares").set_index("origin")
 o = out("origins").set_index("flow")
-c = out("histories_shares").set_index("part").loc["c3_in_F"]
+hs = out("histories_shares").set_index("part")
+c, tr, tc = hs.loc["c3_in_F"], hs.loc["in_tradF"], hs.loc["c3_in_tradF"]
+sr = out("search_robustness")
+nd = sr[sr["spec"].str.startswith("3a") & (sr["outcome"] == "driver")].iloc[0]
+
+
+def pct(r):
+    return f"{100 * r['share_additional']:.0f}% ({100 * r['lo']:.0f}% to {100 * r['hi']:.0f}%)"
+
+
 w = out("earnings").set_index("outcome")
 v = out("model_sensitivity")
 sig = v[v["parameter"].str.startswith("Substitution")].set_index("value")["welfare_per_job"]
@@ -27,7 +36,8 @@ with c1:
     st.markdown(
         f"Entry raised the number of passenger drivers by {num(d['est'])} percentage points of the population aged 15 and over (90% interval "
         f"{ci(d)}), or {100 * d['est'] / d['base']:.0f}% of the base of {num(d['base'])}. The share of drivers with at least 12 years of schooling "
-        f"rose by {num(e.loc['driver_ed12', 'est'], 1)} points ({ci(e.loc['driver_ed12'], 1)}).")
+        f"rose by {num(e.loc['driver_ed12', 'est'], 1)} points ({ci(e.loc['driver_ed12'], 1)}). Without the quarters in which the platform's delivery service "
+        f"was also present, the effect on drivers is {num(nd['est'])} ({ci(nd)}).")
     st.markdown(
         f"Mean hourly earnings of drivers did not fall: the estimate is {num(e.loc['driver_lnw', 'est'])} log points "
         f"({ci(e.loc['driver_lnw'])}). Fewer drivers reported their earnings after entry. If all the additional non-reporters had low "
@@ -37,7 +47,8 @@ with c1:
         f"({100 * s.loc['F', 'lo']:.0f}% to {100 * s.loc['F', 'hi']:.0f}%), and {100 * c['share_additional']:.0f}% ({100 * c['lo']:.0f}% to {100 * c['hi']:.0f}%) when only people still "
         f"driving in the next quarter are counted. Exits to formal jobs also rose, and the net flow from formal jobs was "
         f"{num(o.loc['net_F', 'est'])} per 1,000 persons and quarter ({ci(o.loc['net_F'])}). "
-        "Part of the recorded moves are occupation-coding errors.")
+        "Part of the recorded moves are occupation-coding errors. "
+        f"Formal jobs in agriculture, mining and manufacturing supplied {pct(tr)} of the additional recorded entrants who had a job, and {pct(tc)} of those still driving in the next quarter.")
     st.markdown(
         f"No effect on total employment ({num(e.loc['emp', 'est'])} points, {ci(e.loc['emp'])}) or on the employment of women is detected; the sample "
         f"could detect changes of {num(e.loc['emp', 'mde'], 1)} and {num(e.loc['emp_women', 'mde'], 1)} points. The effect on formal employment is "
@@ -58,6 +69,11 @@ with c2:
         "The platform has no learning or exports of its own, so its contribution is a change in the level of income and not in its growth. In the model "
         "tradable employment rises because payments abroad and vehicles have to be financed with tradables, which is a cost of the service.")
 
+st.subheader("Main limits")
+st.markdown(
+    "The company and state governments chose where the platform entered, and only eight cities serve as comparison throughout. Passing the tests before entry does not prove that trends were parallel, and the "
+    "size of a departure that would overturn the estimates has not been computed. App drivers are not observed in the survey, and internet searches do not confirm the differences between cities in the proxy used "
+    "for them. The welfare results depend on an assumed substitution between taxis and platform rides. Several analyses were added after earlier results had been seen.")
 st.subheader("Verdicts on the pre-specified propositions")
 t = e[e["role"] == "primary"].reset_index()
 text = {"P55": "Entry raises the number of passenger drivers", "P56": "Entry raises the share of drivers with 12+ years of schooling",
