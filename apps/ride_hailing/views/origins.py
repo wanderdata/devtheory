@@ -28,4 +28,30 @@ st.markdown(
     f"Occupation-coding errors are recorded as moves and rise with the number of drivers, so the flows above overstate turnover. Between a fourth and a first quarter the survey also asks when the "
     f"current job began. Counting only entries into jobs begun in the current or the previous year, the effect is {num(z.loc['rin_all', 'est'])} per 1,000 ({ci(z.loc['rin_all'])}) from a base of "
     f"{num(z.loc['rin_all', 'base'])}, and formal jobs supply {100 * f['share_additional']:.0f}% of the additional entries ({100 * f['share_lo']:.0f}% to {100 * f['share_hi']:.0f}%).")
+st.subheader("Entries that last, previous jobs and second jobs (added later)")
+h = out("histories_shares").set_index(["analysis", "part"])
+g = out("histories_effects").set_index("variable")
+pct = lambda r: f"{100 * r['share_additional']:.0f}% ({100 * r['lo']:.0f}% to {100 * r['hi']:.0f}%)"
+c3, c4 = h.loc[("confirmed entries", "c3_in_F")], h.loc[("entries, two quarters before and after", "c4_in_F")]
+st.markdown(
+    f"About half of the recorded entries are not followed by a second quarter of driving; they are coding errors or short spells. Counting only people who are still driving in the next quarter, formal jobs "
+    f"supply {pct(c3)} of the additional entries, and {pct(c4)} when two quarters are required before and after. The share of formal workers in the population before entry was "
+    f"{100 * c3['weight_before']:.0f}%.")
+IND = {"tradF": "Tradables, formal", "tradI": "Tradables, informal", "constr": "Construction", "trade": "Trade", "transp": "Transport and storage", "serv": "Other services"}
+fig = go.Figure()
+for a, pre, t, c, m, off in (("entries by previous industry", "in_", "Recorded entries", BLUE, "circle", -0.15),
+                             ("confirmed entries by previous industry", "c3_in_", "Confirmed entries", ORANGE, "square", 0.15)):
+    r = 100 * h.loc[[(a, pre + x) for x in IND], ["share_additional", "lo", "hi"]].astype(float)
+    fig.add_trace(interval_trace([i + off for i in range(len(IND))], r["share_additional"], r["lo"], r["hi"], t, c, m, horizontal=True))
+w = 100 * h.loc[[("entries by previous industry", "in_" + x) for x in IND], "weight_before"].astype(float)
+fig.add_trace(go.Scatter(x=w, y=list(range(len(IND))), mode="markers", name="Share of employment before entry", marker=dict(size=11, color=INK, symbol="line-ns-open", line=dict(width=2))))
+base_layout(fig, xtitle="% of the additional entrants who had a job", height=430)
+fig.update_yaxes(tickvals=list(range(len(IND))), ticktext=list(IND.values()), range=[len(IND) - 0.5, -0.5], zeroline=False)
+fig.update_xaxes(zeroline=True, zerolinecolor=INK, zerolinewidth=1)
+show(fig, h.reset_index().round(3), key="ind", caption="Industry of the job held in the quarter before driving, 90% intervals. Tradables are agriculture, mining and manufacturing.")
+k = h.loc[("entries into any driving from a formal job", "any_F_keep_second")]
+st.markdown(
+    f"Passenger driving as a second job rose by {num(g.loc['second', 'est'])} points of the population ({ci(g.loc['second'])}), most of it among people with a formal main job. Of the additional entrants from formal "
+    f"jobs into driving as a main or second job, {pct(k)} kept a formal main job and drove besides it. Entry did not change the share of people who can be followed between interviews "
+    f"({num(g.loc['link_all', 'est'], 1)} points, {ci(g.loc['link_all'], 1)}).")
 footer()

@@ -208,3 +208,50 @@ def test_published_checks_with_searches():
     assert r.loc[("3b", "driver"), "treated_obs"] == 47
     d = pd.read_csv(out / "search_dose.csv")
     assert (d["first_stage_F"] < 1).all() and not d["iv_informative"].dropna().astype(bool).any()
+
+
+def _history(states):
+    """A frame of linked persons in one city from strings such as "FDD": status by quarter, D = driver."""
+    import pandas as pd
+    n = len(states)
+    d = {"cd_a": [1] * n, "w_0": [1.0] * n, "ed12_0": [False] * n, "group_0": ["serv"] * n, "pay_0": ["pay1"] * n}
+    for j in range(4):
+        s = [x[j] if len(x) > j else None for x in states]
+        d[f"driver_{j}"] = [np.nan if v is None else v == "D" for v in s]
+        d[f"state_{j}"] = ["I" if v == "D" else v for v in s]
+        if j < 2:
+            d[f"second_{j}"] = [v == "f" for v in s]                 # f: formal main job, driving as a second job
+            d[f"state_{j}"] = ["F" if v == "f" else v for v in d[f"state_{j}"]]
+    return pd.DataFrame(d)
+
+
+def test_confirmed_entries_and_second_jobs_on_known_histories():
+    h = load("02c_histories")
+    r = h.rates(_history(["FFDD", "FDDD", "FDFF", "DFFF", "DFDD", "Ff", "FD", "NNNN"])).iloc[0]
+    assert r["in_all"] == pytest.approx(1000 * 3 / 8) and r["in_F"] == r["in_all"]       # FDDD, FDFF, FD
+    assert r["n3"] == 6 and r["c3_in_all"] == pytest.approx(1000 / 6)                     # FDDD only
+    assert r["c3_out_all"] == pytest.approx(1000 / 6)                                     # DFFF only
+    assert r["c4_in_all"] == pytest.approx(1000 / 6) and r["c4_out_all"] == 0             # FFDD
+    assert r["any_F"] == pytest.approx(1000 * 4 / 8) and r["any_F_keep_second"] == pytest.approx(1000 / 8)
+
+
+def test_histories_reproduce_the_published_flows():
+    import pandas as pd
+    out = CODE.parents[2] / "empirics" / "output" / "ride_hailing"
+    m = pd.read_csv(out / "histories.csv").merge(pd.read_csv(out / "flows.csv"), on=["cd_a", "t"], suffixes=("", "_old"))
+    for c in ("in_all", "in_F", "out_I"):
+        assert np.allclose(m[c], m[f"{c}_old"], atol=1e-5)
+
+
+def test_published_histories():
+    """Numbers quoted in section 5.3 of the paper."""
+    import pandas as pd
+    out = CODE.parents[2] / "empirics" / "output" / "ride_hailing"
+    s = pd.read_csv(out / "histories_shares.csv").set_index(["analysis", "part"])
+    q = lambda a, p: s.loc[(a, p), ["share_additional", "lo", "hi"]].astype(float).round(2).tolist()
+    assert q("confirmed entries", "c3_in_F") == [0.21, 0.04, 0.38]
+    assert q("entries, two quarters before and after", "c4_in_F") == [0.35, 0.09, 0.58]
+    assert q("entries by previous industry", "in_tradF") == [0.19, 0.11, 0.38]
+    assert q("entries into any driving from a formal job", "any_F_keep_second") == [0.21, 0.09, 0.39]
+    p = pd.read_csv(out / "pay_change.csv").set_index(["variable", "movers_from"])
+    assert p.loc[("log hourly pay", "all"), ["movers", "with_both"]].tolist() == [9220, 4931]
