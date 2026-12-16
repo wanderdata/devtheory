@@ -13,6 +13,7 @@ e = out("estimates").set_index("outcome")
 m = out("model_main").set_index("shock")
 s = out("origin_shares").set_index("origin")
 o = out("origins").set_index("flow")
+c = out("histories_shares").set_index("part").loc["c3_in_F"]
 w = out("earnings").set_index("outcome")
 v = out("model_sensitivity")
 sig = v[v["parameter"].str.startswith("Substitution")].set_index("value")["welfare_per_job"]
@@ -33,7 +34,8 @@ with c1:
         f"earnings, the interval would be {ci(bottom)}.")
     st.markdown(
         f"Of the additional recorded entries into driving, {100 * s.loc['F', 'share_additional_entries']:.0f}% came directly from formal jobs "
-        f"({100 * s.loc['F', 'lo']:.0f}% to {100 * s.loc['F', 'hi']:.0f}%). Exits to formal jobs also rose, and the net flow from formal jobs was "
+        f"({100 * s.loc['F', 'lo']:.0f}% to {100 * s.loc['F', 'hi']:.0f}%), and {100 * c['share_additional']:.0f}% ({100 * c['lo']:.0f}% to {100 * c['hi']:.0f}%) when only people still "
+        f"driving in the next quarter are counted. Exits to formal jobs also rose, and the net flow from formal jobs was "
         f"{num(o.loc['net_F', 'est'])} per 1,000 persons and quarter ({ci(o.loc['net_F'])}). "
         "Part of the recorded moves are occupation-coding errors.")
     st.markdown(

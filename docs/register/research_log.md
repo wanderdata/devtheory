@@ -4,6 +4,18 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-16 — Session 43: histories of drivers before and after entry (WP11 v0.3)
+
+**Prompt (user):** whether ENOE can follow workers across the arrival of the platform; then, confirmed moves as a robustness check, the previous job and second jobs as extensions, and a candid view of what would not pass at a good journal.
+
+**Done:** pooled feasibility counts; addendum 3 to the plan, committed before any result by entry or period (7205c03, D-101); steps `02c_histories.py` and `03e_histories.py` with tests; Section 5.3, Tables B3 and B4, abstract and conclusions of the paper; app page on origins (D-102). List of expected objections in OQ-102.
+
+**Key results:** 49 percent of the additional entrants are still driving in the next quarter (54 percent before). Confirmed entries +0.45 per 1,000 (0.28 to 0.60), from formal jobs +0.09 (0.02 to 0.17), share 21 percent (4 to 38). Formal tradables supply 19 percent (11 to 38) of additional recorded entrants with a previous job and 10 percent (0 to 21) of confirmed ones, about 0.2 percent of that workforce a quarter. Of additional entrants from formal jobs, 21 percent (9 to 39) kept a formal main job and drove besides it. No change in linking rates.
+
+**What failed:** the share of formal jobs misses the range set for Table 2 to hold, by less than one point. Pay before and after is known for 53 percent of movers and several pre-trend tests fail, so the comparison of pay is indicative only. Nearly half of the additional entrants had not reported pay in the previous job, so their position in the distribution is unknown.
+
+---
+
 ## 2026-12-16 — Session 42: checks of WP11 with the search series
 
 **Prompt (user):** whether the search series can serve as a robustness check and what the next steps are; then, to carry out the proposed steps: addendum to the plan, three checks, update of the paper and the app.
