@@ -129,3 +129,45 @@ def test_entry_records_are_complete():
     import pandas as pd
     d = pd.read_csv(CODE / "inputs" / "platform_entry.csv", dtype=str)
     assert len(d) == 39 and d["cd_a"].is_unique and d["source"].str.startswith("http").all()
+
+
+def test_search_files_are_unmodified_and_link_to_one_scale():
+    """The downloads match the hashes in the source README; Mexico City agrees across the eight files."""
+    import hashlib
+    se = load("03c_searches")
+    readme = (se.SRC.parent / "README.md").read_text(encoding="utf-8")
+    files = sorted(se.SRC.glob("*.csv"))
+    assert len(files) == 17
+    for f in files:
+        assert f"`{hashlib.sha256(f.read_bytes()).hexdigest()}`" in readme, f.name
+    w, links = se.build()
+    assert len(w) == 32 * 179 and not w.duplicated(["state", "month"]).any() and w["rides"].notna().all()
+    r = links[links["series"] == "rides"]
+    assert (r["max_abs_residual"] < 1).all() and not r["coarse"].any()
+    assert w.loc[w["state"] == 9, "rides"].max() == 100
+
+
+def test_link_recovers_a_known_scale():
+    import pandas as pd
+    se = load("03c_searches")
+    ref = pd.Series(np.linspace(0, 100, 60))
+    own = (ref * 0.4).round()
+    assert se.link(ref, own, 10) == pytest.approx(2.5, rel=0.01)
+
+
+def test_largest_rise_finds_a_known_month():
+    import pandas as pd
+    se = load("03c_searches")
+    i = pd.period_range("2012-01", "2019-12", freq="M").astype(str)
+    x = pd.Series(np.where(i >= "2016-03", 40.0, 5.0), index=i)
+    assert se.largest_rise(x) == ("2016-03", 35.0)
+
+
+def test_published_search_checks():
+    """Numbers quoted in the paper's annex and in D-098."""
+    import pandas as pd
+    c = pd.read_csv(CODE.parents[2] / "empirics" / "output" / "ride_hailing" / "searches_checks.csv").set_index("check")["value"]
+    assert c["timing: median months from launch to the largest rise"] == 0
+    assert c["timing: states with the largest rise within 3 months of launch"] == 15
+    assert round(c["proxy: Pearson correlation, all states"], 2) == 0.65
+    assert round(c["proxy: Pearson correlation, states with a launch by 2019-07"], 2) == 0.44

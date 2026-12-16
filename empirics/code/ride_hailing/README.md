@@ -5,6 +5,7 @@
 | `01_extract.py`, `02_panel.py`, `02b_flows.py` | ENOE microdata to city x quarter aggregates (need the zips fetched by `../enoe/00_fetch.py --all-csv`; run with `run_all.py --microdata`) |
 | `03_estimates.py` | Pre-specified estimates from the committed aggregates |
 | `03b_diagnostics.py` | Analyses of the plan's addendum 1 |
+| `03c_searches.py` | Google Trends searches for the platform by state, linked to one scale, with checks against the launch dates and the survey proxy |
 | `platform_model.py`, `04_model.py` | The model, its calibration and simulations |
 | `05_report.py`, `06_figures.py` | Generated tables; figures of the paper |
 | `did_lib.py` | Imputation estimator, city bootstrap, randomisation inference |
