@@ -4,6 +4,18 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-15 — Session 41: searches for the platform by state (Google Trends)
+
+**Prompt (user):** how to build a panel of searches for the platform by state while the IMSS site is down; then, with the final downloads, clean them and store them in the repository.
+
+**Done:** 17 downloads stored unmodified with hashes in `empirics/data/source/google_trends/`; step `03c_searches.py` links the eight files of states through Mexico City and writes `searches.csv` (32 states, 2012-01 to 2026-11, rides and delivery); comparison with the launch dates and with the survey proxy; tests for the hashes, the link, the dating rule and the quoted numbers; annex C of WP11 updated (D-098).
+
+**Key results:** the largest rise in searches is within three months of the launch in 15 of 23 states, with a median difference of zero months; its median size is 26.7 points in those 23 states and 5.5 in the eight states without a launch by July 2019. Correlation of the rise of the survey proxy with searches in 2018–2019: 0.65 across 31 states (90% interval 0.47 to 0.78) and 0.44 among those with a launch (0.08 to 0.69). In Quintana Roo searches fell from 27.5 to 16.1 after the suspension of December 2017 and did not recover in the six months after the return (16.2). In Durango they doubled, from 7.0 to 16.0, after the launch of April 2019.
+
+**What failed:** the assistant first gave the exclusion operator with a space after the minus sign, and the first eight downloads returned delivery searches; found because Mexico City was zero from 2013 to August 2016. The date range set in the links did not take effect, so the files run to 2026. Searches do not measure the size of the service, as had been hoped: in Mexico City they fall after July 2016 while the proxy rises.
+
+---
+
 ## 2026-12-15 — Session 40: WP11, a foreign-owned ride-hailing platform in a dual economy
 
 **Prompt (user):** model the shock of ride-hailing jobs supplied through a foreign-owned company and what it does to the variables relevant for development, with theory and empirical tests; store theory and data in GitHub, the paper there, and the model and tests on Streamlit. Scope set by the author's answers: Mexico with LAC scenarios, ride-hailing only, the company named only where needed, and a creative proxy for the size of the shock (D-090).

@@ -1,0 +1,28 @@
+check,value,n
+"exclusion operator: mean of all minus rides, Mexico City, to 2016-08",-0.017857,56
+"exclusion operator: mean of all minus rides, 2016-10 to 2019-12",4.974359,39
+"exclusion operator: mean of delivery, 2016-10 to 2019-12",5.25641,39
+timing: median months from launch to the largest rise,0.0,23
+timing: states with the largest rise within 3 months of launch,15.0,23
+timing: states with the largest rise within 6 months of launch,16.0,23
+"size: median largest rise, states with a launch by 2019-07",26.666667,23
+"size: median largest rise, states without a launch by 2019-07",5.5,8
+size: largest rise among states without a launch by 2019-07,7.0,8
+"suspension, Quintana Roo, 2017-12: mean of 6 months before",27.546045,6
+"suspension, Quintana Roo, 2017-12: mean of 6 months after",16.068526,6
+"return, Quintana Roo, 2019-06: mean of 6 months before",15.715372,6
+"return, Quintana Roo, 2019-06: mean of 6 months after",16.245103,6
+"withdrawal, Campeche, 2017-12: mean of 6 months before",9.358592,6
+"withdrawal, Campeche, 2017-12: mean of 6 months after",6.35678,6
+"blocked launch, Durango, 2016-08: mean of 6 months before",10.166667,6
+"blocked launch, Durango, 2016-08: mean of 6 months after",10.166667,6
+"launch, Durango, 2019-04: mean of 6 months before",7.0,6
+"launch, Durango, 2019-04: mean of 6 months after",16.0,6
+"proxy: Pearson correlation, all states",0.645819,31
+"proxy: 5th percentile, all states",0.470294,31
+"proxy: 95th percentile, all states",0.784352,31
+"proxy: Spearman correlation, all states",0.643952,31
+"proxy: Pearson correlation, states with a launch by 2019-07",0.443167,23
+"proxy: 5th percentile, states with a launch by 2019-07",0.079224,23
+"proxy: 95th percentile, states with a launch by 2019-07",0.689578,23
+"proxy: Spearman correlation, states with a launch by 2019-07",0.368577,23

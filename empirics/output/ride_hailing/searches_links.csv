@@ -1,0 +1,17 @@
+series,file,sha256,states,factor,reference_max_in_file,max_abs_residual,coarse
+rides,uber_minus_eats_mx_b1.csv,41a1fec065feb5de829d767d3f2535a7adc004a88fd99c469141892c2d80d8d4,19;14;2;22,1.0,100.0,0.0,False
+rides,uber_minus_eats_mx_b2.csv,95f0f64280e707f0d02c1d2d67ff7862dffaeeb476b5e7cb58f31ec4f94862e3,21;11;15;8,1.0,100.0,0.0,False
+rides,uber_minus_eats_mx_b3.csv,6d2da9303dd3f800f5891477703a7612f1ec03fd60c46fdc04bbe2f1f908cddc,1;17;26;31,1.06582,94.0,0.959591,False
+rides,uber_minus_eats_mx_b4.csv,3eb5d625cebc3cba12b421a093f454813d0ff9ea129218e6877a600f552f1f8d,24;5;32;27,1.0,100.0,0.0,False
+rides,uber_minus_eats_mx_b5.csv,b29ed76b4f910bca10d7e4985cdf6135a9ced868b1bff68e273dd8b13215258c,23;25;4;18,1.059463,94.0,0.940537,False
+rides,uber_minus_eats_mx_b6.csv,0a254252010c46d15cefc3af424cd2184fdf9a03ff2692f9e2e289d97b04df51,16;3;10;28,1.0,100.0,0.0,False
+rides,uber_minus_eats_mx_b7.csv,7a4533019b77bd06fbf9de7e187890bd74e23f38fdc8cb5fd184aa488862bebf,30;12;7;20,1.0,100.0,0.0,False
+rides,uber_minus_eats_mx_b8.csv,636ca7cb9e1fed72f3f33955c064f2668b51b8cd0f6cdeb6dae326b119d400ac,29;6;13,1.0,100.0,0.0,False
+delivery,uber_eats_mx_b1.csv,7fb77476647b8bcaebfd5ff9d198e6b4d424f054f16694c971e42a82f1485eb7,19;14;2;22,0.152495,100.0,0.577651,False
+delivery,uber_eats_mx_b2.csv,2dc78f842bac5eb4c83139fd1d0c02df4befc8570b6fa699315fbd0c8833b931,21;11;15;8,0.152495,100.0,0.577651,False
+delivery,uber_eats_mx_b3.csv,581b57787d4f81dcb3dce0dd2e2f7e4360db7520b11c8365c6ebe35760189cfa,1;17;26;31,0.267896,57.0,0.642075,False
+delivery,uber_eats_mx_b4.csv,25e5f6c03a91dedca43265fd40a87893137a0c85408489083098e83fffca1d4a,24;5;32;27,0.152495,100.0,0.577651,False
+delivery,uber_eats_mx_b5.csv,580812fc026c2f5f0e5e30e53ea66848ea9619c9b3133b408e51cda8c9d64512,23;25;4;18,0.180044,85.0,0.598675,False
+delivery,uber_eats_mx_b6.csv,637e6a52481b1e743244c55dcf45766192e4190bae994bc5f2b7cb0452b22e42,16;3;10;28,0.180843,84.0,0.574704,False
+delivery,uber_eats_mx_b7.csv,3676240c8914dbd15661adae1a6282ad9fdc6583df4f024cad52f48dc6814cde,30;12;7;20,3.016461,5.0,1.983539,True
+delivery,uber_eats_mx_b8.csv,f0a9eab51269bf78854039d6329f24b910d2d6f57e69e467629e7d94e959e2ed,29;6;13,6.25,2.0,4.75,True
