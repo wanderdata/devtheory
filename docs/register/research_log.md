@@ -14,6 +14,8 @@ One entry per work session, newest first.
 
 **What failed:** the papers by Cunha and Nazareno are on sites that do not allow automated access, and the NBER file of Angrist, Caldwell and Hall did not open; nineteen papers cited are known only by abstract or record. WP11 not changed yet (OQ-104).
 
+**Correction in the same session:** the user pointed out that the review named the companion paper by its internal label (WP11), which outside readers cannot know. Labels replaced by titles and the list of changes moved to an annex (D-109).
+
 ## 2026-12-17 — Session 46: maps, checks of space, and app taxis in Mexico City (WP11 v0.4, WP12 v0.1)
 
 **Prompt (user):** to add map analysis, above all to the paper on ride-hailing; then, with the files of INEGI's travel survey of 2017, to start.
