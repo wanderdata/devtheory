@@ -4,6 +4,16 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-17 — Session 47: literature review for WP11, first version
+
+**Prompt (user):** to pause the empirical work and make a thorough review of the empirical, theoretical and policy literature on the subject, reading the papers, without invented citations, and to incorporate it into the paper once finished.
+
+**Done:** sweep of Crossref, arXiv and the web; reference lists of ten close papers followed; DOIs checked against Crossref, with no retraction found; review written by theme (`papers/WP11_ride_hailing/02_literature_review.md`), with a list of seven changes for WP11; register rows L241 to L267 added and L225, L226, L229 and L230 corrected (D-108).
+
+**Key results:** the loss of earnings of US taxi drivers is less certain than WP11 states; a study of Brazil reports a decline in formal employment after entry; in fare changes followed in US cities hourly earnings return to their earlier level through hours and idle time; evidence from Chile suggests that rules for independent workers raised coverage with no detectable change in hours. No study of foreign ownership of these platforms was found.
+
+**What failed:** the papers by Cunha and Nazareno are on sites that do not allow automated access, and the NBER file of Angrist, Caldwell and Hall did not open; nineteen papers cited are known only by abstract or record. WP11 not changed yet (OQ-104).
+
 ## 2026-12-17 — Session 46: maps, checks of space, and app taxis in Mexico City (WP11 v0.4, WP12 v0.1)
 
 **Prompt (user):** to add map analysis, above all to the paper on ride-hailing; then, with the files of INEGI's travel survey of 2017, to start.
