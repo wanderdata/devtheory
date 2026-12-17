@@ -2,10 +2,10 @@ import streamlit as st
 
 from rh_lib import ci, footer, num, out
 
-st.title("A foreign-owned ride-hailing platform in a dual economy")
-st.markdown("Paul Wander · Division of Production, Productivity and Management, UN-ECLAC · devtheory WP11 (version 0.4, 17 December 2026)")
+st.title("A ride-hailing platform in a dual economy: model and evidence from Mexican cities")
+st.markdown("Paul Wander · Division of Production, Productivity and Management, UN-ECLAC · working paper, version 0.4, 17 December 2026")
 st.markdown(
-    "This dashboard presents a general-equilibrium model of what a foreign-owned ride-hailing platform does to the variables relevant for "
+    "This dashboard presents a general-equilibrium model of what a ride-hailing platform does to the variables relevant for "
     "economic development, and tests of its labour-market side with the arrival of the platform in 24 of 32 Mexican cities between 2013 "
     "and 2019. The tests were written down before the estimates were computed. Analyses added later are marked.")
 

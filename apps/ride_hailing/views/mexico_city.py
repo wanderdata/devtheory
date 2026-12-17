@@ -57,6 +57,6 @@ st.markdown(
     f"For people alike in sex, age, car ownership, purpose, hour and distance to the centre, app use is {num(p.loc['P61', 'est'])} trips per 100 higher in the high than in the low socioeconomic level ({ci(p.loc['P61'])}). "
     f"It is also higher where public transport is slower, by {num(p.loc['P62', 'est'])} trips per 100 for one standard deviation ({ci(p.loc['P62'])}). Most of that use is in better-off districts: where public transport is "
     f"slowest, there are {num(r[(3, 3)], 1)} app trips per 100 from the best-off third of districts and {num(r[(1, 3)], 1)} from the worst-off third.")
-st.markdown("Paper, plan and code: [wanderdata/devtheory, WP12](https://github.com/wanderdata/devtheory/tree/main/papers/WP12_app_taxis_mexico_city).")
+st.markdown("Paper, plan and code: [wanderdata/devtheory](https://github.com/wanderdata/devtheory/tree/main/papers/WP12_app_taxis_mexico_city).")
 credit("Source: INEGI, Encuesta Origen-Destino en Hogares de la Zona Metropolitana del Valle de México 2017, microdata processed by the author; district polygons from a public repository, checked against the survey's catalogue. "
-       "Method: devtheory WP12, plan of 2026-12-17.")
+       "Method: analysis plan of 2026-12-17, in the same repository.")

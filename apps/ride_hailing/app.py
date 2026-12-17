@@ -1,4 +1,4 @@
-"""A foreign-owned ride-hailing platform in a dual economy (Streamlit app, WP11)
+"""A ride-hailing platform in a dual economy (Streamlit app, WP11)
 
 Run locally:   streamlit run apps/ride_hailing/app.py
 Streamlit Community Cloud: main file path = apps/ride_hailing/app.py

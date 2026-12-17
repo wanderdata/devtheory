@@ -1,6 +1,6 @@
-# A foreign-owned ride-hailing platform in a dual economy (WP11)
+# A ride-hailing platform in a dual economy (WP11)
 
-Streamlit app presenting WP11: a general-equilibrium model of a foreign-owned ride-hailing platform and tests of its labour-market effects in 32 Mexican cities. It displays results computed by `empirics/code/ride_hailing/` (`run_all.py`); it estimates and solves nothing itself.
+Streamlit app presenting WP11: a general-equilibrium model of a ride-hailing platform and tests of its labour-market effects in 32 Mexican cities. It displays results computed by `empirics/code/ride_hailing/` (`run_all.py`); it estimates and solves nothing itself.
 
 Run locally: `streamlit run apps/ride_hailing/app.py`. Streamlit Community Cloud: repository `wanderdata/devtheory`, branch `main`, main file `apps/ride_hailing/app.py`, Python 3.12 or later (dependencies in this folder's `requirements.txt`).
 

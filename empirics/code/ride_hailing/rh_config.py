@@ -1,4 +1,4 @@
-"""Settings for WP11: a foreign-owned ride-hailing platform in a dual economy."""
+"""Settings for WP11: a ride-hailing platform in a dual economy."""
 import sys
 from pathlib import Path
 

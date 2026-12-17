@@ -8,7 +8,7 @@ This paper describes who used taxis requested through internet applications in t
 
 ## 1. Introduction
 
-[WP11](../WP11_ride_hailing/WP11_ride_hailing_platform.md) studies what the arrival of a foreign-owned ride-hailing platform did to labour markets in Mexican cities. It could not observe the use of the service. Riders receive most of the gain in its model, so who they are, where they travel and what they pay matters for its conclusions. This paper provides a direct description for the largest market in the country.
+[Wander (2026)](../WP11_ride_hailing/WP11_ride_hailing_platform.md) studies what the arrival of a ride-hailing platform did to labour markets in Mexican cities. It could not observe the use of the service. Riders receive most of the gain in its model, so who they are, where they travel and what they pay matters for its conclusions. This paper provides a direct description for the largest market in the country.
 
 For development policy two questions are of interest. The first is whether such services improve access for people poorly served by public transport or add an option for those who already have several. The second is whether riders gain because rides are cheaper or because they value the service more at a higher price. The paper describes both. It does not estimate effects, since the survey took place after more than three years of service.
 
@@ -81,9 +81,9 @@ App use is higher where public transport is slower. With personal and trip chara
 
 The relation holds within each third of districts by socioeconomic level, and the amounts differ (Figure 2b). From the third of districts with the slowest public transport, app trips are 1.28 per 100 in the best-off third and 0.26 in the worst-off. App taxis did fill gaps left by public transport, and mainly in better-off areas.
 
-### 4.4 Comparison with the model of WP11
+### 4.4 Comparison with a model of the platform's entry
 
-The model of WP11 assumes a substitution elasticity between taxis and platform rides of 2.5, and its platform is sized to the number of drivers reported for the country at the end of 2018. Two of its results can be compared with this survey. Its platform fare is 4% above the taxi fare after entry, against a difference of 26% here for similar trips. Its platform has 35% of spending on taxi rides, against 20% here, almost two years earlier and in one metropolitan area.
+The model of Wander (2026) assumes a substitution elasticity between taxis and platform rides of 2.5, and its platform is sized to the number of drivers reported for the country at the end of 2018. Two of its results can be compared with this survey. Its platform fare is 4% above the taxi fare after entry, against a difference of 26% here for similar trips. Its platform has 35% of spending on taxi rides, against 20% here, almost two years earlier and in one metropolitan area.
 
 With constant elasticity of substitution, the gain to riders from a new option depends on its share of spending and on the elasticity, and not separately on its price (Feenstra 1994): a higher price at the same share means that riders value the service more. At a share of 20% and an unchanged taxi fare, the price index of rides falls by 14% with an elasticity of 2.5, by 37% with 1.5 and by 6% with 5.0. The survey thus fixes one of the two numbers that determine the gain. It does not provide the other, because the price and time of the option that was not chosen are not observed.
 
@@ -115,6 +115,8 @@ Two pieces of information would allow firmer conclusions: the fare and waiting t
 Feenstra, R. C. (1994). New product varieties and the measurement of international prices. *American Economic Review*, 84(1), 157–177. Cited from memory.
 
 INEGI (2017). [Encuesta Origen-Destino en Hogares de la Zona Metropolitana del Valle de México (EOD) 2017](https://www.inegi.org.mx/programas/eod/2017/). Microdata and description of files.
+
+Wander, P. (2026). [A Ride-Hailing Platform in a Dual Economy: Model and Evidence from Mexican Cities](../WP11_ride_hailing/WP11_ride_hailing_platform.md). Working paper, UN-ECLAC.
 
 ## Annex. Implementation and departures from the plan
 

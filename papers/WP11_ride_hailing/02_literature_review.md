@@ -1,6 +1,6 @@
 # Ride-hailing platforms, labour markets and welfare: a review of the literature
 
-Paul Wander, Division of Production, Productivity and Management, UN-ECLAC. Version 0.2, 17 December 2026. Written as background to [A Foreign-Owned Ride-Hailing Platform in a Dual Economy: Model and Evidence from Mexican Cities](WP11_ride_hailing_platform.md) (Wander 2026a), referred to below as the companion paper.
+Paul Wander, Division of Production, Productivity and Management, UN-ECLAC. Version 0.3, 17 December 2026. Written as background to [A Ride-Hailing Platform in a Dual Economy: Model and Evidence from Mexican Cities](WP11_ride_hailing_platform.md) (Wander 2026a), referred to below as the companion paper.
 
 ## Scope
 
@@ -109,11 +109,11 @@ Descriptive work in the region documents the gap that such laws address. [Robles
 
 Rules set by platforms can also change supply. [Li, Liu and Sundararajan 2026](https://arxiv.org/abs/2602.08955), a preprint with data supplied by the platform studied, examine a guarantee that drivers receive at least 70% of what riders pay after external fees, introduced with more information on each fare. In the Los Angeles area hours online rise by between 9% and 33% and the share of time with a passenger also rises. Hourly earnings rise by 18% to 81%, depending on the comparison group. The range is wide, the window is 25 weeks, and treated drivers who move from a competitor would inflate the effect. It is the nearest evidence to a cap on commissions such as the one simulated in the companion paper, and it has the same sign for hours and earnings. It is not a test of a legal cap, because a platform that chooses a guarantee does so expecting to benefit.
 
-## Foreign ownership and development
+## Ownership and reallocation between sectors
 
-No study was found that estimates how foreign ownership of a ride-hailing platform affects the host economy, its balance of payments or its development. The search covered Crossref, arXiv's economics section and the general web, so the statement is about these sources. The literature treats ownership as a legal or tax matter, and the studies of welfare reviewed above count platform profits as part of domestic surplus, which is appropriate for the United States and not for Mexico. The companion paper's accounting of payments abroad (0.32 annual wages per job) has no direct precedent to be compared with, and its dependence on an assumed profit margin therefore deserves more prominence than it has.
+The studies of welfare reviewed above count the platform's profits as domestic surplus, which is appropriate for the United States. Where the platform is owned abroad, as is usual for these services in developing economies and for foreign firms in consumer markets generally, the part of the commission that is profit is income of non-residents, and the gain in national income is smaller than the gain in domestic surplus by that amount. The adjustment is standard national accounting and needs only the platform's profit margin, which is not public. The companion paper's estimate of payments abroad depends on an assumed margin and is best reported as a range.
 
-The second gap is the link between entry and structural transformation. The studies for Brazil measure employment and formality. None of those found asks which sectors lose workers to driving, a question the companion paper addresses for Mexico.
+Less is known about the sectors from which drivers come. The studies for Brazil measure employment and formality, and none of those found asks which sectors lose workers to driving, a question the companion paper addresses for Mexico.
 
 ## Limits of this review
 
@@ -121,7 +121,7 @@ Coverage: except for the three arXiv preprints, of which selected sections were 
 
 ## References to the author's related work
 
-Wander, P. (2026a). [A Foreign-Owned Ride-Hailing Platform in a Dual Economy: Model and Evidence from Mexican Cities](WP11_ride_hailing_platform.md). Working paper, UN-ECLAC.
+Wander, P. (2026a). [A Ride-Hailing Platform in a Dual Economy: Model and Evidence from Mexican Cities](WP11_ride_hailing_platform.md). Working paper, UN-ECLAC.
 
 Wander, P. (2026b). [App-based and street taxis in the Valley of Mexico, 2017](../WP12_app_taxis_mexico_city/WP12_app_taxis_mexico_city.md). Working paper, UN-ECLAC.
 
@@ -133,6 +133,6 @@ The review suggests seven changes to Wander (2026a), none of which requires new 
 2. The section on employment and formality should report the decline in formal employment found for Brazil next to the paper's unidentified estimate, once the Brazilian paper has been read in full.
 3. The interpretation of unchanged hourly earnings should cite the adjustment of hours and idle time measured by Hall, Horton and Knoepfle.
 4. The section on where new drivers came from should be compared with the two regional surveys, and the section on earnings should discuss under-reporting.
-5. The section on ownership, commissions and taxes should cite evidence of prices below the profit-maximising level and give the cost of foreign ownership as a range, and should cite the evidence from Chile and from the earnings guarantee.
+5. The section on ownership, commissions and taxes should cite evidence of prices below the profit-maximising level and give payments abroad as a range, and should cite the evidence from Chile and from the earnings guarantee.
 6. The limitations should give orders of magnitude for accidents and congestion.
 7. The size of the shock should be reconciled with the figure of 0.1% of the employed in the first regional survey.

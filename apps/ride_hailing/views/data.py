@@ -28,5 +28,5 @@ reject it for formal employment. The model leaves out congestion, accidents, pol
 """)
 st.subheader("Model parameters")
 st.dataframe(out("calibration")[["description", "value", "basis"]], width="stretch", hide_index=True)
-st.markdown("Paper, plan, theory and code: [wanderdata/devtheory, WP11](https://github.com/wanderdata/devtheory/tree/main/papers/WP11_ride_hailing).")
+st.markdown("Paper, plan, theory and code: [wanderdata/devtheory](https://github.com/wanderdata/devtheory/tree/main/papers/WP11_ride_hailing).")
 footer()
