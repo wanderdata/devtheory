@@ -1,12 +1,12 @@
 # Ride-hailing platforms, labour markets and welfare: a review of the literature
 
-Paul Wander, Division of Production, Productivity and Management, UN-ECLAC. Version 0.3, 17 December 2026. Written as background to [A Ride-Hailing Platform in a Dual Economy: Model and Evidence from Mexican Cities](WP11_ride_hailing_platform.md) (Wander 2026a), referred to below as the companion paper.
+Paul Wander, Division of Production, Productivity and Management, UN-ECLAC. Version 0.4, 17 December 2026. Written as background to [A Ride-Hailing Platform in a Dual Economy: Model and Evidence from Mexican Cities](WP11_ride_hailing_platform.md) (Wander 2026a), referred to below as the companion paper.
 
 ## Scope
 
 The review covers economic research on ride-hailing that bears on five questions about the entry of a platform into the labour market of a middle-income economy: what the entry of a platform does to taxi drivers and to employment, what drivers earn and where they come from, who receives the gains, what costs fall outside the market, and how policy changes the result. It gives priority to studies with a credible comparison and to Latin America. Delivery platforms, online freelancing and autonomous vehicles are left out, as is most of the transport engineering literature.
 
-A citation marked "(not read in full)" rests on an abstract or a record, and no conclusion below depends on such a citation alone unless the text says so. Several authors of the studies that use platform data were employed by the platform or received data from it; this is stated where it applies.
+Several authors of the studies that use platform data were employed by the platform or received data from it; this is stated where it applies.
 
 ## Effects of entry on workers
 
@@ -115,9 +115,9 @@ The studies of welfare reviewed above count the platform's profits as domestic s
 
 Less is known about the sectors from which drivers come. The studies for Brazil measure employment and formality, and none of those found asks which sectors lose workers to driving, a question the companion paper addresses for Mexico.
 
-## Limits of this review
+## Sources searched
 
-Coverage: except for the three arXiv preprints, of which selected sections were read in the original, the papers read in full came as automatic summaries of their text, so an exact number should be checked against the paper before it is reused; of Azuara et al. 2025, Robles et al. 2023, Garin et al. 2024, Barrios et al. 2022, Chen et al. 2019 and Rosaia 2025 the last part of the document was not seen. OpenAlex, Scopus, SciELO and RePEc were not searched, and papers that cite the key studies were not traced systematically, so recent work is the most likely omission. Preprints from the last few weeks may be missing.
+The search covered Crossref, the economics section of arXiv and the general web. OpenAlex, Scopus, SciELO and RePEc were not searched, and papers that cite the key studies were not traced systematically, so recent work is the most likely omission.
 
 ## References to the author's related work
 

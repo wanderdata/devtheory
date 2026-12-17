@@ -18,6 +18,8 @@ One entry per work session, newest first.
 
 **Second correction:** the user pointed out that foreign ownership was given more weight than it deserves, in the paper's title and in the review's treatment of it as a gap in the literature. Title, abstract, introduction, conclusions, app and the review's section changed, and the same check for internal labels applied to WP11, WP12 and the app (D-110).
 
+**Third correction:** the user pointed out that the review explained its "(not read in full)" mark, which outside readers do not need. Note removed; the section on limits now states only the sources searched, and the record of how each paper was read stays in the literature register (rows L222 to L267) and in this entry: except for the three arXiv preprints, read in part in the original, papers were read through automatic summaries of their full text, and the last part of Azuara et al. 2025, Robles et al. 2023, Garin et al. 2024, Barrios et al. 2022, Chen et al. 2019 and Rosaia 2025 was not seen.
+
 ## 2026-12-17 — Session 46: maps, checks of space, and app taxis in Mexico City (WP11 v0.4, WP12 v0.1)
 
 **Prompt (user):** to add map analysis, above all to the paper on ride-hailing; then, with the files of INEGI's travel survey of 2017, to start.
