@@ -12,7 +12,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 MICRO = ["01_extract", "02_panel", "02b_flows", "02c_histories"]
-STEPS = ["03_estimates", "03b_diagnostics", "03c_searches", "03d_search_checks", "03e_histories", "04_model", "05_report"]
+STEPS = ["03_estimates", "03b_diagnostics", "03c_searches", "03d_search_checks", "03e_histories", "03f_trends_space", "04_model", "05_report"]
 
 if __name__ == "__main__":
     for s in (MICRO if "--microdata" in sys.argv else []) + STEPS:

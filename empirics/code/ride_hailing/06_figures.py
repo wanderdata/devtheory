@@ -97,9 +97,51 @@ def size():
     plt.close(fig)
 
 
+def city_map():
+    """Dates of arrival, and the estimate of each city against the noise expected in one city."""
+    import json
+    from matplotlib.collections import PolyCollection
+    from rh_config import INPUTS
+    geo = json.loads((OUT.parent / "enoe" / "states" / "states.geojson").read_text(encoding="utf-8"))
+    polys = [np.array(r) for f in geo["features"] for part in (f["geometry"]["coordinates"] if f["geometry"]["type"] == "MultiPolygon" else [f["geometry"]["coordinates"]]) for r in part[:1]]
+    e = pd.read_csv(INPUTS / "platform_entry.csv", dtype=str)
+    c = pd.read_csv(OUT / "map_cities.csv")
+    c["entry"] = c["cd_a"].astype(str).map(e.set_index("cd_a")["entry"])
+    c["year"] = pd.to_numeric(c["entry"].str[:4]).where(c["entered_by_2019"])
+    fig, ax = plt.subplots(2, 1, figsize=(5.2, 7.2), layout="constrained")
+    for a in ax:
+        a.add_collection(PolyCollection(polys, facecolor="#f1f0eb", edgecolor="white", lw=0.6))
+        a.set(xlim=(-118, -86), ylim=(14.2, 33), xticks=[], yticks=[], aspect=1 / np.cos(np.radians(23)))
+        a.spines[["left", "bottom"]].set_visible(False)
+    groups = [((2013, 2015), "2013 to 2015", "#0d366b", "o"), ((2016, 2016), "2016", "#2a78d6", "s"), ((2017, 2019), "2017 to 2019", "#86b6ef", "^")]
+    for (a0, a1), lab, col, mk in groups:
+        x = c[c["year"].between(a0, a1)]
+        ax[0].scatter(x["lon"], x["lat"], s=34, c=col, marker=mk, edgecolor="white", lw=0.6, label=f"{lab} ({len(x)})", zorder=3)
+    x = c[~c["entered_by_2019"]]
+    ax[0].scatter(x["lon"], x["lat"], s=34, facecolor="white", marker="D", edgecolor=ORANGE, lw=1.3, label=f"Comparison cities ({len(x)})", zorder=3)
+    ax[0].set_title("Year of arrival of the platform")
+    ax[0].legend(loc="lower left", title="First launch", title_fontsize=7, alignment="left")
+    x = c[c["entered_by_2019"]]
+    v, clear = x["effect_driver"], x["effect_driver"].abs() > 1.645 * x["noise_driver"]
+    size = 25 + 260 * v.abs()
+    for m, kw in ((clear, dict(alpha=0.9)), (~clear, dict(alpha=0.9))):
+        col = np.where(v[m] > 0, BLUE, ORANGE)
+        ax[1].scatter(x["lon"][m], x["lat"][m], s=size[m], facecolor=col if m is clear else "white", edgecolor=col, lw=1.3, zorder=3, **kw)
+    from matplotlib.lines import Line2D
+    h = [Line2D([], [], ls="", marker="o", mfc=BLUE, mec=BLUE, ms=8, label="Rise, larger than noise"), Line2D([], [], ls="", marker="o", mfc="white", mec=BLUE, ms=6, label="Rise, within noise"),
+         Line2D([], [], ls="", marker="o", mfc="white", mec=ORANGE, ms=6, label="Fall, within noise")]
+    ax[1].legend(handles=h, loc="lower left")
+    ax[1].set_title("Change in passenger drivers after entry, by city")
+    for a, l in zip(ax, "ab"):
+        a.text(-0.01, 1.02, l, transform=a.transAxes, fontsize=10, fontweight="bold", ha="right")
+    fig.savefig(FIG / "F5_maps.png")
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     FIG.mkdir(parents=True, exist_ok=True)
     event()
     origins()
     incidence()
     size()
+    city_map()

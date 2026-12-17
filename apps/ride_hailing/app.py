@@ -18,6 +18,8 @@ pages = {
         st.Page("views/effects.py", title="4. Effects of entry in Mexican cities", url_path="effects"),
         st.Page("views/origins.py", title="5. Where new drivers came from", url_path="origins"),
         st.Page("views/cities.py", title="6. Entry dates and city estimates", url_path="cities"),
+        st.Page("views/maps.py", title="7. Maps and checks of space", url_path="maps"),
+        st.Page("views/mexico_city.py", title="8. App taxis in Mexico City", url_path="mexico-city"),
     ],
     "Method": [st.Page("views/data.py", title="Data, method and limits", url_path="data")],
 }

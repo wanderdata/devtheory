@@ -1,5 +1,6 @@
 """Loaders and chart helpers for the ride-hailing app (WP11). The app only displays results computed
 by empirics/code/ride_hailing/ (run_all.py); it estimates and solves nothing itself."""
+import json
 import sys
 from pathlib import Path
 
@@ -14,6 +15,7 @@ from apps.common.theme import CATEGORICAL, INK, INK2, MUTED, base_layout, credit
 
 OUT = ROOT / "empirics" / "output" / "ride_hailing"
 INPUTS = ROOT / "empirics" / "code" / "ride_hailing" / "inputs"
+TAXIS = ROOT / "empirics" / "output" / "app_taxis"
 BLUE, ORANGE, GREEN = CATEGORICAL[:3]
 
 
@@ -26,6 +28,29 @@ def out(name):
     """Cached by modification time, so a redeployment never shows old tables."""
     f = OUT / f"{name}.csv"
     return _read(str(f), f.stat().st_mtime)
+
+
+def taxis(name, **kw):
+    """Results of WP12 (app taxis in the Valley of Mexico)."""
+    f = TAXIS / f"{name}.csv"
+    d = _read(str(f), f.stat().st_mtime)
+    return d.assign(district=d["district"].astype(str).str.zfill(3)) if "district" in d else d
+
+
+@st.cache_data
+def geojson(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def coords():
+    f = INPUTS / "city_coordinates.csv"
+    return _read(str(f), f.stat().st_mtime)
+
+
+def map_layout(fig, lat, lon, zoom, height):
+    """White background: the app draws its own boundaries and calls no tile server."""
+    fig.update_layout(height=height, margin=dict(l=0, r=0, t=6, b=0), paper_bgcolor="rgba(0,0,0,0)", map=dict(style="white-bg", center=dict(lat=lat, lon=lon), zoom=zoom),
+                      legend=dict(orientation="h", y=0.02, x=0.01, bgcolor="rgba(255,255,255,0.7)"))
 
 
 def entries():

@@ -13,6 +13,8 @@ Run locally: `streamlit run apps/ride_hailing/app.py`. Streamlit Community Cloud
 | The evidence | 4. Effects of entry in Mexican cities | Event study, group means, robustness for every outcome; checks with internet searches |
 | | 5. Where new drivers came from | Flows into and out of driving by origin and destination |
 | | 6. Entry dates and city estimates | Launch dates with sources; estimates by city |
+| | 7. Maps and checks of space | Arrival by quarter over searches by state; change by city; checks of space and of parallel trends |
+| | 8. App taxis in Mexico City | Use, price and places of app and other taxis in 2017 (WP12, `empirics/output/app_taxis/`) |
 | Method | Data, method and limits | Sources, estimator, parameters |
 
 Tests: `apps/ride_hailing/tests/` (every page, chart and option). Shared theme: `apps/common/theme.py`.

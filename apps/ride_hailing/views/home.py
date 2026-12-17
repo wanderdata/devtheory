@@ -3,7 +3,7 @@ import streamlit as st
 from rh_lib import ci, footer, num, out
 
 st.title("A foreign-owned ride-hailing platform in a dual economy")
-st.markdown("Paul Wander · Division of Production, Productivity and Management, UN-ECLAC · devtheory WP11 (version 0.3, 16 December 2026)")
+st.markdown("Paul Wander · Division of Production, Productivity and Management, UN-ECLAC · devtheory WP11 (version 0.4, 17 December 2026)")
 st.markdown(
     "This dashboard presents a general-equilibrium model of what a foreign-owned ride-hailing platform does to the variables relevant for "
     "economic development, and tests of its labour-market side with the arrival of the platform in 24 of 32 Mexican cities between 2013 "
@@ -71,9 +71,9 @@ with c2:
 
 st.subheader("Main limits")
 st.markdown(
-    "The company and state governments chose where the platform entered, and only eight cities serve as comparison throughout. Passing the tests before entry does not prove that trends were parallel, and the "
-    "size of a departure that would overturn the estimates has not been computed. App drivers are not observed in the survey, and internet searches do not confirm the differences between cities in the proxy used "
-    "for them. The welfare results depend on an assumed substitution between taxis and platform rides. Several analyses were added after earlier results had been seen.")
+    "The company and state governments chose where the platform entered, and only eight cities serve as comparison throughout. Passing the tests before entry does not prove that trends were parallel: a drift slightly "
+    "faster than the largest seen before entry would make the effect on drivers indistinguishable from zero (page 7). App drivers are not observed in the survey, and internet searches do not confirm the differences between cities in the proxy used "
+    "for them. App taxis cost more than other taxis in 2017 in Mexico City (page 8), so the gain to riders is not a lower fare. The welfare results depend on an assumed substitution between taxis and platform rides. Several analyses were added after earlier results had been seen.")
 st.subheader("Verdicts on the pre-specified propositions")
 t = e[e["role"] == "primary"].reset_index()
 text = {"P55": "Entry raises the number of passenger drivers", "P56": "Entry raises the share of drivers with 12+ years of schooling",

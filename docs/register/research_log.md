@@ -4,6 +4,18 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-17 — Session 46: maps, checks of space, and app taxis in Mexico City (WP11 v0.4, WP12 v0.1)
+
+**Prompt (user):** to add map analysis, above all to the paper on ride-hailing; then, with the files of INEGI's travel survey of 2017, to start.
+
+**Done:** addendum 4 to the plan of WP11 and plan of WP12, committed before their results (47736cc, D-105, D-106); city coordinates; bounds on departures from parallel trends, checks of space and Moran's I (`03f_trends_space.py`); WP12 with its own pipeline (`empirics/code/app_taxis/`), survey estimator and tests; two app pages with maps; Section 5.6 and Figure 5 of WP11; corrections to WP11 (D-107).
+
+**Key results:** WP11: drivers +0.23 points from the year before entry (0.16 to 0.32), zero included from a drift of 1.15 times the largest before entry; educated drivers 0.70. Verdicts on drivers the same in the four checks of space. WP12: app taxis 9.6 percent of weekday taxi trips and 20 percent of spending; high less low socioeconomic level +1.06 trips per 100; slow public transport +0.05 per s.d.; app trips 26 percent dearer than other taxi trips alike in length, duration, hour and origin.
+
+**What failed:** P63 (women at night) is inconclusive for lack of observations. Only 37 of 186 districts have a precise app share. The wording "cheaper and better rides" in WP11 was not supported by the fares observed. Eight districts have no polygon in the public file used.
+
+---
+
 ## 2026-12-17 — Session 45: working papers as a website
 
 **Prompt (user):** a way to view WP11 online as a paper; then, to publish all papers on GitHub Pages with fonts and text that look like an academic (LaTeX-style) publication.

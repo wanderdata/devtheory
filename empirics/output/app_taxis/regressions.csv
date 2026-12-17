@@ -1,0 +1,108 @@
+model,term,est,se,lo,hi,n
+App trips per 100 trips,level_2,-0.014523,0.091587,-0.165175,0.13613,490991
+App trips per 100 trips,level_3,0.352904,0.099752,0.188821,0.516986,490991
+App trips per 100 trips,level_4,1.060112,0.131572,0.843689,1.276535,490991
+App trips per 100 trips,lcentre,-0.34557,0.03222,-0.398569,-0.29257,490991
+App trips per 100 trips,sex_Women,0.194426,0.032918,0.140279,0.248573,490991
+App trips per 100 trips,ages_30 to 44,-0.160879,0.060895,-0.261046,-0.060713,490991
+App trips per 100 trips,ages_45 to 59,-0.457481,0.056663,-0.550685,-0.364276,490991
+App trips per 100 trips,ages_6 to 17,-0.461026,0.057496,-0.555602,-0.366451,490991
+App trips per 100 trips,ages_60 and over,-0.473581,0.063453,-0.577956,-0.369206,490991
+App trips per 100 trips,cars_No car,0.035905,0.047072,-0.041524,0.113334,490991
+App trips per 100 trips,aim_Other,-0.590733,0.23569,-0.978419,-0.203047,490991
+App trips per 100 trips,aim_Return home,-1.11062,0.186576,-1.417519,-0.803721,490991
+App trips per 100 trips,aim_Shopping,-1.176009,0.189751,-1.48813,-0.863888,490991
+App trips per 100 trips,aim_Social and leisure,-0.253017,0.198789,-0.580005,0.07397,490991
+App trips per 100 trips,aim_Study,-0.91723,0.1945,-1.237163,-0.597297,490991
+App trips per 100 trips,aim_Take or collect someone,-1.234504,0.187841,-1.543484,-0.925525,490991
+App trips per 100 trips,aim_Work,-0.942172,0.191145,-1.256587,-0.627758,490991
+App trips per 100 trips,hours_17 to 19,0.092006,0.048646,0.011987,0.172024,490991
+App trips per 100 trips,hours_20 and 21,0.309036,0.076333,0.183476,0.434595,490991
+App trips per 100 trips,hours_5 to 8,-0.03643,0.045018,-0.110481,0.03762,490991
+App trips per 100 trips,hours_9 to 12,-0.126585,0.038259,-0.189517,-0.063653,490991
+App trips per 100 trips,"hours_Night, 22 to 4",1.325558,0.175752,1.036464,1.614653,490991
+App trips per 100 trips,day_Weekday,-0.158377,0.033829,-0.214021,-0.102732,490991
+App trips per 100 trips,const,2.44698,0.250035,2.035698,2.858263,490991
+"App trips per 100 trips, with transit penalty",level_2,-0.015684,0.091646,-0.166431,0.135064,490991
+"App trips per 100 trips, with transit penalty",level_3,0.354716,0.099833,0.190501,0.518931,490991
+"App trips per 100 trips, with transit penalty",level_4,1.055246,0.131411,0.839088,1.271405,490991
+"App trips per 100 trips, with transit penalty",penalty,0.051105,0.014573,0.027134,0.075076,490991
+"App trips per 100 trips, with transit penalty",lcentre,-0.310329,0.035985,-0.36952,-0.251137,490991
+"App trips per 100 trips, with transit penalty",sex_Women,0.193422,0.032938,0.139243,0.247602,490991
+"App trips per 100 trips, with transit penalty",ages_30 to 44,-0.160142,0.06089,-0.260299,-0.059985,490991
+"App trips per 100 trips, with transit penalty",ages_45 to 59,-0.456504,0.056635,-0.549663,-0.363345,490991
+"App trips per 100 trips, with transit penalty",ages_6 to 17,-0.462234,0.057518,-0.556846,-0.367623,490991
+"App trips per 100 trips, with transit penalty",ages_60 and over,-0.473244,0.063446,-0.577606,-0.368882,490991
+"App trips per 100 trips, with transit penalty",cars_No car,0.03523,0.047087,-0.042223,0.112683,490991
+"App trips per 100 trips, with transit penalty",aim_Other,-0.590788,0.235694,-0.97848,-0.203095,490991
+"App trips per 100 trips, with transit penalty",aim_Return home,-1.106956,0.186578,-1.413858,-0.800055,490991
+"App trips per 100 trips, with transit penalty",aim_Shopping,-1.175733,0.189744,-1.487843,-0.863623,490991
+"App trips per 100 trips, with transit penalty",aim_Social and leisure,-0.252768,0.198791,-0.579759,0.074224,490991
+"App trips per 100 trips, with transit penalty",aim_Study,-0.915689,0.194494,-1.235613,-0.595766,490991
+"App trips per 100 trips, with transit penalty",aim_Take or collect someone,-1.235753,0.18784,-1.54473,-0.926775,490991
+"App trips per 100 trips, with transit penalty",aim_Work,-0.942784,0.191133,-1.257179,-0.628389,490991
+"App trips per 100 trips, with transit penalty",hours_17 to 19,0.092778,0.048659,0.01274,0.172817,490991
+"App trips per 100 trips, with transit penalty",hours_20 and 21,0.308261,0.076327,0.18271,0.433812,490991
+"App trips per 100 trips, with transit penalty",hours_5 to 8,-0.03727,0.045017,-0.111319,0.036779,490991
+"App trips per 100 trips, with transit penalty",hours_9 to 12,-0.127449,0.038262,-0.190386,-0.064511,490991
+"App trips per 100 trips, with transit penalty","hours_Night, 22 to 4",1.325306,0.17572,1.036264,1.614348,490991
+"App trips per 100 trips, with transit penalty",day_Weekday,-0.158955,0.033838,-0.214616,-0.103294,490991
+"App trips per 100 trips, with transit penalty",const,2.353428,0.25351,1.93643,2.770427,490991
+"Trips by any taxi per 100 trips, with transit penalty",level_2,2.319002,0.483149,1.52427,3.113735,490991
+"Trips by any taxi per 100 trips, with transit penalty",level_3,3.998482,0.498821,3.17797,4.818993,490991
+"Trips by any taxi per 100 trips, with transit penalty",level_4,4.138506,0.541195,3.248294,5.028718,490991
+"Trips by any taxi per 100 trips, with transit penalty",penalty,0.272474,0.080939,0.139337,0.405611,490991
+"Trips by any taxi per 100 trips, with transit penalty",lcentre,-0.300556,0.119478,-0.497085,-0.104027,490991
+"Trips by any taxi per 100 trips, with transit penalty",sex_Women,2.542127,0.104238,2.370665,2.713588,490991
+"Trips by any taxi per 100 trips, with transit penalty",ages_30 to 44,-0.130712,0.156083,-0.387453,0.12603,490991
+"Trips by any taxi per 100 trips, with transit penalty",ages_45 to 59,-0.000748,0.162105,-0.267395,0.265899,490991
+"Trips by any taxi per 100 trips, with transit penalty",ages_6 to 17,-0.467707,0.177345,-0.759422,-0.175992,490991
+"Trips by any taxi per 100 trips, with transit penalty",ages_60 and over,1.65293,0.242368,1.25426,2.051601,490991
+"Trips by any taxi per 100 trips, with transit penalty",cars_No car,2.020084,0.156005,1.763472,2.276696,490991
+"Trips by any taxi per 100 trips, with transit penalty",aim_Other,-10.575763,0.787764,-11.871556,-9.27997,490991
+"Trips by any taxi per 100 trips, with transit penalty",aim_Return home,-12.901352,0.660735,-13.988195,-11.814509,490991
+"Trips by any taxi per 100 trips, with transit penalty",aim_Shopping,-15.079828,0.681008,-16.200019,-13.959638,490991
+"Trips by any taxi per 100 trips, with transit penalty",aim_Social and leisure,-9.712379,0.697771,-10.860142,-8.564616,490991
+"Trips by any taxi per 100 trips, with transit penalty",aim_Study,-12.499938,0.680236,-13.618858,-11.381017,490991
+"Trips by any taxi per 100 trips, with transit penalty",aim_Take or collect someone,-12.932955,0.694355,-14.0751,-11.790811,490991
+"Trips by any taxi per 100 trips, with transit penalty",aim_Work,-13.101151,0.677704,-14.215906,-11.986396,490991
+"Trips by any taxi per 100 trips, with transit penalty",hours_17 to 19,-0.090202,0.152585,-0.34119,0.160786,490991
+"Trips by any taxi per 100 trips, with transit penalty",hours_20 and 21,1.596668,0.252339,1.181596,2.01174,490991
+"Trips by any taxi per 100 trips, with transit penalty",hours_5 to 8,-0.750566,0.152138,-1.000818,-0.500314,490991
+"Trips by any taxi per 100 trips, with transit penalty",hours_9 to 12,-0.860335,0.145959,-1.100422,-0.620248,490991
+"Trips by any taxi per 100 trips, with transit penalty","hours_Night, 22 to 4",6.36177,0.428387,5.657117,7.066423,490991
+"Trips by any taxi per 100 trips, with transit penalty",day_Weekday,-1.723898,0.110911,-1.906335,-1.541461,490991
+"Trips by any taxi per 100 trips, with transit penalty",const,14.670583,0.938632,13.126627,16.214538,490991
+"App share of taxi trips, women and night",woman,-2.214262,0.567014,-3.146943,-1.281581,26836
+"App share of taxi trips, women and night",night,4.918214,1.585082,2.310912,7.525515,26836
+"App share of taxi trips, women and night",woman_night,1.135461,1.912968,-2.01118,4.282102,26836
+"App share of taxi trips, women and night",const,11.278537,0.54917,10.375207,12.181868,26836
+"App share of taxi trips, adjusted",woman,-2.046156,0.55679,-2.96202,-1.130292,26836
+"App share of taxi trips, adjusted",night,4.393139,1.555602,1.83433,6.951948,26836
+"App share of taxi trips, adjusted",woman_night,1.245174,1.824819,-1.75647,4.246818,26836
+"App share of taxi trips, adjusted",level_2,-1.583956,3.206305,-6.858008,3.690095,26836
+"App share of taxi trips, adjusted",level_3,2.380822,3.246363,-2.959121,7.720764,26836
+"App share of taxi trips, adjusted",level_4,13.45691,3.455888,7.772319,19.141501,26836
+"App share of taxi trips, adjusted",lcentre,-5.418052,0.525815,-6.282966,-4.553138,26836
+"App share of taxi trips, adjusted",ages_30 to 44,-1.980681,0.966985,-3.571275,-0.390088,26836
+"App share of taxi trips, adjusted",ages_45 to 59,-7.383555,0.900855,-8.865371,-5.901739,26836
+"App share of taxi trips, adjusted",ages_6 to 17,-8.060307,0.961519,-9.641909,-6.478705,26836
+"App share of taxi trips, adjusted",ages_60 and over,-9.161314,0.93356,-10.696928,-7.625701,26836
+"App share of taxi trips, adjusted",cars_No car,-4.558035,0.75246,-5.795756,-3.320314,26836
+"App share of taxi trips, adjusted",aim_Other,1.54609,1.916218,-1.605897,4.698076,26836
+"App share of taxi trips, adjusted",aim_Return home,-2.201361,0.967797,-3.793291,-0.609431,26836
+"App share of taxi trips, adjusted",aim_Shopping,-3.033662,1.227346,-5.052524,-1.0148,26836
+"App share of taxi trips, adjusted",aim_Social and leisure,3.833533,1.214299,1.836133,5.830934,26836
+"App share of taxi trips, adjusted",aim_Study,0.457995,1.368115,-1.792418,2.708407,26836
+"App share of taxi trips, adjusted",aim_Take or collect someone,-5.004496,1.222005,-7.014572,-2.994421,26836
+"App share of taxi trips, adjusted",aim_Work,0.549251,1.1423,-1.329718,2.428221,26836
+"App share of taxi trips, adjusted",day_Weekday,-0.467164,0.515788,-1.315583,0.381255,26836
+"App share of taxi trips, adjusted",const,31.579222,3.835117,25.270838,37.887606,26836
+"Log cost of a taxi trip, not adjusted",app,0.65609,0.024067,0.616503,0.695678,17137
+Log cost of a taxi trip,app,0.23359,0.015252,0.208503,0.258678,17137
+Log cost of a taxi trip,lkm,0.27304,0.008415,0.259197,0.286882,17137
+Log cost of a taxi trip,lmin,0.537313,0.010218,0.520505,0.55412,17137
+"Log cost of a taxi trip, by distance",app,0.233389,0.015286,0.208244,0.258533,17137
+"Log cost of a taxi trip, by distance",lkm,0.274897,0.008807,0.260411,0.289384,17137
+"Log cost of a taxi trip, by distance",lmin,0.537367,0.010221,0.520554,0.554179,17137
+"Log cost of a taxi trip, by distance",app_lkm,-0.011891,0.018104,-0.041669,0.017888,17137
