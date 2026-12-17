@@ -1,0 +1,51 @@
+# Publishes the working papers as a website (D-104): https://wanderdata.github.io/devtheory/
+# Requires Settings > Pages > Source: "GitHub Actions" (done once by the repository owner).
+name: papers-site
+
+on:
+  push:
+    branches: [main]
+    paths: ["papers/**", "scripts/build_site.py", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pandoc and XeLaTeX
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends pandoc texlive-xetex texlive-latex-recommended \
+            texlive-latex-extra texlive-fonts-recommended lmodern fonts-lmodern
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch the latex.css style and Latin Modern web fonts (MIT licence)
+        run: |
+          mkdir -p "$RUNNER_TEMP/latexcss"
+          cd "$RUNNER_TEMP/latexcss" && npm pack latex.css@1.14.0 -q && tar xzf latex.css-1.14.0.tgz
+      - name: Build
+        run: python scripts/build_site.py --out _site --assets "$RUNNER_TEMP/latexcss/package" --pdf
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
