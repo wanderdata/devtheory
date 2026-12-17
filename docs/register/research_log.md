@@ -4,6 +4,18 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-17 — Session 45: working papers as a website
+
+**Prompt (user):** a way to view WP11 online as a paper; then, to publish all papers on GitHub Pages with fonts and text that look like an academic (LaTeX-style) publication.
+
+**Done:** `scripts/build_site.py` (pandoc 3.1 to HTML with latex.css and MathJax; XeLaTeX PDFs for the 20 papers; index page grouping the WP09 studies under the synthesis) and the `papers-site` workflow (D-104). Built locally: 37 pages, 20 PDFs, no failures; WP04 equations, WP11 text and figures and the index checked in screenshots and PDF renders.
+
+**Key results:** none (presentation only; no text or number in the papers changed).
+
+**What failed:** a first rule for escaping currency also escaped the closing dollar of formulas such as `$\lambda_N$` and broke the WP04 PDF; narrowed to capital-letter codes followed by a digit. Path normalisation dropped the leading slash, so links first pointed to GitHub with a truncated path; fixed. Lists written directly under a paragraph (valid on GitHub) were run into the paragraph until the `lists_without_preceding_blankline` extension was enabled.
+
+---
+
 ## 2026-12-17 — Session 44: structural change renamed structural transformation
 
 **Prompt (user):** change the term structural change to structural transformation on GitHub and in the app, with an asterisk explaining it, following Rodrik if that makes sense; review first, then deploy.
