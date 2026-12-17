@@ -57,13 +57,14 @@ def figure_texts():
     t["graph1"] = dict(
         label="Graph 1",
         title=(f"Caribbean ({n_g1} countries): contributions to labour productivity growth within sectors "
-               "and from structural change, by production type, 2000–2019 and 2019–2024"),
+               "and from structural transformation, by production type, 2000–2019 and 2019–2024"),
         unit="(Percentage points per year)",
         source=SRC_LP,
         notes=[
             ("Note", "Labour productivity is value added per person employed, in seven sectors. The decomposition "
                      "follows McMillan and Rodrik (2011): within-sector growth weighted by initial employment "
-                     "shares, and a structural change term for the reallocation of employment between sectors. "
+                     "shares, and a structural transformation term for the reallocation of employment between sectors. "
+                     "Structural transformation is the movement of labour and other resources from lower- to higher-productivity activities; McMillan, Rodrik and Sepúlveda (2017) distinguish the challenge of achieving it quickly from the challenge of building the skills and institutions that raise productivity across the whole economy. In the decomposition it is measured by the term that McMillan and Rodrik (2011) call structural change: the contribution to aggregate labour productivity growth of shifts in sectors’ employment shares, valued at the sectors’ productivity levels. The term is negative when employment moves toward less productive sectors. "
                      "Values are averages of annual decompositions at previous-year prices (chained); Table A.1 "
                      "in the annex gives the results at initial-year and final-year prices. “Pooled” treats the "
                      "economies of each type as a single economy, so a shift of workers between countries within "
@@ -78,7 +79,7 @@ def figure_texts():
                      "Grenada and Saint Kitts and Nevis are not shown because no series of employment by sector "
                      "is available."),
             ("a", "Value beyond the axis limit; the number shown is the value."),
-            ("b", "The structural change term has a different sign at chained, initial-year and final-year "
+            ("b", "The structural transformation term has a different sign at chained, initial-year and final-year "
                   f"prices ({flips.get('2000–2019', 'none')}, 2000–2019)."),
         ])
     t["graph2"] = dict(
@@ -123,7 +124,7 @@ def figure_texts():
                "production type at three price bases, 2000–2019 and 2019–2024"),
         unit="(Percentage points per year)",
         source=SRC_LP,
-        notes=[("Note", "Growth and within-sector terms at chained prices, as in Graph 1. The structural change "
+        notes=[("Note", "Growth and within-sector terms at chained prices, as in Graph 1. The structural transformation "
                         "term is shown at chained, initial-year and final-year prices. Fixed-base figures are "
                         "linear averages of the change over the period; chained figures are averages of annual "
                         "changes. Data grade: A, both ends of the period within two years of a usable labour force "
@@ -188,7 +189,7 @@ def report_paragraphs():
                       "the three types above and from one another: agriculture employed "
                       f"{fmt(a2.loc[('HTI', 'AGR'), 'emp_share_pct'], 1)} percent of workers in Haiti in 2024, while "
                       f"labour productivity in the Dominican Republic grew by {fmt(dom['growth_pp'], 1)} percent a "
-                      "year in 2000–2019, with a structural change term close to zero. They are shown separately, and the "
+                      "year in 2000–2019, with a structural transformation term close to zero. They are shown separately, and the "
                       "discussion that follows concerns mainly the economies of the three types.")
     bhs, brb, vct = (country(g, x, P1) for x in ("Bahamas", "Barbados", "Saint Vincent and the Grenadines"))
     sur2, tto2 = country(g, "Suriname", P2), country(g, "Trinidad and Tobago", P2)
@@ -268,7 +269,7 @@ def report_paragraphs():
                         "(Graph 2), where mining is small. Electricity tariffs enter that measure, so high tariffs "
                         "raise the measured productivity of utilities, and the ratio is not a measure of their "
                         "efficiency.")
-    p["6_nuance"] = (" The evidence in Section 3 qualifies the reference to weak structural change for the tourism and "
+    p["6_nuance"] = (" The evidence in Section 3 qualifies the reference to weak structural transformation for the tourism and "
                      "services and the mixed economies: in 2000–2019 the reallocation of workers between sectors added to their productivity "
                      "growth, while productivity within sectors stagnated or fell, which places weight on raising "
                      "productivity within existing activities.")
@@ -353,7 +354,7 @@ def box_texts():
             notes=[("Note", "The four economies are pooled and treated as one economy (see Graph 1). Values are "
                             "averages of annual decompositions at previous-year prices (chained). Within sector: "
                             "productivity growth in the sector weighted by its employment share; reallocation: the "
-                            "sector's contribution to the structural change term. The bars sum to "
+                            "sector's contribution to the structural transformation term. The bars sum to "
                             f"{fmt(t1['growth_pp'])} percent a year.")]),
     )
     return t

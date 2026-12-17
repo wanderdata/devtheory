@@ -9,7 +9,7 @@ This note sits on top of the eight strand notes and feeds directly into `docs/th
 | F1 | LAC's income gap with the frontier is mainly a TFP gap; factors have broadly converged, TFP has not. | L038, L069, L041 | High |
 | F2 | LAC TFP has stagnated or fallen since the mid-1970s; LA5 TFP growth ≈ −0.7%/yr in 2000–19. | L031, L041 | High (level/sign); medium (exact magnitude) |
 | F3 | LAC is a laggard in the post-1990/2000 unconditional convergence era. | L044 (global), L041, L042 | Medium — to document directly |
-| F4 | Structural change since 1990 has been growth-reducing or weak: labor flowed to low-productivity (mostly services) activities. | L018, L019 | High |
+| F4 | Structural transformation since 1990 has been growth-reducing or weak: labor flowed to low-productivity (mostly services) activities. | L018, L019 | High |
 | F5 | Within-sector productivity gains drove what growth there was, but did not coincide with labor absorption. | L019 | Medium-high |
 | F6 | Premature deindustrialization hit LAC especially hard. | L021, L022, L023 | High |
 | F7 | Firm structure: ~70% of workers self-employed or in firms <10 workers; many micro firms, few large; flat firm life cycles; weak up-or-out selection. | L040, L034, L029 | High |
@@ -34,7 +34,7 @@ This note sits on top of the eight strand notes and feeds directly into `docs/th
 
 ## 3. Gaps the project can fill
 
-1. A unit of analysis that unifies structural change and misallocation (segments).
+1. A unit of analysis that unifies structural transformation and misallocation (segments).
 2. A measurable definition of a job's *developmental value* that goes beyond wage level.
 3. An integration of dynamic (learning, capability) channels into the LAC diagnosis.
 4. An explicit equilibrium account of why LAC's low-productivity structure persists.

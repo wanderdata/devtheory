@@ -10,7 +10,7 @@ from lib import (CARIB, scope_info, countries, C_CONTEXT, C_HIGHLIGHT, C_STRUCT,
 grid, series, agg = sidebar_common(key="rr")
 st.title("Regional productivity")
 st.caption("Labour productivity levels, ranking and annual change, and the McMillan–Rodrik split of each "
-           "year's change into within-sector and structural-change components.")
+           "year's change into within-sector and structural-transformation\\* components.")
 
 df = sector_long(grid, series, tuple(agg) if agg else None)
 lp = aggregate_lp(df)
@@ -85,7 +85,7 @@ with c2:
     show(fig, ch.round(1).reset_index().assign(iso3=lambda d: d["iso3"].map(name)).rename(columns={"iso3": "country"}))
 
 # ---- components of the annual change
-st.subheader("Within-sector and structural-change components of the annual change")
+st.subheader("Within-sector and structural-transformation components of the annual change")
 dec, _ = annual_decomp(grid, series, tuple(agg) if agg else None)
 who = st.selectbox("Economy", [CARIB] + list(countries()), format_func=name, key="dec_who",
                    index=0 if agg else 1)
@@ -95,7 +95,7 @@ if series == "survey":
 fig = go.Figure()
 fig.add_trace(go.Bar(x=d["year"], y=d["within"] / 1000, name="Within-sector component",
                      marker=dict(color=C_WITHIN, cornerradius=0), hovertemplate="%{x}: %{y:.2f}k<extra>Within</extra>"))
-fig.add_trace(go.Bar(x=d["year"], y=d["struct"] / 1000, name="Structural-change (between) component",
+fig.add_trace(go.Bar(x=d["year"], y=d["struct"] / 1000, name="Structural-transformation (between) component",
                      marker=dict(color=C_STRUCT, cornerradius=0), hovertemplate="%{x}: %{y:.2f}k<extra>Between</extra>"))
 fig.add_trace(go.Scatter(x=d["year"], y=(d["within"] + d["struct"]) / 1000, mode="markers", name="Total change",
                          marker=dict(color=INK2, size=8, symbol="diamond", line=dict(color="white", width=1)),
@@ -107,4 +107,4 @@ show(fig, d[["year", "within", "struct", "growth_pct"]].round(1),
      caption=f"Average {int(d['year'].min()) if len(d) else ''}–{int(d['year'].max()) if len(d) else ''}: "
              f"within {avg['within']:.2f}k, between {avg['struct']:.2f}k per year. McMillan–Rodrik (2011) "
              "decomposition: ΔP = Σ θᵢ,ₜ₋₁ Δpᵢ + Σ pᵢ,ₜ Δθᵢ, with sector value added at constant 2020 prices.")
-footer()
+footer(st_def=True)

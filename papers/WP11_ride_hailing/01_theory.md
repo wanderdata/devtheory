@@ -90,7 +90,7 @@ For a given commission, replacing a foreign owner by a domestic one with the sam
 
 Proof. The owner changes $\pi_d$ from $0$ to $1-\kappa$ in (1) and in $\Lambda$; the general-equilibrium responses to this transfer enter welfare only through the wedges of Proposition 1. $\blacksquare$
 
-### Proposition 5 (external balance and structural change)
+### Proposition 5 (external balance and structural transformation)
 
 By (1), payments abroad and vehicle costs must be met with tradables. If spending on tradables does not fall by as much, $Y_X$ and $L_X$ must rise, which by the first-order condition requires a lower $W$ in units of tradables; a lower $P$ releases labour from services and brings it about. A service that is consumed at home and intermediated from abroad is therefore financed by more tradable output or less tradable consumption. This is the reverse of the effect of a resource windfall in WP04, and it is a cost of the service and not a gain in itself.
 

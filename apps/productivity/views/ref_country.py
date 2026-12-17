@@ -82,7 +82,7 @@ if y2 is not None:
     r = dec[(dec["iso3"] == iso) & (dec["year"] == y2)].iloc[0]
     c1, c2 = st.columns(2)
     with c1:
-        panel_title("D", f"Structural change, {y2-1}–{y2} (thousand 2020 US$ and pp)")
+        panel_title("D", f"Structural transformation\\*, {y2-1}–{y2} (thousand 2020 US$ and pp)")
         fig = go.Figure()
         for _, x in c.iterrows():
             fig.add_trace(go.Scatter(x=[100 * (x["s1"] - x["s0"])], y=[x["p1"] / 1000], mode="markers+text",
@@ -94,7 +94,7 @@ if y2 is not None:
         fig.add_vline(x=0, line=dict(color="#c3c2b7"))
         base_layout(fig, xtitle="Annual change in share of employment (pp)", ytitle="Final productivity level",
                     legend=False, height=380)
-        show(fig, caption=f"Structural-change component: {r['struct']/1000:.2f}k of a total change of "
+        show(fig, caption=f"Structural-transformation component: {r['struct']/1000:.2f}k of a total change of "
                           f"{(r['within']+r['struct'])/1000:.2f}k per worker. Bubble size = share of employment.", key="E")
     with c2:
         panel_title("E", f"Within-sector change, {y2-1}–{y2} (% of the within component)")
@@ -168,4 +168,4 @@ if L is not None:
             fig.add_trace(go.Scatter(x=LL.index, y=LL[col], mode="lines", name=lab_, line=dict(color=color, width=2)))
         base_layout(fig, ytitle="%", height=360)
         show(fig, key="J")
-footer()
+footer(st_def=True)

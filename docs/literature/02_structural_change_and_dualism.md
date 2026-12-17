@@ -1,4 +1,4 @@
-# Strand 2 — Structural change and the dual economy
+# Strand 2 — Structural transformation and the dual economy
 
 Register IDs: L002, L006, L018, L019, L024–L027.
 
@@ -6,7 +6,7 @@ Register IDs: L002, L006, L018, L019, L024–L027.
 
 **Lewis dual economy (L002).** Development is the transfer of labor from a traditional, low-productivity sector to a modern, capitalist one. Growth comes from the productivity gap times the flow of labor, plus reinvested modern profits.
 
-**Modern structural-change theory (Herrendorf, Rogerson & Valentinyi L024).** Labor moves agriculture → manufacturing → services because of income effects (non-homothetic demand) and relative-price effects (differential productivity growth with low substitutability). This produces the hump in manufacturing shares.
+**Modern structural-transformation theory (Herrendorf, Rogerson & Valentinyi L024).** Labor moves agriculture → manufacturing → services because of income effects (non-homothetic demand) and relative-price effects (differential productivity growth with low substitutability). This produces the hump in manufacturing shares.
 
 **Productivity gaps are real (Gollin, Lagakos & Waugh L026).** Value added per worker is much higher outside agriculture, especially in poor countries; the gap narrows but remains after adjusting for hours and human capital. So the reallocation channel is not a measurement artifact, though measured gaps overstate it.
 
@@ -14,7 +14,7 @@ Register IDs: L002, L006, L018, L019, L024–L027.
 
 **Human capital drives reallocation (Porzio, Rossi & Santangelo L027).** About half of the global fall in agricultural employment is cohort replacement; human capital explains roughly 40% at fixed prices. Schooling expansion pushes people out of agriculture — but the theory is silent on *where they land*.
 
-**Growth-reducing structural change in LAC (McMillan & Rodrik L018).** Since 1990, labor in LAC (and Africa) moved from higher- to lower-productivity activities. Resource-intensive exporters fared worse (resource sectors are high-productivity enclaves that absorb little labor); competitive real exchange rates and flexible labor markets helped.
+**Growth-reducing structural transformation in LAC (McMillan & Rodrik L018).** Since 1990, labor in LAC (and Africa) moved from higher- to lower-productivity activities. Resource-intensive exporters fared worse (resource sectors are high-productivity enclaves that absorb little labor); competitive real exchange rates and flexible labor markets helped.
 
 **One channel at a time (Diao, McMillan & Rodrik L019).** No recent acceleration outside East Asia was industrialization-led. In LAC, growth came from within-sector productivity gains while reallocation contributed little or negatively; in Africa it was the reverse. The two channels rarely operate simultaneously — which is exactly what East Asian manufacturing achieved.
 

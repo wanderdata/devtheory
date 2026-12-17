@@ -1,4 +1,4 @@
-"""Baseline analysis: sectors and structural change."""
+"""Baseline analysis: sectors and structural transformation."""
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
@@ -8,9 +8,9 @@ from lib import (CARIB, countries, INK2, SECTOR_COLORS, SHORT, annual_decomp, ba
                  footer, name, sector_long, sector_lp, show, sidebar_common)
 
 grid, series, agg = sidebar_common(key="rs")
-st.title("Sectors and structural change")
+st.title("Sectors and structural transformation")
 st.caption("Where workers are relative to sector productivity, how sector productivity has moved, and which "
-           "sectors drive the within-sector and structural-change components.")
+           "sectors drive the within-sector and structural-transformation\\* components.")
 
 df = sector_long(grid, series, tuple(agg) if agg else None)
 who = st.selectbox("Economy", [CARIB] + list(countries()), format_func=name, index=0 if agg else 1)
@@ -92,7 +92,7 @@ with c1:
                        pct_of_within=(100 * c["within"] / w).round(0) if w else np.nan)[["label", "contribution_k", "pct_of_within"]],
          caption=f"Within component in {y2}: {w/1000:.2f}k. Contribution of a sector = previous-year share × change in productivity.")
 with c2:
-    st.markdown("**Structural-change component** — change in employment share against productivity level")
+    st.markdown("**Structural-transformation component** — change in employment share against productivity level")
     fig = go.Figure()
     for _, r in c.iterrows():
         fig.add_trace(go.Scatter(x=[100 * (r["s1"] - r["s0"])], y=[r["p1"] / 1000], mode="markers+text",
@@ -107,9 +107,9 @@ with c2:
                 ytitle=f"Productivity level in {y2} (thousand 2020 US$)", legend=False, height=440)
     s = c["struct"].sum()
     show(fig, c.assign(contribution_k=(c["struct"] / 1000).round(3))[["label", "contribution_k"]],
-         caption=f"Structural-change component in {y2}: {s/1000:.2f}k. Bubble size = share of employment. "
+         caption=f"Structural-transformation component in {y2}: {s/1000:.2f}k. Bubble size = share of employment. "
                  "Contribution = final productivity × change in share.")
 if series == "model":
     st.caption("Annual changes in employment shares from the ILO modelled series are interpolated between survey "
                "years. See *Annual decomposition, additive prices* for which years are survey-based.")
-footer()
+footer(st_def=True)

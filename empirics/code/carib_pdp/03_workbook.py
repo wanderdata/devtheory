@@ -74,9 +74,9 @@ def g1_table():
         "Period": w["period"], "Production type": w["type"].map(TYPE_SHORT), "Economy": w["Economy"],
         "Data grade": w["grade"].replace({"pooled": "—"}),
         "Growth (chained)": w["growth_pp_chained"], "Within sectors (chained)": w["within_pp_chained"],
-        "Structural change (chained)": w["struct_pp_chained"],
-        "Structural change (initial-year prices)": w["struct_pp_initial"],
-        "Structural change (final-year prices)": w["struct_pp_final"]})
+        "Structural transformation (chained)": w["struct_pp_chained"],
+        "Structural transformation (initial-year prices)": w["struct_pp_initial"],
+        "Structural transformation (final-year prices)": w["struct_pp_final"]})
     return out.reset_index(drop=True)
 
 

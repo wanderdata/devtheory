@@ -158,7 +158,7 @@ def write_md(results):
                          f"{f(row['emp_growth_pct'], 1)} | {f(row.get('official_growth_pp'))} |")
             L.append("")
         # robustness: structural term side by side
-        L += ["### Robustness: structural-change term (pp/yr) across specifications", "",
+        L += ["### Robustness: structural-transformation term (pp/yr) across specifications", "",
               "Survey column uses the nearest usable survey years as endpoints (shown in brackets); grade-A country-periods only. "
               "Chained prices: one decomposition per year at previous-year prices, averaged over the period (D-032); "
               "its growth column is the mean annual growth rate, so it is not identical in definition to the linear "

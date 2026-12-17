@@ -356,7 +356,16 @@ def dispersion(df):
 
 # ----------------------------------------------------------------- charts ---
 
-def footer(extra=""):
+ST_NOTE = ("\\* Structural transformation: the movement of labour and other resources from lower- to "
+           "higher-productivity activities (McMillan, Rodrik and Sepúlveda 2017). In the decomposition it is the "
+           "term that McMillan and Rodrik (2011) call structural change: the contribution to aggregate labour "
+           "productivity growth of shifts in sectors' employment shares, valued at the sectors' productivity levels. "
+           "It is negative when employment moves toward less productive sectors.")
+
+
+def footer(extra="", st_def=False):
+    if st_def:
+        st.caption(ST_NOTE)
     nc = not_covered()
     credit("Sources: UN Statistics Division, National Accounts Main Aggregates (Jan 2026 upload); "
            "ILOSTAT, employment by economic activity (ILO modelled estimates and national sources), "
@@ -422,7 +431,7 @@ Fixed-base totals are linear averages, (P_T − P_0)/P_0 per year. The chained t
 In chained form the dynamic term is close to zero by construction, so read the static/dynamic split at a
 fixed base.
 
-**Read a structural-change result only where the three treatments agree.** The *Verdict* column classifies
+**Read a structural-transformation result only where the three treatments agree.** The *Verdict* column classifies
 each country-period: positive (or negative) at all three, near zero at all three (|term| < 0.1 pp), same sign
 but different size, or sign depends on the price base. In LAC about a fifth of well-anchored country-periods
 fall in the last group. Pooled regional results are much less sensitive, because noise and relative-price

@@ -264,11 +264,11 @@ def style_edits(body, ids):
     E("In resource and energy economies, extraction", "The exposure is visible in ECLAC's territorial data for the "
       "region:", "Territorial data for the region show this exposure:")
     E("In tourism and services economies, the central issue", "The answer depends on which services, and on whether "
-      "they are tradable and productive enough. For island economies, a services-based path of structural change is "
+      "they are tradable and productive enough. For island economies, a services-based path of structural transformation is "
       "therefore a relevant option.",
       "The answer depends on which services expand. Tradable services with room for productivity growth can play that "
       "role, while most personal and retail services cannot. For island economies with no realistic path into "
-      "large-scale manufacturing, the composition of services growth is the main channel of structural change.")
+      "large-scale manufacturing, the composition of services growth is the main channel of structural transformation.")
     E("In tourism and services economies, the central issue", "and ECLAC's Commission on Geopolitics recommends "
       "improving local retention of rents and diversifying into higher-value forms such as scientific, academic, "
       "volunteer and educational tourism (", "and improving local retention of rents and diversifying into "

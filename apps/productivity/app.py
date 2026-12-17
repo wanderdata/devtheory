@@ -1,4 +1,4 @@
-"""Labour productivity and structural change in Latin America and the Caribbean
+"""Labour productivity and structural transformation in Latin America and the Caribbean
 (Streamlit dashboard).
 
 Run locally:   streamlit run empirics/dashboard/app.py
@@ -30,7 +30,7 @@ pages = {
     ],
     "Baseline (McMillan & Rodrik)": [
         st.Page("views/ref_regional.py", title="Regional productivity", url_path="regional"),
-        st.Page("views/ref_sectors.py", title="Sectors and structural change", url_path="sectors"),
+        st.Page("views/ref_sectors.py", title="Sectors and structural transformation", url_path="sectors"),
         st.Page("views/ref_labour.py", title="Employment", url_path="employment"),
         st.Page("views/ref_country.py", title="Country profile", url_path="country"),
     ],

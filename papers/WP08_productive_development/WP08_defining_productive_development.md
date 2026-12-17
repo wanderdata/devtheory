@@ -13,7 +13,7 @@ This paper proposes a definition of productive development and applies it to 29 
 The findings, each qualified in the text:
 
 1. **The employment rate matters in the short run and much less in the long run.** Productivity and the employment rate have opposite signs in 41–50% of windows, whatever the length of the window. But the employment-rate term's share of the variance of growth of output per working-age person falls from 27% over one-year windows to 8% over twenty-year windows. The dispute between a productivity-only definition and an output-per-working-age-person definition is mostly about short horizons.
-2. **Over 2000–19, productivity within sectors accounts for most growth of output per working-age person.** The median well-anchored country (excluding Cuba and Venezuela) grew 1.63 log points a year. Of this, within-sector productivity accounts for 1.36, structural change for 0.15 and the employment rate for 0.25.
+2. **Over 2000–19, productivity within sectors accounts for most growth of output per working-age person.** The median well-anchored country (excluding Cuba and Venezuela) grew 1.63 log points a year. Of this, within-sector productivity accounts for 1.36, structural transformation for 0.15 and the employment rate for 0.25.
 3. **The mean and the distribution often disagree.** Of 23 well-anchored countries over 2000–19, 7 show an unambiguous improvement (first-order dominance at both price bases). Another 5 improve when lower percentiles are given more weight. In 9 the ladders cross and the verdict is ambiguous: Brazil, Guatemala and Honduras among them, although their means rose. Over 2008–19 no well-anchored country shows an unambiguous improvement.
 4. **Relative prices offset between a quarter and a half of the differences in real productivity growth between sectors.** A sector whose real productivity grew 1 point a year faster than the average saw its relative price fall by 0.27–0.48 points a year, depending on the period (−0.48 for 2000–19, 90% interval −0.62 to −0.29). In construction and in trade, restaurants and hotels, rising relative prices hide part of a fall in real relative productivity when productivity is measured at current prices.
 
@@ -37,7 +37,7 @@ The full statement is in the concept note. Briefly:
 - **Judging a change.** A change is judged by first-order dominance (every percentile at least as high) and by second-order dominance (the cumulative area at least as high at every percentile). Both are required to hold at initial- and final-year prices. These tests come from the literature on poverty and income distribution (Atkinson 1987; Foster and Shorrocks 1988; L140–L141).
 - **Supporting measures:**
   - the incidence curve, giving the change at each percentile (as in Ravallion and Chen 2003, L142);
-  - the exact log decomposition of output per working-age person into within-sector productivity, structural change and the employment rate;
+  - the exact log decomposition of output per working-age person into within-sector productivity, structural transformation and the employment rate;
   - threshold indices below a productivity line (Foster, Greer and Thorbecke 1984, L143).
 
 **Price windfalls.** At constant prices, a rise in export prices does not raise measured output. It does raise income, and that gain is reported separately as the terms-of-trade term.
@@ -56,7 +56,7 @@ The working-age population is ILO employment divided by the employment ratio, so
 
 $$\Delta \ln(Y/W) = \Delta \ln(Y/L) + \Delta \ln(L/W),$$
 
-with $\Delta\ln(Y/L)$ divided between the within-sector and structural-change terms of the period decomposition in proportion to their linear values. The demographic term $\Delta\ln(W/N)$ and the terms-of-trade term are reported beside the sum. The terms-of-trade term is the growth of real gross domestic income over real GDP, with exports deflated by the import price deflator (OQ-62).
+with $\Delta\ln(Y/L)$ divided between the within-sector and structural-transformation terms of the period decomposition in proportion to their linear values. The demographic term $\Delta\ln(W/N)$ and the terms-of-trade term are reported beside the sum. The terms-of-trade term is the growth of real gross domestic income over real GDP, with exports deflated by the import price deflator (OQ-62).
 
 **Horizons.** For the horizon comparison, every window of 1, 5, 10 and 20 years between 1991 and 2024 is used, with official total value added at constant 2020 prices.
 
@@ -76,14 +76,14 @@ where $\pi_i$ and $\pi$ are implicit deflators. The cross-sector slope of the re
 |---|---|
 | Output per working-age person | +1.63 |
 | Within-sector productivity | +1.36 |
-| Structural change | +0.15 |
+| Structural transformation | +0.15 |
 | Employment rate | +0.25 |
 | *Beside the sum:* demographic term | +0.63 |
 | *Beside the sum:* terms of trade | +0.03 |
 
 - **The employment rate.** It rose in 16 of the 22 countries. It moved in the opposite direction to productivity in 9, and was the larger of the two in absolute value in one (Saint Lucia).
 - **Falls in output per working-age person.** It fell in Mexico, the Bahamas, Belize and Jamaica.
-- **Mexico.** Output per working-age person fell 0.22 log points a year. Within-sector productivity fell 0.46, offset in part by structural change (+0.15) and a slightly higher employment rate (+0.09).
+- **Mexico.** Output per working-age person fell 0.22 log points a year. Within-sector productivity fell 0.46, offset in part by structural transformation (+0.15) and a slightly higher employment rate (+0.09).
 - **The demographic dividend.** The working-age share of the population rose in every country (median +0.63 log points a year), so growth of output per person overstates growth of output per working-age person by about that much. The demographic term was larger than the employment-rate term in 16 of the 22 countries. The exceptions (Belize, Chile, the Dominican Republic, Panama, Peru and Uruguay) are the countries where the employment rate rose most.
 
 ### 4.2 Horizons (P25)

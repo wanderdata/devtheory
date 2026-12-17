@@ -15,7 +15,7 @@ st.markdown("**Extension of the baseline.** This is the same year-to-year decomp
             "2. Results are expressed as **contributions to growth (%)**, not dollar differences, so countries "
             "of different size can be compared.\n"
             "3. Years in which **both ends are actual survey years** are marked. Other years rely on ILO "
-            "interpolation of employment shares, which smooths structural change.")
+            "interpolation of employment shares, which smooths structural transformation.")
 
 tuple_agg = tuple(agg) if agg else None
 add, _ = annual_decomp(grid, series, tuple_agg, prices="previous")

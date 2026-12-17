@@ -23,15 +23,15 @@ st.latex(r"\Delta\ln\frac{Y}{PET}=\underbrace{\Delta\ln P}_{\text{output per wor
          r"+\underbrace{\Delta\ln E}_{\text{employment rate}}.")
 st.markdown(
     "The change in output per worker is split by sector, as on the *Period decompositions* page, into growth "
-    "within sectors at initial employment shares and structural change, the shift of employment between sectors "
+    "within sectors at initial employment shares and structural transformation\\*, the shift of employment between sectors "
     "(itself the sum of a static and a dynamic term):")
 st.latex(r"\Delta P=\underbrace{\sum_i s_{i,0}\,\Delta p_i}_{\text{within}}"
          r"+\underbrace{\sum_i p_{i,0}\,\Delta s_i}_{\text{static}}"
          r"+\underbrace{\sum_i \Delta p_i\,\Delta s_i}_{\text{dynamic}}.")
 st.markdown(
     "The shift-share terms are in levels and have no exact log form, so each, as a share of $P_0$, is multiplied by the same factor, "
-    "$\\Delta\\ln P\\,/\\,(\\Delta P/P_0)$, so that within and structural change add up to $\\Delta\\ln P$. The chart therefore shows three terms "
-    "that sum to the growth of output per working-age person: within-sector productivity, structural change and "
+    "$\\Delta\\ln P\\,/\\,(\\Delta P/P_0)$, so that within and structural transformation add up to $\\Delta\\ln P$. The chart therefore shows three terms "
+    "that sum to the growth of output per working-age person: within-sector productivity, structural transformation and "
     "the employment rate, in log points per year. Value added is at initial-year prices of each period. Two "
     "further terms are shown in the data table but are not part of this sum: the change in the working-age share "
     "of the population, $\\Delta\\ln(PET/N)$, which added to the total gives the growth of output per person, and the gain "
@@ -50,7 +50,7 @@ x = t[(t["period"] == per) & (t["grade"].isin(grades))].sort_values("ypw_pp")
 labels = [f"{r.country}  ·  {r.grade}" for r in x.itertuples()]
 fig = go.Figure()
 for col, lab, color in [("within_pp", "Within-sector productivity", C_WITHIN),
-                        ("struct_pp", "Structural change", C_STRUCT),
+                        ("struct_pp", "Structural transformation", C_STRUCT),
                         ("emprate_pp", "Employment rate", C_EMP)]:
     fig.add_trace(go.Bar(y=labels, x=x[col], name=lab, orientation="h", marker=dict(color=color),
                          hovertemplate="%{y}<br>" + lab + ": %{x:.2f}<extra></extra>"))
@@ -112,4 +112,4 @@ with st.expander("Definitions and limits"):
         "Positive when export prices rose relative to import prices.\n"
         "- The employment rate for recent years, and for countries with few surveys, is modelled by the ILO, so "
         "the employment-rate term for those cases is partly a model result (see the grades).")
-footer("ILOSTAT population by sex (UN estimates), downloaded 2026-11-12; World Bank WDI, population aged 65+ (% of total).")
+footer("ILOSTAT population by sex (UN estimates), downloaded 2026-11-12; World Bank WDI, population aged 65+ (% of total).", st_def=True)

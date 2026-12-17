@@ -4,6 +4,18 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-17 — Session 44: structural change renamed structural transformation
+
+**Prompt (user):** change the term structural change to structural transformation on GitHub and in the app, with an asterisk explaining it, following Rodrik if that makes sense; review first, then deploy.
+
+**Done:** rename across apps, report scripts, papers and notes, with citation titles, quotations, paths and registers left as they were (D-103); definition note on six app pages, in the Graph 1 note and in WP05 and WP06; L236 added (McMillan, Rodrik and Sepúlveda 2017); carib_pdp and lp pipelines rerun.
+
+**Key results:** 42 files changed; outputs differ from the previous commit only in labels; tests pass; AppTest runs the six pages without exceptions.
+
+**What failed:** the first pass missed two occurrences split across source lines and renamed two cited titles (Ngai and Pissarides; Comin, Lashkari and Mestieri); both found in review and fixed before commit. The Word report (Draft 6, not in the repository) still uses the old term.
+
+---
+
 ## 2026-12-16 — Session 43: histories of drivers before and after entry (WP11 v0.3)
 
 **Prompt (user):** whether ENOE can follow workers across the arrival of the platform; then, confirmed moves as a robustness check, the previous job and second jobs as extensions, and a candid view of what would not pass at a good journal.

@@ -3,12 +3,12 @@ import streamlit as st
 from lib import countries, footer, load_labour, not_covered, scope, scope_info
 
 info = scope_info()
-st.title(f"Labour productivity and structural change: {info['label']}")
+st.title(f"Labour productivity and structural transformation: {info['label']}")
 st.markdown("**Paul Wander** · Division of Production, Productivity and Management, UN-ECLAC")
 other = "Caribbean" if scope() == "lac" else "Latin America and the Caribbean"
 st.markdown(
     f"""
-Sectoral labour productivity and structural change for {info['blurb']}, 1991–2024: **{len(countries())}
+Sectoral labour productivity and structural transformation\\* for {info['blurb']}, 1991–2024: **{len(countries())}
 countries with sector employment data**. The data are built from UN national accounts (value added by sector)
 and ILO employment by economic activity. The full method is in the devtheory working paper WP05.
 
@@ -18,18 +18,18 @@ Caribbean and the Caribbean; you are now viewing **{info['label']}** (switch to 
 The dashboard has two separate parts.
 
 **Baseline analysis (following McMillan & Rodrik).** The standard analysis of productivity and structural
-change, following McMillan and Rodrik (2011), with a labour-market complement:
+transformation, following McMillan and Rodrik (2011), with a labour-market complement:
 - productivity levels, rankings and annual change;
 - the annual within/between decomposition (McMillan–Rodrik);
 - relative sector productivity and employment shares, and sector productivity trends;
-- sector contributions to the within-sector and structural-change components;
+- sector contributions to the within-sector and structural-transformation components;
 - the employment rate and its split into participation and unemployment;
 - one-page country profiles.
 
 **Extended analysis.** Additions to the baseline, described on each page:
 - multi-year decompositions graded by how close their endpoints are to real survey years;
 - three price bases for those decompositions (initial-year, chained, final-year), with a note on how each can fail and a verdict on whether each result holds across all three;
-- static and dynamic parts of structural change;
+- static and dynamic parts of structural transformation;
 - robustness checks;
 - the McMillan–Rodrik regression slope;
 - productivity dispersion across sectors;
@@ -50,4 +50,4 @@ change, following McMillan and Rodrik (2011), with a labour-market complement:
 if load_labour() is None:
     st.info("Output per hour and the employment-rate charts need ILO labour-market series. They show "
             "\"data pending\" until those files are added.")
-footer()
+footer(st_def=True)

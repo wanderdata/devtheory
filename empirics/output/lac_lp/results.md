@@ -178,7 +178,7 @@ Terms are contributions to average annual labour-productivity growth, in percent
 | Paraguay | C | 1.77 | 1.58 | **0.20** | 0.57 | -0.38 | 2.4 | 1.72 |
 | Suriname | C | 1.10 | 0.90 | **0.19** | 1.48 | -1.28 | 3.0 | 1.08 |
 
-### Robustness: structural-change term (pp/yr) across specifications
+### Robustness: structural-transformation term (pp/yr) across specifications
 
 Survey column uses the nearest usable survey years as endpoints (shown in brackets); grade-A country-periods only. Chained prices: one decomposition per year at previous-year prices, averaged over the period (D-032); its growth column is the mean annual growth rate, so it is not identical in definition to the linear average used by the fixed-base columns.
 
@@ -468,7 +468,7 @@ Survey column uses the nearest usable survey years as endpoints (shown in bracke
 | Nicaragua | C | 0.77 | 0.74 | **0.03** | 0.24 | -0.21 | 2.7 | 0.58 |
 | Suriname | C | 1.10 | 0.80 | **0.30** | 1.49 | -1.19 | 3.0 | 1.08 |
 
-### Robustness: structural-change term (pp/yr) across specifications
+### Robustness: structural-transformation term (pp/yr) across specifications
 
 Survey column uses the nearest usable survey years as endpoints (shown in brackets); grade-A country-periods only. Chained prices: one decomposition per year at previous-year prices, averaged over the period (D-032); its growth column is the mean annual growth rate, so it is not identical in definition to the linear average used by the fixed-base columns.
 

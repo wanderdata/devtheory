@@ -1,6 +1,6 @@
 """Step 02: SVG figures for graphs that Excel cannot draw clearly (Graph 1).
 
-Graph 1: within-sector and structural change terms of labour productivity growth
+Graph 1: within-sector and structural transformation terms of labour productivity growth
 (percentage points per year, chained previous-year prices) by country and pooled by
 production type, 2000-2019 and 2019-2024. Bars for grade C country-periods (both period
 ends more than two years from a usable survey year) are drawn pale; a 'b' marks rows whose
@@ -102,7 +102,7 @@ def graph1(g1):
             if r["agreement"] == "sign depends on price base":
                 az.text(ZLIM[1] - 0.04, y, "b", ha="right", va="center", fontsize=7.5, color=INK, fontweight="bold")
         ax.set_title("Decomposition", fontsize=7.5, color=MUTED, pad=3)
-        az.set_title("Structural change", fontsize=7.5, color=MUTED, pad=3)
+        az.set_title("Structural transformation", fontsize=7.5, color=MUTED, pad=3)
         x0 = ax.get_position().x0
         x1 = az.get_position().x1
     axes[0].set_yticks(ys)
@@ -125,7 +125,7 @@ def graph1(g1):
     handles = [plt.Rectangle((0, 0), 1, 1, color=WITHIN), plt.Rectangle((0, 0), 1, 1, color=STRUCT),
                plt.Line2D([], [], marker="D", ms=4, color=INK, lw=0),
                plt.Rectangle((0, 0), 1, 1, color=WITHIN, alpha=0.35)]
-    fig.legend(handles, ["Within sectors", "Structural change", "Total growth",
+    fig.legend(handles, ["Within sectors", "Structural transformation", "Total growth",
                          "Modelled employment only (pale)"],
                loc="upper center", ncol=4, frameon=False, fontsize=8, bbox_to_anchor=(0.6, 1.0),
                handlelength=1.2, columnspacing=1.2)
