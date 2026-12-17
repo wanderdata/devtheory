@@ -1,0 +1,15 @@
+measure,est,se,n
+"App trips on a weekday, thousands",156.429,6.911972,1395
+"Street and rank taxi trips on a weekday, thousands",1480.033,25.775812,13855
+"All trips on a weekday, thousands",34565.491,,329580
+"Persons 6+ who used an app taxi on the weekday, %",0.575719,0.023663,1005
+"App share of taxi trips, weekday, %",9.56171,0.406231,15246
+"Combined with public transport, % of app trips",8.395812,0.672262,2739
+"Mean cost of a app trip, pesos",87.271616,2.079332,2171
+"Mean distance of app trips between districts, km",8.056161,0.224863,1641
+"Combined with public transport, % of street trips",22.165631,0.516865,25835
+"Mean cost of a street trip, pesos",46.691318,0.568403,16806
+"Mean distance of street trips between districts, km",5.842259,0.082607,9526
+"App share of spending on taxi trips, %",20.379901,,18977
+Public-transport trips in the transit penalty,96598.0,,96598
+Elasticity of their duration to distance,0.533723,,96598

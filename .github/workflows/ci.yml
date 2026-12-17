@@ -34,5 +34,7 @@ jobs:
         run: python empirics/code/sti_gov/run_all.py
       - name: Rebuild ride-hailing platform estimates and model (WP11, D-093)
         run: python empirics/code/ride_hailing/run_all.py
+      - name: Rebuild app-taxi report (WP12, D-106)
+        run: python empirics/code/app_taxis/run_all.py
       - name: Compare rebuilt outputs with committed outputs
         run: python scripts/check_outputs.py

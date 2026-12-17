@@ -255,3 +255,28 @@ def test_published_histories():
     assert q("entries into any driving from a formal job", "any_F_keep_second") == [0.21, 0.09, 0.39]
     p = pd.read_csv(out / "pay_change.csv").set_index(["variable", "movers_from"])
     assert p.loc[("log hourly pay", "all"), ["movers", "with_both"]].tolist() == [9220, 4931]
+
+
+def test_bounds_and_groups_of_cities():
+    ts = load("03f_trends_space")
+    rng = np.random.default_rng(0)
+    draws = np.column_stack([rng.normal(1.0, 0.1, 4000), np.full(4000, 0.2)])
+    lo0, hi0, a0, b0 = ts.bounds(1.0, 0.2, draws, 0.0)
+    lo1, hi1, a1, b1 = ts.bounds(1.0, 0.2, draws, 1.0)
+    assert (lo0, hi0) == (1.0, 1.0) and (lo1, hi1) == pytest.approx((0.6, 1.4))
+    assert a1 == pytest.approx(a0 - 0.4) and b1 == pytest.approx(b0 + 0.4)
+    D = np.array([[0, 100, 240, 900], [100, 0, 140, 900], [240, 140, 0, 900], [900, 900, 900, 0]], float)
+    g = ts.groups(D, 150)
+    assert g[0] == g[1] == g[2] != g[3]
+    assert ts.km(np.array([19.43, 20.68]), np.array([-99.13, -103.35]))[0, 1] == pytest.approx(460, abs=10)      # Mexico City to Guadalajara
+
+
+def test_published_trend_and_space_checks():
+    """Numbers quoted in section 5.6 of the paper."""
+    import pandas as pd
+    out = CODE.parents[2] / "empirics" / "output" / "ride_hailing"
+    t = pd.read_csv(out / "trend_bounds.csv").set_index(["outcome", "M"])
+    assert t.loc[("driver", 0.0), ["est", "lo", "hi"]].round(2).tolist() == [0.23, 0.16, 0.32]
+    assert t.loc[("driver", 1.0), "smallest_M_with_zero"] == 1.15 and t.loc[("driver_ed12", 1.0), "smallest_M_with_zero"] == 0.70
+    s = pd.read_csv(out / "space_checks.csv")
+    assert (s.loc[s["outcome"].isin(["driver", "driver_ed12"]), "verdict"] == "supported").all()

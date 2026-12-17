@@ -77,3 +77,23 @@ The full INEGI methodology book (*Fuentes y metodologías, año base 2018*, 688 
 INEGI's MEITEF tabulados (480 xlsx files, 2005Q1–2026Q1, updated 2026-09-03) are kept unmodified as `inegi_meitef_base2018_tabulados_2005q1-2026q1.zip` (125 MB, SHA-256 `d1ef95e826b083f5a769da12c08607511d90296ad642cb3581b0bfff4a636678`) in the uncommitted `empirics/data/raw/inegi/`, and as the asset of release `inegi-meitef` of this repository (asset `tabulados_MEITEF.zip`, created by the user), from which `00_meitef.py` downloads it when it is missing. The tables by state within each activity repeat the figures of the tables by activity within each state and are not read; activity totals match the sum of activities to 1e-7 and the states sum to the national total. State GDP is read by `empirics/code/enoe/states/gdp.py`; the 32 states add up to the national total in every year (maximum relative difference 4e-16).
 
 The Google Trends files are used by WP11 (`empirics/code/ride_hailing/03c_searches.py`, D-098). Trends reports a share of all searches in a place, from a sample and with added noise, and scales each download so that its highest value is 100; it compares at most five lines, so every file contains Mexico City, which links the files. A value of 0 means too few searches to report, not none, and `<1` is a value between 0 and 1. The first set of files was typed with spaces around the minus sign, which Trends does not read as an exclusion: their Mexico City line has a correlation of 0.99 with `uber eats` in `uber_terms_cdmx.csv` from September 2016 and is zero in every month from 2012 to August 2016. They are kept as the series of delivery searches. In files 7 and 8 of that set an isolated month before 2012 takes the value 100, so one point is worth 3 and 6 points of the linked scale; these states are flagged `delivery_coarse` in the output.
+
+## Files not in the repository: travel survey of the Valley of Mexico (WP12)
+
+INEGI, Encuesta Origen-Destino en Hogares de la ZMVM 2017, from <https://www.inegi.org.mx/programas/eod/2017/>, attached by the user on 2026-12-17. The files are microdata and stay in the uncommitted `empirics/data/raw/eod2017/`; `empirics/code/app_taxis/` reads them there. The district polygons (`distritos/PSIG_186_DTTO.*`) come from `Final.zip` in the public repository `diegoquintanar/estratos_EOD`, which states neither their producer nor a licence; a simplified copy is committed as `empirics/output/app_taxis/districts.geojson`.
+
+| File | Content | SHA-256 |
+|---|---|---|
+| `TVIAJE.DBF` | trips | `3914219e4a885051d9bcfbfb422ed1d4335eaf3738db95b372a7ce7c5ad5035a` |
+| `TTRANSPORTE.DBF` | stages of trips | `0ebda67ee80c403eb82f38e5bfec16005394b700c0544b70195f0fb6120c50d1` |
+| `TSDEM.DBF` | persons | `b6e736e223a3b9170164acd4e5908356db393991b53bd9021bb94da84f3b89a7` |
+| `THOGAR.DBF` | households | `5217c005463e1047cafc4c383985172b6d38f4c52a295b6e0d54c2b7d71eb6ba` |
+| `TVIVIENDA.DBF` | dwellings | `79c8125c51ecf52c8a3ef237df1540056b464ac91d4e11e8043301c543680ee8` |
+| `TCAT_DISTRITOS.DBF` | districts | `ba129da14b6fd3d8bccd1ea17df67eecf4218c0c5fab4306f9fc872b530ef9cf` |
+| `TCAT_MUNICIPIOS.DBF` | municipalities | `a8285b7d8583c11a6609e964ef9e0cff61e743a2927bcd0404bdcf0f1017290d` |
+| `TCAT_ESTACIONES.DBF` | stations | `65d84273cce1a10f98b0b94b74f27ead8d6e7b4d852c6d6dc001a4c8b19a396a` |
+| `fd_eod_2017.xlsx` | description of files | `450432be38250f1e158663091a41de5d2522f1e0d397c98605317e35ed969d05` |
+| `distritos/PSIG_186_DTTO.shp` | district polygons | `af3980ee2a959619379005dfb0503c4642e9371baf9655345fba3c9728181509` |
+| `distritos/PSIG_186_DTTO.dbf` | district polygons | `c2d598ac865bfd0f490c0726ad0f202a6b9bb6f42e673045554e087624962fa6` |
+| `distritos/PSIG_186_DTTO.shx` | district polygons | `e36a6f67147f18d65f85802090c75ebf36a5523483e69ad8e21309979e225da6` |
+| `distritos/PSIG_186_DTTO.prj` | district polygons | `db708912d14ad1ab84ec61604c667fdc25968fc1a35e5c56cd146d3f45a3c441` |

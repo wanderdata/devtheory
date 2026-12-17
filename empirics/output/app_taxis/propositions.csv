@@ -1,0 +1,5 @@
+proposition,estimand,est,lo,hi,se,p,limit,n,verdict,p_holm
+P61,"High less low stratum, app trips per 100 trips",1.060112,0.843689,1.276535,0.131572,0.0,0.25,490991,supported,0.0
+P62,"One standard deviation of the transit penalty, app trips per 100 trips",0.051105,0.027134,0.075076,0.014573,0.000453,0.057086,490991,supported,0.000907
+P63,"Women less men, night less day, app share of taxi trips (points)",1.245174,-1.75647,4.246818,1.824819,0.495015,3.0,26836,inconclusive,0.495015
+P64,"App less other taxi, log cost of a trip of the same length",0.23359,0.208503,0.258678,0.015252,0.0,-0.05,17137,rejected,0.0

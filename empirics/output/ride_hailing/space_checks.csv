@@ -1,0 +1,25 @@
+check,outcome,entered,comparison,dropped,est,lo,hi,mde,pretrend_ok,verdict
+a. without comparison cities within 100 km of a served city,driver,24,6,Tlaxcala;Pachuca,0.20967958994657976,0.12551975187944742,0.28433795741161755,0.12419353416306639,True,supported
+a. without comparison cities within 100 km of a served city,driver_ed12,24,6,Tlaxcala;Pachuca,6.140758466884552,4.047332917980098,8.011474394476659,3.024342092364066,True,supported
+a. without comparison cities within 100 km of a served city,driver_lnw,24,6,Tlaxcala;Pachuca,0.026640978614762712,-0.015923301137903252,0.06844411382086459,0.06305032073808192,True,rejected
+a. without comparison cities within 100 km of a served city,formal,24,6,Tlaxcala;Pachuca,0.8292283402274171,-0.1477423032911573,1.7980483648587704,1.4657305408300139,False,not interpretable (pre-trend)
+a. without comparison cities within 100 km of a served city,emp,24,6,Tlaxcala;Pachuca,0.36872306844180036,-0.3602794213978516,1.1295066699163103,1.1143731246294766,True,inconclusive
+a. without comparison cities within 100 km of a served city,emp_women,24,6,Tlaxcala;Pachuca,0.20509140741325055,-0.6556470548031733,1.1116603819594917,1.3501577701535235,True,inconclusive
+b. without northern cities,driver,16,7,Monterrey;Chihuahua;Tampico;Saltillo;Tijuana;Culiacán;Hermosillo;Durango;La Paz,0.19983848568837492,0.10268224660585162,0.29182271214422356,0.1418880878278309,True,supported
+b. without northern cities,driver_ed12,16,7,Monterrey;Chihuahua;Tampico;Saltillo;Tijuana;Culiacán;Hermosillo;Durango;La Paz,4.641872032335189,2.0286196438921835,6.76070312420657,3.5860631653965576,True,supported
+b. without northern cities,driver_lnw,16,7,Monterrey;Chihuahua;Tampico;Saltillo;Tijuana;Culiacán;Hermosillo;Durango;La Paz,0.01841976873768187,-0.03094297496051948,0.06685868516350113,0.0726642459195009,True,rejected
+b. without northern cities,formal,16,7,Monterrey;Chihuahua;Tampico;Saltillo;Tijuana;Culiacán;Hermosillo;Durango;La Paz,1.0501763311537007,0.13049367391843034,1.966301317146326,1.3824369425956706,False,not interpretable (pre-trend)
+b. without northern cities,emp,16,7,Monterrey;Chihuahua;Tampico;Saltillo;Tijuana;Culiacán;Hermosillo;Durango;La Paz,0.16997951232474337,-0.5942205929014488,0.8738182364375279,1.1290983633079101,True,inconclusive
+b. without northern cities,emp_women,16,7,Monterrey;Chihuahua;Tampico;Saltillo;Tijuana;Culiacán;Hermosillo;Durango;La Paz,0.18947077890325115,-0.6842958736279153,0.9875829249191924,1.2742484003150878,True,inconclusive
+"c. without comparison cities in Guerrero, Oaxaca and Chiapas",driver,24,5,Acapulco;Tuxtla Gutiérrez;Oaxaca,0.2327714214120145,0.1466318306017621,0.32111764115827046,0.1309790137239341,True,supported
+"c. without comparison cities in Guerrero, Oaxaca and Chiapas",driver_ed12,24,5,Acapulco;Tuxtla Gutiérrez;Oaxaca,5.043526984993164,2.289475637121151,7.767138423792552,4.20293515704703,True,supported
+"c. without comparison cities in Guerrero, Oaxaca and Chiapas",driver_lnw,24,5,Acapulco;Tuxtla Gutiérrez;Oaxaca,0.010169480888085803,-0.026194580901886564,0.05016708824686169,0.05925789474698018,True,rejected
+"c. without comparison cities in Guerrero, Oaxaca and Chiapas",formal,24,5,Acapulco;Tuxtla Gutiérrez;Oaxaca,0.36567445317133296,-0.548193571806216,1.36922517376834,1.4670364630945663,False,not interpretable (pre-trend)
+"c. without comparison cities in Guerrero, Oaxaca and Chiapas",emp,24,5,Acapulco;Tuxtla Gutiérrez;Oaxaca,-0.2514340830970069,-0.9752052118438836,0.5369549721898738,1.150340600487649,True,inconclusive
+"c. without comparison cities in Guerrero, Oaxaca and Chiapas",emp_women,24,5,Acapulco;Tuxtla Gutiérrez;Oaxaca,-0.4540901349152766,-1.240754048860983,0.37498371271596254,1.2367272481602258,True,rejected
+d. groups of nearby cities resampled,driver,24,8,,0.2217113432276148,0.14600443708558491,0.29162773735337766,0.11072488029921937,True,supported
+d. groups of nearby cities resampled,driver_ed12,24,8,,5.470332426950681,2.838167940061965,8.310370753604436,4.144784609514527,True,supported
+d. groups of nearby cities resampled,driver_lnw,24,8,,0.021841054141435827,-0.012651596881665625,0.05991860615697186,0.054434523797389785,True,rejected
+d. groups of nearby cities resampled,formal,24,8,,0.9173578929599124,0.157222167809288,1.7392163921076629,1.1891151314916155,False,not interpretable (pre-trend)
+d. groups of nearby cities resampled,emp,24,8,,0.18178498170765123,-0.539357372705577,1.0309805319102874,1.2186307946534396,True,inconclusive
+d. groups of nearby cities resampled,emp_women,24,8,,0.07308466323309733,-0.6727973221054327,1.0254814536543095,1.3088935378417197,True,inconclusive

@@ -8,6 +8,7 @@
 | `03c_searches.py` | Google Trends searches for the platform by state, linked to one scale, with checks against the launch dates and the survey proxy |
 | `03d_search_checks.py` | Checks of addendum 2: launch dates from searches, effects against searches across cities, estimates without the delivery period |
 | `03e_histories.py` | Analyses of addendum 3: confirmed moves, previous job, second jobs, attrition |
+| `00_geo.py`, `03f_trends_space.py` | City coordinates (run once); checks of addendum 4: departures from parallel trends, nearby cities, regions, spatial correlation |
 | `platform_model.py`, `04_model.py` | The model, its calibration and simulations |
 | `05_report.py`, `06_figures.py` | Generated tables; figures of the paper |
 | `did_lib.py` | Imputation estimator, city bootstrap, randomisation inference |

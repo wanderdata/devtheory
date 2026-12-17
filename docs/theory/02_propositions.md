@@ -105,7 +105,7 @@ Decision rules are in the WP11 plan. Intervals are 90%.
 | P58 | Entry reduces formal employment. | WP11 plan | interval below 0 | lower end > −0.5 points | Not interpretable (2026-12-15): pre-trend test fails; estimate +0.92 (0.12 to 1.76) |
 | P59 | Entry raises the employment rate. | WP11 plan | interval above 0 | upper end < 0.5 points | Inconclusive (2026-12-15): +0.18 points (−0.51 to 0.89), MDE 1.08 |
 | P60 | Entry raises the employment rate of women. | WP11 plan | interval above 0 | upper end < 0.5 points | Inconclusive (2026-12-15): +0.07 points (−0.74 to 0.91), MDE 1.26 |
-| P61 | Use of app taxis rises with socioeconomic level, for people alike in sex, age, car ownership and trip. | WP12 plan | interval above 0 | upper end < 0.25 app trips per 100 trips | Not tested |
-| P62 | App taxis are used more where public transport is slower. | WP12 plan | interval above 0 | upper end < 10% of mean use | Not tested |
-| P63 | Women prefer app taxis to other taxis at night more than by day, relative to men. | WP12 plan | interval above 0 | upper end < 3 points | Not tested |
-| P64 | An app trip costs less than another taxi trip of the same length. | WP12 plan | interval below 0 | lower end > −0.05 log points | Not tested |
+| P61 | Use of app taxis rises with socioeconomic level, for people alike in sex, age, car ownership and trip. | WP12 plan | interval above 0 | upper end < 0.25 app trips per 100 trips | Supported (2026-12-17): +1.06 app trips per 100 (0.84 to 1.28), mean 0.57 |
+| P62 | App taxis are used more where public transport is slower. | WP12 plan | interval above 0 | upper end < 10% of mean use | Supported (2026-12-17): +0.05 per 100 for one s.d. of slowness (0.03 to 0.08) |
+| P63 | Women prefer app taxis to other taxis at night more than by day, relative to men. | WP12 plan | interval above 0 | upper end < 3 points | Inconclusive (2026-12-17): +1.2 points (−1.8 to 4.2) |
+| P64 | An app trip costs less than another taxi trip of the same length. | WP12 plan | interval below 0 | lower end > −0.05 log points | Rejected (2026-12-17): +0.23 log points (0.21 to 0.26), app dearer |
