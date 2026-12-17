@@ -11,8 +11,8 @@ grid = st.sidebar.radio("Sector grid", ["A · 7 sectors", "B · 5 sectors (servi
 price = price_choice(key="pp")
 st.title("Period decompositions")
 st.markdown("**Extension of the baseline.** The baseline decomposes year-to-year changes. Here, growth over "
-            "multi-year periods is decomposed into within-sector growth and structural change, and structural "
-            "change is split into its **static** and **dynamic** parts. Each country-period is **graded** by "
+            "multi-year periods is decomposed into within-sector growth and structural transformation\\*, and structural "
+            "transformation is split into its **static** and **dynamic** parts. Each country-period is **graded** by "
             "whether its endpoints are close to real survey years. Terms are contributions to average annual "
             "productivity growth, in percentage points per year. "
             f"Price base now: **{PRICE_BASES[price]}** (change it in the sidebar).")
@@ -64,7 +64,7 @@ show(fig, x[[c for c in cols if c in x.columns]].round(2),
              "chain-linked constant-price total, a check on the price base.")
 
 # ---- robustness across price bases and specifications
-st.subheader("Structural-change term across price bases and specifications")
+st.subheader("Structural-transformation term across price bases and specifications")
 st.caption("Grade A and B country-periods for the selected period. A result that keeps its sign and rough "
            "size across all markers does not depend on the price base or the employment source; one that "
            "flips should not be read as a finding. The verdict for each country is in the table above.")
@@ -92,11 +92,11 @@ for i, (sp, g) in enumerate(rb.groupby("spec", sort=False)):
                                          line=dict(color="white", width=1)),
                              hovertemplate="%{y}: %{x:.2f} pp/yr<extra>" + sp + "</extra>"))
 fig.add_vline(x=0, line=dict(color="#c3c2b7"))
-base_layout(fig, xtitle="structural-change term, pp per year", height=140 + 26 * rb["country"].nunique())
+base_layout(fig, xtitle="structural-transformation term, pp per year", height=140 + 26 * rb["country"].nunique())
 fig.update_yaxes(categoryorder="array", categoryarray=order)
 fig.update_layout(legend=dict(orientation="h", y=1.0, yanchor="bottom"))
 show(fig, rb.pivot_table(index="country", columns="spec", values="struct_pp").round(2).reset_index())
 if "GUY" in set(m["iso3"]):
     st.caption("Guyana is a special case: its structural term is almost entirely dynamic and very sensitive to "
                "the price base, and oil dominates 2019–24 (compare the excluding-mining marker).")
-footer()
+footer(st_def=True)

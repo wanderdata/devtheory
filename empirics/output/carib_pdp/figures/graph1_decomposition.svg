@@ -896,7 +896,7 @@ L 286.789541 374.4
     <text style="font-weight: 700; font-size: 7.5px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: end; fill: #191919" x="285.578752" y="349.755" transform="rotate(-0 285.578752 349.755)">b</text>
    </g>
    <g id="text_37">
-    <text style="font-size: 7.5px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="256.519817" y="53.16" transform="rotate(-0 256.519817 53.16)">Structural change</text>
+    <text style="font-size: 7.5px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="256.519817" y="53.16" transform="rotate(-0 256.519817 53.16)">Structural transformation</text>
    </g>
   </g>
   <g id="axes_3">
@@ -1695,7 +1695,7 @@ L 456.3 374.4
 " style="fill: none; stroke: #666666; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_53">
-    <text style="font-size: 7.5px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="426.030275" y="53.16" transform="rotate(-0 426.030275 53.16)">Structural change</text>
+    <text style="font-size: 7.5px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="426.030275" y="53.16" transform="rotate(-0 426.030275 53.16)">Structural transformation</text>
    </g>
    <g id="text_54">
     <text style="font-weight: 700; font-size: 7px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: end; fill: #ffffff" x="454.786514" y="100.03" transform="rotate(-0 454.786514 100.03)">1.9ᵃ</text>
@@ -1722,31 +1722,31 @@ L 456.3 40.32
   </g>
   <g id="legend_1">
    <g id="patch_106">
-    <path d="M 106.900625 13.2 
-L 116.500625 13.2 
-L 116.500625 7.6 
-L 106.900625 7.6 
+    <path d="M 94.198125 13.2 
+L 103.798125 13.2 
+L 103.798125 7.6 
+L 94.198125 7.6 
 z
 " style="fill: #257de0; stroke: #257de0; stroke-linejoin: miter"/>
    </g>
    <g id="text_58">
-    <text style="font-size: 8px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: start" x="122.900625" y="13.2" transform="rotate(-0 122.900625 13.2)">Within sectors</text>
+    <text style="font-size: 8px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: start" x="110.198125" y="13.2" transform="rotate(-0 110.198125 13.2)">Within sectors</text>
    </g>
    <g id="patch_107">
-    <path d="M 179.280625 13.2 
-L 188.880625 13.2 
-L 188.880625 7.6 
-L 179.280625 7.6 
+    <path d="M 166.578125 13.2 
+L 176.178125 13.2 
+L 176.178125 7.6 
+L 166.578125 7.6 
 z
 " style="fill: #f47230; stroke: #f47230; stroke-linejoin: miter"/>
    </g>
    <g id="text_59">
-    <text style="font-size: 8px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: start" x="195.280625" y="13.2" transform="rotate(-0 195.280625 13.2)">Structural change</text>
+    <text style="font-size: 8px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: start" x="182.578125" y="13.2" transform="rotate(-0 182.578125 13.2)">Structural transformation</text>
    </g>
    <g id="line2d_166">
-    <path d="M 261.900625 10.4 
-L 266.700625 10.4 
-L 271.500625 10.4 
+    <path d="M 274.603125 10.4 
+L 279.403125 10.4 
+L 284.203125 10.4 
 " style="fill: none"/>
     <defs>
      <path id="m85fcc1f091" d="M -0 2.828427 
@@ -1757,22 +1757,22 @@ z
 " style="stroke: #191919; stroke-linejoin: miter"/>
     </defs>
     <g>
-     <use xlink:href="#m85fcc1f091" x="266.700625" y="10.4" style="fill: #191919; stroke: #191919; stroke-linejoin: miter"/>
+     <use xlink:href="#m85fcc1f091" x="279.403125" y="10.4" style="fill: #191919; stroke: #191919; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="text_60">
-    <text style="font-size: 8px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: start" x="277.900625" y="13.2" transform="rotate(-0 277.900625 13.2)">Total growth</text>
+    <text style="font-size: 8px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: start" x="290.603125" y="13.2" transform="rotate(-0 290.603125 13.2)">Total growth</text>
    </g>
    <g id="patch_108">
-    <path d="M 328.199375 13.2 
-L 337.799375 13.2 
-L 337.799375 7.6 
-L 328.199375 7.6 
+    <path d="M 340.901875 13.2 
+L 350.501875 13.2 
+L 350.501875 7.6 
+L 340.901875 7.6 
 z
 " style="fill: #257de0; opacity: 0.35; stroke: #257de0; stroke-linejoin: miter"/>
    </g>
    <g id="text_61">
-    <text style="font-size: 8px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: start" x="344.199375" y="13.2" transform="rotate(-0 344.199375 13.2)">Modelled employment only (pale)</text>
+    <text style="font-size: 8px; font-family: 'Calibri', 'Carlito', sans-serif, 'DejaVu Sans'; text-anchor: start" x="356.901875" y="13.2" transform="rotate(-0 356.901875 13.2)">Modelled employment only (pale)</text>
    </g>
   </g>
  </g>

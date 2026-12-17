@@ -19,7 +19,7 @@ with each country's own sector volume index; employment is summed. Year-to-year
 decompositions at previous-year prices are averaged over each period (chained,
 D-032); the fixed-base versions value the whole period at its initial or final
 year. Because sectors are pooled across countries, a shift of workers between
-countries within a sector counts as within-sector change, not structural change.
+countries within a sector counts as within-sector change, not structural transformation.
 
 Groups. LAC = all scope countries with sector employment except Cuba and Venezuela
 (US$ levels not comparable, D-033). Caribbean = the Caribbean (broad, D-019)
@@ -349,7 +349,7 @@ def figures(pooled, agree, sec):
     short = {"Bolivia (Plurinational State of)": "Bolivia (Plur. State of)",
              "Venezuela (Bolivarian Republic of)": "Venezuela (Bol. Rep. of)"}
     ax.set_yticks(yy, [f"{short.get(c, c)} ({g})" for c, g in zip(a["country"], a["grade"])])
-    ax.set_xlabel("structural-change term, 2000–2019, pp per year")
+    ax.set_xlabel("structural-transformation term, 2000–2019, pp per year")
     ax.grid(axis="x", color=GRID, lw=0.6); ax.set_axisbelow(True)
     ax.legend(frameon=False, loc="lower center", bbox_to_anchor=(0.4, 1.0), ncol=3, fontsize=8)
     fig.tight_layout(); fig.savefig(OUT / "fig2_agreement.png", dpi=180, bbox_inches="tight"); plt.close(fig)

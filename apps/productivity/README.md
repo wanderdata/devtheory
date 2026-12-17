@@ -1,4 +1,4 @@
-# Labour productivity and structural change dashboard: Latin America and the Caribbean
+# Labour productivity and structural transformation dashboard: Latin America and the Caribbean
 
 Paul Wander, Division of Production, Productivity and Management, UN-ECLAC.
 
@@ -21,14 +21,14 @@ Run locally: `pip install -r apps/productivity/requirements.txt && streamlit run
 | Section | Page | Contents |
 |---|---|---|
 | Explainers | Unbalanced growth and the decomposition | A three-sector model (theory note 04) solved live from user controls: employment shares, relative prices, the within/static/dynamic decomposition at chained and fixed prices, and the relative-price slope against the step-09 estimate (D-070) |
-| Baseline analysis (following McMillan & Rodrik) | Regional productivity | Level over time, ranking, annual change, within/structural-change components by year |
-| | Sectors and structural change | Productivity ladder (relative productivity × employment share), sector trends, sector contributions to the within and structural-change components |
+| Baseline analysis (following McMillan & Rodrik) | Regional productivity | Level over time, ranking, annual change, within/structural-transformation components by year |
+| | Sectors and structural transformation | Productivity ladder (relative productivity × employment share), sector trends, sector contributions to the within and structural-transformation components |
 | | Employment | Productivity vs employment-rate quadrants, employment rate, Shapley split into participation and unemployment, unemployment and participation rates |
 | | Country profile | Panels A–I for one country |
 | Extended analysis | Anchored period decompositions | WP05 main results: grades, static/dynamic, robustness |
 | | Annual decomposition, additive prices | Annual decomposition at previous-year prices, survey-year markers, price-base comparison |
 | | Reallocation and productivity gaps | McMillan–Rodrik scatter with weighted slope; dispersion index; hours vs output per hour; relative prices and measured productivity by sector (Baumol slope) |
-| | Output per working-age person | Growth of output per person aged 15+ split into within-sector, structural-change and employment-rate terms; demographic and terms-of-trade terms; how the employment-rate term's weight changes with the horizon (WP08) |
+| | Output per working-age person | Growth of output per person aged 15+ split into within-sector, structural-transformation and employment-rate terms; demographic and terms-of-trade terms; how the employment-rate term's weight changes with the horizon (WP08) |
 | | Ladder of the working-age population | Everyone aged 15+ placed at their sector's output per worker, the non-employed at zero; dominance verdicts at two price bases, incidence curve, threshold indices (WP08) |
 | | Data quality and coverage | Survey timeline, validation, model vs survey shares, grades |
 

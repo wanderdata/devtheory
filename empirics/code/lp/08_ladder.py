@@ -9,7 +9,7 @@ period, as in the main decomposition (D-024, D-035).
 
 1. Terms (terms.csv). For each fixed period, growth of Y/W in log points per year, split
        ln(Y/W) = ln(Y/L) + ln(L/W)
-   with ln(Y/L) divided between the within-sector and structural-change terms of
+   with ln(Y/L) divided between the within-sector and structural-transformation terms of
    05_decompose.py in proportion to their linear values (so the parts add up exactly).
    Two further terms are reported beside, not inside, the volume measure:
      demog_pp  ln(W/N), the working-age share of the population; N from ILOSTAT

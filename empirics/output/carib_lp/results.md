@@ -93,7 +93,7 @@ Terms are contributions to average annual labour-productivity growth, in percent
 | Haiti | C | -0.34 | -0.61 | **0.27** | 0.44 | -0.18 | 2.1 | -0.38 |
 | Suriname | C | 1.10 | 0.90 | **0.19** | 1.48 | -1.28 | 3.0 | 1.08 |
 
-### Robustness: structural-change term (pp/yr) across specifications
+### Robustness: structural-transformation term (pp/yr) across specifications
 
 Survey column uses the nearest usable survey years as endpoints (shown in brackets); grade-A country-periods only. Chained prices: one decomposition per year at previous-year prices, averaged over the period (D-032); its growth column is the mean annual growth rate, so it is not identical in definition to the linear average used by the fixed-base columns.
 
@@ -230,7 +230,7 @@ Survey column uses the nearest usable survey years as endpoints (shown in bracke
 | Haiti | C | -0.34 | -0.59 | **0.24** | 0.36 | -0.12 | 2.1 | -0.38 |
 | Suriname | C | 1.10 | 0.80 | **0.30** | 1.49 | -1.19 | 3.0 | 1.08 |
 
-### Robustness: structural-change term (pp/yr) across specifications
+### Robustness: structural-transformation term (pp/yr) across specifications
 
 Survey column uses the nearest usable survey years as endpoints (shown in brackets); grade-A country-periods only. Chained prices: one decomposition per year at previous-year prices, averaged over the period (D-032); its growth column is the mean annual growth rate, so it is not identical in definition to the linear average used by the fixed-base columns.
 

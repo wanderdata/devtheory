@@ -34,7 +34,7 @@ The project asks four linked questions. Each is broken into sub-questions, and e
 
 | # | Sub-question | What would count as an answer |
 |---|---|---|
-| 4.1 | What are the stylized facts? (TFP stagnation, growth-reducing structural change, premature deindustrialization, informality, firm-size distribution, low complexity, commodity dependence, volatility.) | A documented, sourced fact base. |
+| 4.1 | What are the stylized facts? (TFP stagnation, growth-reducing structural transformation, premature deindustrialization, informality, firm-size distribution, low complexity, commodity dependence, volatility.) | A documented, sourced fact base. |
 | 4.2 | Which candidate explanations are consistent with *all* the facts? | Confronting each theory with the fact base; a ranked diagnosis. |
 | 4.3 | Why does the low-productivity state persist (what makes it an equilibrium)? | Explicit feedback loops / complementarities that make it self-reinforcing. |
 | 4.4 | How does LAC differ from comparators (East Asia, Emerging Europe, resource-rich high-income countries)? | Comparative diagnosis. |

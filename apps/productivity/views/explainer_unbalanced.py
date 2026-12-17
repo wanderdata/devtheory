@@ -168,7 +168,7 @@ st.markdown(
     "every sector, so the static term is zero however much labour moves, and the slowdown appears in the within "
     "term (the employment weights on fast sectors shrink) and in a small negative dynamic term. At year-0 prices "
     "output per worker grows faster in the fast sector, so the same movement of labour registers as "
-    "growth-reducing structural change. With an informal wage gap, the static term at chained prices is negative "
+    "growth-reducing structural transformation. With an informal wage gap, the static term at chained prices is negative "
     "whenever informal employment grows; with a markup, employment growth in R counts as productive reallocation "
     "although only the markup differs.")
 

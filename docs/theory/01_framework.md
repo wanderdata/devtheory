@@ -11,7 +11,7 @@ This is a working draft. It states the framework's building blocks and five idea
 3. Historically, the fastest catch-up combined both at once, through labor-intensive, tradable manufacturing (strand 3; East Asia).
 4. LAC's problem is low and stagnant TFP, with large misallocation, a mass of micro and informal units, early deindustrialization, and commodity-driven volatility (strands 4 and 7).
 
-What the standard account does not do well: (a) it uses *sectors* as the unit of structural change and *firms* as the unit of misallocation, and the two never meet; (b) it treats "good jobs" as a welfare concept rather than a growth concept; (c) it is mostly static; (d) it lacks an explanation of persistence; (e) it ignores the demand side of labor absorption.
+What the standard account does not do well: (a) it uses *sectors* as the unit of structural transformation and *firms* as the unit of misallocation, and the two never meet; (b) it treats "good jobs" as a welfare concept rather than a growth concept; (c) it is mostly static; (d) it lacks an explanation of persistence; (e) it ignores the demand side of labor absorption.
 
 ---
 
@@ -40,13 +40,13 @@ The middle term is invisible both to sector-level shift-share analysis (which se
 
 ## 2. Five ideas
 
-### Idea 1 — Structural change is about *segments*, not only sectors
+### Idea 1 — Structural transformation is about *segments*, not only sectors
 
 **Claim.** In LAC the dominant structural boundary runs between modern and traditional segments *within* industries, not between industries. What looks like "growth-reducing structural change toward services" (McMillan & Rodrik) is largely labor moving from $M$ segments (across manufacturing, mining, utilities, formal services) into $T$ segments (mostly retail, food, personal and transport services, construction). What looks like "industry mix doesn't matter" (IMF 2025) is the same phenomenon seen through formal-firm data, which observes the $M$ segment only.
 
 **Why it matters.** It reconciles tension T1 and redefines the target: the escalator a country needs is *movement from $T$ to $M$*, whatever the industry. A shift into services is not growth-reducing per se; a shift into the $T$ segment of services is.
 
-**Relation to literature.** *Prior art (found 2026-11-02, D-013):* Fentanes & Levy (2024, L101) already show for Mexico, with census data covering formal and informal firms, that the formal–informal composition matters more for TFP than sector composition. Idea 1's remaining contribution is (i) the multi-country version using household surveys, (ii) the explicit reconciliation of McMillan–Rodrik with the IMF industry-mix result, and (iii) the three-way decomposition. Extends Lewis (L002) by placing the traditional sector inside every industry; generalizes the within-manufacturing dualism found by Diao et al. (L051) for Africa; connects structural change to misallocation (L031, L033) by making the segment boundary the main locus of misallocation.
+**Relation to literature.** *Prior art (found 2026-11-02, D-013):* Fentanes & Levy (2024, L101) already show for Mexico, with census data covering formal and informal firms, that the formal–informal composition matters more for TFP than sector composition. Idea 1's remaining contribution is (i) the multi-country version using household surveys, (ii) the explicit reconciliation of McMillan–Rodrik with the IMF industry-mix result, and (iii) the three-way decomposition. Extends Lewis (L002) by placing the traditional sector inside every industry; generalizes the within-manufacturing dualism found by Diao et al. (L051) for Africa; connects structural transformation to misallocation (L031, L033) by making the segment boundary the main locus of misallocation.
 
 ### Idea 2 — The unbundling of the development escalator
 
@@ -115,7 +115,7 @@ Sustained services-led upgrading therefore requires a **tradable engine** that r
 
 **Q3 — Are some jobs better?** Yes — measurably, on five dimensions; for growth the decisive ones are capability building and absorption, because they compound and scale. Private and social value diverge through learning and spillovers, so markets under-supply good jobs.
 
-**Q4 — Why does LAC grow slowly?** Because its economy is locked in a low-$M$ equilibrium sustained by four interlocking loops (Idea 4). Its structural change has been from $M$ to $T$ segments (Idea 1); its escalator unbundled before it reached high income (Idea 2); its job structure under-builds human and managerial capital (Idea 3); and its services cannot absorb labor productively without a broad-based tradable engine (Idea 5).
+**Q4 — Why does LAC grow slowly?** Because its economy is locked in a low-$M$ equilibrium sustained by four interlocking loops (Idea 4). Its structural transformation has been from $M$ to $T$ segments (Idea 1); its escalator unbundled before it reached high income (Idea 2); its job structure under-builds human and managerial capital (Idea 3); and its services cannot absorb labor productively without a broad-based tradable engine (Idea 5).
 
 ---
 

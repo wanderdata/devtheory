@@ -30,4 +30,4 @@ Register IDs: L028–L031, L033–L037, L064, and L041 (IMF 2025).
 ## Gaps
 
 - Most misallocation estimates are static; they say little about *dynamic* losses (learning, capability accumulation) from having the workforce in micro-units.
-- Little integration of misallocation with structural change: the two literatures use different units of analysis.
+- Little integration of misallocation with structural transformation: the two literatures use different units of analysis.

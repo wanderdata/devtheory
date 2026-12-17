@@ -1,4 +1,4 @@
-# WP05 — Structural Change and Labour Productivity in the Caribbean, 1991–2024
+# WP05 — Structural Transformation and Labour Productivity in the Caribbean[^st], 1991–2024
 
 *Draft v0.1, 2026-11-05. Data and method; results are a first pass, not yet interpreted.*
 
@@ -81,12 +81,12 @@ The rules below are in D-023 and applied in code.
 
 ### 2.6 Which employment series: validation of the ILO modelled estimates
 
-The modelled series is complete and has harmonized totals. But between survey years it is ILO interpolation and extrapolation, which smooths employment shares and would bias the structural-change term toward zero. To measure how far it can be trusted, every country with at least two usable survey years was decomposed over non-overlapping pairs of survey years at least four years apart. Each pair was run twice with identical value added: once with survey employment, once with modelled employment ([`validation.md`](../../empirics/output/carib_lp/validation/validation.md)).
+The modelled series is complete and has harmonized totals. But between survey years it is ILO interpolation and extrapolation, which smooths employment shares and would bias the structural-transformation term toward zero. To measure how far it can be trusted, every country with at least two usable survey years was decomposed over non-overlapping pairs of survey years at least four years apart. Each pair was run twice with identical value added: once with survey employment, once with modelled employment ([`validation.md`](../../empirics/output/carib_lp/validation/validation.md)).
 
 | | Grid A | Grid B |
 |---|---|---|
 | Pairs (countries) | 37 (11) | 51 (12) |
-| Correlation of structural-change term, model vs survey | 0.91 | 0.85 |
+| Correlation of structural-transformation term, model vs survey | 0.91 | 0.85 |
 | Median absolute gap in structural term (pp/yr) | 0.14 | 0.11 |
 | Mean absolute gap (pp/yr) | 0.36 | 0.34 |
 | Pairs within 0.5 pp/yr | 81% | 82% |
@@ -170,9 +170,9 @@ The `official_growth_pp` column in each results table reports this check.
 
 With $p_i = Y_i/L_i$, $s_i = L_i/L$ and $P=\sum_i Y_i/L$, following McMillan & Rodrik (2011):
 
-$$P_T - P_0 = \underbrace{\sum_i s_{i,0}\,(p_{i,T}-p_{i,0})}_{\text{within}} + \underbrace{\sum_i p_{i,T}\,(s_{i,T}-s_{i,0})}_{\text{structural change}}$$
+$$P_T - P_0 = \underbrace{\sum_i s_{i,0}\,(p_{i,T}-p_{i,0})}_{\text{within}} + \underbrace{\sum_i p_{i,T}\,(s_{i,T}-s_{i,0})}_{\text{structural transformation}}$$
 
-The structural term splits into a **static** part, $\sum_i p_{i,0}\Delta s_i$, and a **dynamic** part, $\sum_i \Delta p_i\,\Delta s_i$ (de Vries, Timmer & de Vries 2015). Both are always reported, because McMillan and Rodrik's end-year weighting counts productivity growth in a shrinking sector as negative structural change:
+The structural term splits into a **static** part, $\sum_i p_{i,0}\Delta s_i$, and a **dynamic** part, $\sum_i \Delta p_i\,\Delta s_i$ (de Vries, Timmer & de Vries 2015). Both are always reported, because McMillan and Rodrik's end-year weighting counts productivity growth in a shrinking sector as negative structural transformation:
 - In Guyana 2000–19, farm employment fell from 27% to 15% of workers while farm productivity rose from average to 2.6 times average. The structural term is −3.1 pp/yr, all of it dynamic; the static part is zero.
 - In Guyana 2019–24, oil sends the dynamic term to +7.6 pp/yr. Mining and utilities rose from 6.0% to 6.7% of workers while their productivity went from 2.9 to 11.7 times average.
 
@@ -215,3 +215,5 @@ It also adds ILO modelled labour-market series: employment, participation and un
 ## References
 
 See `references/literature_register.csv`: L018 (McMillan & Rodrik 2011), L019 (Diao, McMillan & Rodrik 2017), L115 (Kruse et al. 2022, ETD), L116 (UN AMA), L117 (ILOSTAT), L118 (de Vries, Timmer & de Vries 2015).
+
+[^st]: Structural transformation is the movement of labour and other resources from lower- to higher-productivity activities; McMillan, Rodrik and Sepúlveda (2017) distinguish the challenge of achieving it quickly from the challenge of building the skills and institutions that raise productivity across the whole economy. In the decomposition it is measured by the term that McMillan and Rodrik (2011) call structural change: the contribution to aggregate labour productivity growth of shifts in sectors' employment shares, valued at the sectors' productivity levels. The term is negative when employment moves toward less productive sectors.

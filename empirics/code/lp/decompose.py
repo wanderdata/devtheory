@@ -4,7 +4,7 @@ For a period t0 -> T, with sector labour productivity p_i = Y_i / L_i, employmen
 shares s_i = L_i / L, and aggregate P = sum_i Y_i / L:
 
     P_T - P_0 = sum_i s_i0 (p_iT - p_i0)        within-sector
-              + sum_i p_iT (s_iT - s_i0)        structural change (McMillan & Rodrik 2011)
+              + sum_i p_iT (s_iT - s_i0)        structural transformation (McMillan & Rodrik 2011)
 
 The structural term splits further into static  sum_i p_i0 (s_iT - s_i0)
 and dynamic sum_i (p_iT - p_i0)(s_iT - s_i0) (de Vries et al. 2015).

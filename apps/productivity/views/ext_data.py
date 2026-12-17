@@ -45,7 +45,7 @@ show(fig, caption="Dark blue: usable survey with 7-sector detail. Light blue: su
                   "(interpolated or extrapolated).")
 
 # ---- validation
-st.subheader("How well does the ILO model reproduce survey-based structural change?")
+st.subheader("How well does the ILO model reproduce survey-based structural transformation?")
 v = out_dir() / "validation"
 g = st.radio("Grid", ["A", "B"], horizontal=True)
 pairs = pd.read_csv(v / f"pairs_{g}.csv")
