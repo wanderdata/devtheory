@@ -1,9 +1,9 @@
 item,value
-eps_matched,1.4477463192464743
-eps_at_lower_bound,1.2387596536004102
-net_drivers_per_job_est,0.7592854220123794
-net_drivers_per_job_lo,0.4940100982671603
-net_drivers_per_job_hi,1.0344203531331944
-net_drivers_per_job_year1,0.4515744031168415
-net_drivers_per_job_year3,1.1478079778323655
-net_drivers_per_job_baseline,0.3034759438617647
+eps_matched,1.4149330984792376
+eps_at_lower_bound,1.240546442032903
+net_drivers_per_job_est,0.622784671987682
+net_drivers_per_job_lo,0.40519929408430005
+net_drivers_per_job_hi,0.8484571435811594
+net_drivers_per_job_year1,0.37039248794976887
+net_drivers_per_job_year3,0.9414604761995807
+net_drivers_per_job_baseline,0.21279622026272715

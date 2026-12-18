@@ -42,6 +42,25 @@ def test_licences_bind_for_small_entry_and_not_for_large():
     assert not large["licences_bind"] and abs(large["R"]) < 1e-9 and large["L_T"] < c["Lbar"]
 
 
+def test_regimes_fall_back_when_every_licence_used_has_no_root():
+    calls = []
+
+    def one(binding):
+        calls.append(binding)
+        if binding:
+            raise RuntimeError("no equilibrium")
+        return {"R": 0.0}
+    assert pm._regimes(one) == {"R": 0.0} and calls == [True, False]
+
+
+def test_case_that_needs_the_fallback_is_an_equilibrium_with_zero_rent():
+    """Demand elasticity 0.8 at 0.356% (a sensitivity case of the paper): no root with every licence used."""
+    c = pm.calibrate(pm.params(eps=0.8))
+    e = pm.solve_entry(c, 0.00356)
+    assert not e["licences_bind"] and abs(e["R"]) < 1e-9 and abs(e["walras"]) < 1e-9
+    assert e["L_P"] == pytest.approx(0.00356, abs=1e-9) and e["L_T"] <= c["Lbar"] + 1e-12
+
+
 @pytest.mark.parametrize("kw", [{}, {"foreign": False}, {"ss_P": 0.2}])
 @pytest.mark.parametrize("policy", ["t_P", "fee", "ss_P"])
 def test_proposition_1_wedge_formula(kw, policy):
@@ -122,7 +141,7 @@ def test_published_values():
     s = pd.read_csv(out / "origin_shares.csv").set_index("origin")
     assert s.loc["F", ["share_additional_entries", "lo", "hi"]].astype(float).round(2).tolist() == [0.33, 0.21, 0.43]
     m = pd.read_csv(out / "model_main.csv").set_index("shock")["welfare_per_job"].round(2)
-    assert m["Foreign platform"] == 1.42 and m["Domestic platform"] == 1.50 and m["Foreign platform, survey-matched demand"] == 1.33
+    assert m["Foreign platform"] == 1.52 and m["Domestic platform"] == 1.60 and m["Foreign platform, survey-matched demand"] == 1.40
 
 
 def test_entry_records_are_complete():

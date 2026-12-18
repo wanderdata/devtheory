@@ -1,6 +1,6 @@
 # A ride-hailing platform in a small open dual economy: model and derivations
 
-Technical appendix to [WP11](WP11_ride_hailing_platform.md). The code is [`platform_model.py`](../../empirics/code/ride_hailing/platform_model.py), which uses the same symbols; the identities and Proposition 1 are checked numerically in its tests.
+Technical appendix to [A Ride-Hailing Platform in a Dual Economy: Model and Evidence from Mexican Cities](WP11_ride_hailing_platform.md). The code is [`platform_model.py`](../../empirics/code/ride_hailing/platform_model.py), which uses the same symbols; the identities and Proposition 1 are checked numerically in its tests.
 
 ## 1. Environment
 
@@ -92,7 +92,7 @@ Proof. The owner changes $\pi_d$ from $0$ to $1-\kappa$ in (1) and in $\Lambda$;
 
 ### Proposition 5 (external balance and structural transformation)
 
-By (1), payments abroad and vehicle costs must be met with tradables. If spending on tradables does not fall by as much, $Y_X$ and $L_X$ must rise, which by the first-order condition requires a lower $W$ in units of tradables; a lower $P$ releases labour from services and brings it about. A service that is consumed at home and intermediated from abroad is therefore financed by more tradable output or less tradable consumption. This is the reverse of the effect of a resource windfall in WP04, and it is a cost of the service and not a gain in itself.
+By (1), payments abroad and vehicle costs must be met with tradables. If spending on tradables does not fall by as much, $Y_X$ and $L_X$ must rise, which by the first-order condition requires a lower $W$ in units of tradables; a lower $P$ releases labour from services and brings it about. A service that is consumed at home and intermediated from abroad is therefore financed by more tradable output or less tradable consumption. This is the reverse of the effect of a resource windfall in Wander (2026c), and it is a cost of the service and not a gain in itself.
 
 ### Proposition 6 (commission)
 
@@ -104,11 +104,11 @@ With $\mu = \kappa\phi p_P$ the left side is $(1-\kappa)\phi$. An observed commi
 
 ## 3. Growth
 
-The static model has no growth. To connect it to WP04, productivity of formal firms is allowed to depend on employment where learning takes place,
+The static model has no growth. To connect it to the learning equation of Wander (2026c), productivity of formal firms is allowed to depend on employment where learning takes place,
 
 $$\frac{\Delta A}{A} = \lambda\left(\Delta L_X + s_N\,\Delta L_N\right),$$
 
-with $\lambda$ and $s_N$ from WP04's learning equation evaluated at its calibrated productivity. Platform driving is assigned no learning. This is an assumption and not a finding; the result of interest is how much learning-relevant employment the shock moves, which does not depend on $\lambda$.
+with $\lambda$ and $s_N$ from that equation evaluated at its calibrated productivity. Platform driving is assigned no learning. This is an assumption and not a finding; the result of interest is how much learning-relevant employment the shock moves, which does not depend on $\lambda$.
 
 ## 4. Gross domestic product and national income
 
@@ -116,4 +116,8 @@ Two bookkeeping conventions give different GDP for the same economy. If riders a
 
 ## 5. Comparison shocks
 
-Two alternatives with the same number of jobs are used as benchmarks. The first is the same platform with a domestic owner. The second is a foreign-owned formal plant that sells tradables, hires $L_Z$ workers at the market cost $W$, has the same labour share $\alpha$ as other formal firms, pays tax $t_\pi$ on profits and takes the rest abroad. Its workers count fully in the learning equation.
+Two alternatives with the same number of jobs are used as benchmarks. The first is the same platform with a domestic owner. The second is a formal plant owned abroad that sells tradables, hires $L_Z$ workers at the market cost $W$, has the same labour share $\alpha$ as other formal firms, pays tax $t_\pi$ on profits and takes the rest abroad. Its workers count fully in the learning equation.
+
+## Reference
+
+Wander, P. (2026c). [A segment trap: a minimal model of why middle-income economies get stuck](../WP04_trap_model/WP04_segment_trap_model.md). Working paper, UN-ECLAC.

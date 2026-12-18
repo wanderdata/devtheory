@@ -4,6 +4,44 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-17 — Session 49: formality of app jobs and clarity for outside readers
+
+**Prompt (user):** whether an app job is a formal job; then to make this clear and to make everything clear to readers not privy to the conversation.
+
+**Done:** definition of formal and informal employment added to WP11 and the app, with the consequence that moves from formal jobs into app driving are moves into informal work; a full reading of WP11 as an outside reader, with undefined terms defined and labels replaced; WP12 lists its hypotheses (D-113).
+
+**Key results:** none new; no estimate changed.
+
+**What failed / open:** whether INEGI has changed the classification of platform workers in ENOE since the 2025 reform was not checked.
+
+**Then:** the literature review reread as an outside reader and revised (v0.6); dev merged into main (D-114).
+
+## 2026-12-17 — Session 48: recommendations for WP11 carried out (v0.5)
+
+**Prompt (user):** to make recommendations for improving the paper and carry them out, doing first everything that needs no input.
+
+**Done:** literature incorporated in WP11; hours for the size of the shock taken for Mexico from the IDB report (23.2 a week, not the four-country 19), with every model number in WP11, WP12 and the review updated from the rebuilt outputs and the reference tests changed (D-111); solver made to fall back to the zero-rent regime where the binding regime has no root, with two tests; propositions of the plans called hypotheses H1–H6 and H1–H4 in the papers and app, with their decision rules stated in WP11; register numbers removed from the annexes; "three addenda" corrected to four; review's annex removed (D-112).
+
+**Key results:** welfare per full-time platform job 1.52 annual formal wages (baseline) and 1.40 (survey-matched), previously 1.42 and 1.33; gain for the country about 20 billion pesos of 2013 (0.12% of GDP). The baseline fall in taxi drivers' nominal earnings (5.9%) is now outside the survey interval for less-educated drivers; the text says so.
+
+**What failed / open:** the 0.1% of the employed in the IDB report is not reconciled with the company's count (OQ-105). Papers still unread: Cunha, Nazareno, Angrist, Caldwell and Hall, Rambachan and Roth.
+
+## 2026-12-17 — Session 47: literature review for WP11, first version
+
+**Prompt (user):** to pause the empirical work and make a thorough review of the empirical, theoretical and policy literature on the subject, reading the papers, without invented citations, and to incorporate it into the paper once finished.
+
+**Done:** sweep of Crossref, arXiv and the web; reference lists of ten close papers followed; DOIs checked against Crossref, with no retraction found; review written by theme (`papers/WP11_ride_hailing/02_literature_review.md`), with a list of seven changes for WP11; register rows L241 to L267 added and L225, L226, L229 and L230 corrected (D-108).
+
+**Key results:** the loss of earnings of US taxi drivers is less certain than WP11 states; a study of Brazil reports a decline in formal employment after entry; in fare changes followed in US cities hourly earnings return to their earlier level through hours and idle time; evidence from Chile suggests that rules for independent workers raised coverage with no detectable change in hours. No study of foreign ownership of these platforms was found.
+
+**What failed:** the papers by Cunha and Nazareno are on sites that do not allow automated access, and the NBER file of Angrist, Caldwell and Hall did not open; nineteen papers cited are known only by abstract or record. WP11 not changed yet (OQ-104).
+
+**Correction in the same session:** the user pointed out that the review named the companion paper by its internal label (WP11), which outside readers cannot know. Labels replaced by titles and the list of changes moved to an annex (D-109).
+
+**Second correction:** the user pointed out that foreign ownership was given more weight than it deserves, in the paper's title and in the review's treatment of it as a gap in the literature. Title, abstract, introduction, conclusions, app and the review's section changed, and the same check for internal labels applied to WP11, WP12 and the app (D-110).
+
+**Third correction:** the user pointed out that the review explained its "(not read in full)" mark, which outside readers do not need. Note removed; the section on limits now states only the sources searched, and the record of how each paper was read stays in the literature register (rows L222 to L267) and in this entry: except for the three arXiv preprints, read in part in the original, papers were read through automatic summaries of their full text, and the last part of Azuara et al. 2025, Robles et al. 2023, Garin et al. 2024, Barrios et al. 2022, Chen et al. 2019 and Rosaia 2025 was not seen.
+
 ## 2026-12-17 — Session 46: maps, checks of space, and app taxis in Mexico City (WP11 v0.4, WP12 v0.1)
 
 **Prompt (user):** to add map analysis, above all to the paper on ride-hailing; then, with the files of INEGI's travel survey of 2017, to start.

@@ -1,14 +1,14 @@
 # App-based and street taxis in the Valley of Mexico, 2017: users, places and prices
 
-*Paul Wander. Working draft v0.1, 2026-12-17. Analysis plan: [`00_pre_analysis_plan.md`](00_pre_analysis_plan.md). Generated tables: [`results.md`](../../empirics/output/app_taxis/results.md). App: [`apps/ride_hailing/`](../../apps/ride_hailing/README.md), page 8.*
+*Paul Wander. Working draft v0.3, 2026-12-17. Analysis plan: [`00_pre_analysis_plan.md`](00_pre_analysis_plan.md). Generated tables: [`results.md`](../../empirics/output/app_taxis/results.md). App: [`apps/ride_hailing/`](../../apps/ride_hailing/README.md), page 8.*
 
 ## Abstract
 
-This paper describes who used taxis requested through internet applications in the metropolitan area of Mexico City in 2017, where, and at what price relative to street and rank taxis. It uses INEGI's household travel survey, which records 531,594 trips of residents, 2,739 of them with an app taxi and 25,835 with another taxi, under a plan written before any result by group or place. App taxis made 156 thousand trips on a weekday, 10% of taxi trips, and received 20% of spending on taxi trips. For people alike in sex, age, car ownership and trip, use is 1.06 trips per 100 higher in the high than in the low socioeconomic level (90% interval 0.84 to 1.28), against a mean of 0.57. Use is also higher where public transport is slower, by 0.05 trips per 100 for one standard deviation (0.03 to 0.08), but most of it occurs in better-off districts. An app trip cost 26% more (23% to 30%) than another taxi trip of the same length, duration, hour and origin. Whether women prefer apps to other taxis at night more than by day could not be established. The study covers one metropolitan area at one date, does not identify the company, and does not estimate what travellers would have done without the applications.
+This paper describes who used taxis requested through internet applications in the metropolitan area of Mexico City in 2017, where, and at what price relative to street and rank taxis. It uses INEGI's household travel survey, which records 531,594 trips of residents, 2,739 of them with an app taxi and 25,835 with another taxi, under an analysis plan written after the overall counts had been seen and before any result by group or place. App taxis made 156 thousand trips on a weekday, 10% of taxi trips, and received 20% of spending on taxi trips. For people alike in sex, age, car ownership and trip, use is 1.06 trips per 100 higher in the high than in the low socioeconomic level (90% interval 0.84 to 1.28), against a mean of 0.57. Use is also higher where public transport is slower, by 0.05 trips per 100 for one standard deviation (0.03 to 0.08), but most of it occurs in better-off districts. An app trip cost 26% more (23% to 30%) than another taxi trip of the same length, duration, hour and origin. Whether women prefer apps to other taxis at night more than by day could not be established. The study covers one metropolitan area at one date, does not identify the company, and does not estimate what travellers would have done without the applications.
 
 ## 1. Introduction
 
-[WP11](../WP11_ride_hailing/WP11_ride_hailing_platform.md) studies what the arrival of a foreign-owned ride-hailing platform did to labour markets in Mexican cities. It could not observe the use of the service. Riders receive most of the gain in its model, so who they are, where they travel and what they pay matters for its conclusions. This paper provides a direct description for the largest market in the country.
+[Wander (2026)](../WP11_ride_hailing/WP11_ride_hailing_platform.md) studies what the arrival of a ride-hailing platform did to labour markets in Mexican cities. It could not observe the use of the service. Riders receive most of the gain in its model, so who they are, where they travel and what they pay matters for its conclusions. This paper provides a direct description for the largest market in the country.
 
 For development policy two questions are of interest. The first is whether such services improve access for people poorly served by public transport or add an option for those who already have several. The second is whether riders gain because rides are cheaper or because they value the service more at a higher price. The paper describes both. It does not estimate effects, since the survey took place after more than three years of service.
 
@@ -24,7 +24,7 @@ The weighted number of weekday trips by taxi, 1.64 million, agrees with the 1.6 
 
 Estimates are weighted means and weighted linear regressions. Standard errors allow for the strata and sampling units of the survey, and intervals are 90%. The slowness of public transport is the effect of the district of origin on the logarithm of the duration of weekday trips between districts by public transport alone, given distance, hour and purpose (96,598 trips). It measures how much longer a trip of the same length takes from that district and is expressed in standard deviations, one of which is about 13% of duration. It is estimated, and the intervals do not include its own sampling error.
 
-Four propositions, P61 to P64, were stated in the plan with the results that would support or reject them.
+The plan states four hypotheses, each with the result that would support or reject it: app use rises with socioeconomic level (H1); app use is higher where public transport is slower (H2); relative to men, women prefer apps to other taxis at night more than by day (H3); and an app trip costs less than another taxi trip of the same length (H4).
 
 ## 4. Results
 
@@ -81,24 +81,24 @@ App use is higher where public transport is slower. With personal and trip chara
 
 The relation holds within each third of districts by socioeconomic level, and the amounts differ (Figure 2b). From the third of districts with the slowest public transport, app trips are 1.28 per 100 in the best-off third and 0.26 in the worst-off. App taxis did fill gaps left by public transport, and mainly in better-off areas.
 
-### 4.4 Comparison with the model of WP11
+### 4.4 Comparison with a model of the platform's entry
 
-The model of WP11 assumes a substitution elasticity between taxis and platform rides of 2.5, and its platform is sized to the number of drivers reported for the country at the end of 2018. Two of its results can be compared with this survey. Its platform fare is 4% above the taxi fare after entry, against a difference of 26% here for similar trips. Its platform has 35% of spending on taxi rides, against 20% here, almost two years earlier and in one metropolitan area.
+The model of Wander (2026) assumes a substitution elasticity between taxis and platform rides of 2.5, and its platform is sized to the number of drivers reported for the country at the end of 2018. Two of its results can be compared with this survey. Its platform fare is 7% above the taxi fare after entry, against a difference of 26% here for similar trips. Its platform has 44% of spending on taxi rides, against 20% here, almost two years earlier and in one metropolitan area.
 
 With constant elasticity of substitution, the gain to riders from a new option depends on its share of spending and on the elasticity, and not separately on its price (Feenstra 1994): a higher price at the same share means that riders value the service more. At a share of 20% and an unchanged taxi fare, the price index of rides falls by 14% with an elasticity of 2.5, by 37% with 1.5 and by 6% with 5.0. The survey thus fixes one of the two numbers that determine the gain. It does not provide the other, because the price and time of the option that was not chosen are not observed.
 
-### 4.5 Verdicts on the propositions
+### 4.5 Verdicts on the hypotheses
 
-*Table 2. Propositions*
+*Table 2. Hypotheses*
 
-| | Proposition | Estimate (90% interval) | Verdict |
+| | Hypothesis | Estimate (90% interval) | Verdict |
 |---|---|---|---|
-| P61 | App use rises with socioeconomic level | 1.06 trips per 100 (0.84 to 1.28) | Supported |
-| P62 | App use is higher where public transport is slower | 0.05 trips per 100 per s.d. (0.03 to 0.08) | Supported |
-| P63 | Women prefer apps to other taxis at night more than by day, relative to men | 1.2 points (−1.8 to 4.2) | Inconclusive |
-| P64 | An app trip costs less than another taxi trip of the same length | +0.23 log points (0.21 to 0.26) | Rejected |
+| H1 | App use rises with socioeconomic level | 1.06 trips per 100 (0.84 to 1.28) | Supported |
+| H2 | App use is higher where public transport is slower | 0.05 trips per 100 per s.d. (0.03 to 0.08) | Supported |
+| H3 | Women prefer apps to other taxis at night more than by day, relative to men | 1.2 points (−1.8 to 4.2) | Inconclusive |
+| H4 | An app trip costs less than another taxi trip of the same length | +0.23 log points (0.21 to 0.26) | Rejected |
 
-*With Holm's adjustment for four tests, the p-values of P61, P62 and P64 are below 0.001.*
+*With Holm's adjustment for four tests, the p-values of H1, H2 and H4 are below 0.001.*
 
 ## 5. Limitations
 
@@ -116,11 +116,14 @@ Feenstra, R. C. (1994). New product varieties and the measurement of internation
 
 INEGI (2017). [Encuesta Origen-Destino en Hogares de la Zona Metropolitana del Valle de México (EOD) 2017](https://www.inegi.org.mx/programas/eod/2017/). Microdata and description of files.
 
+Wander, P. (2026). [A Ride-Hailing Platform in a Dual Economy: Model and Evidence from Mexican Cities](../WP11_ride_hailing/WP11_ride_hailing_platform.md). Working paper, UN-ECLAC.
+
 ## Annex. Implementation and departures from the plan
 
-1. The plan was committed after pooled counts had been seen and before any result by group, place or hour (D-106).
-2. The comparison with the model (Section 4.4) follows the plan, which announced the comparison of size and price; the calculation of the price index was added after the results (D-107).
-3. The figure for the app share of spending uses trips with a single taxi stage and no other motorised stage, for which the amount paid can be assigned to the taxi.
-4. The app share of taxi trips is mapped for 37 districts, under the rule of the plan on precision. The grid of Figure 2b uses all 186 districts with a polygon.
-5. The scale of slowness has a long lower tail: five districts on the edge of the area, where trips are long and roads open, lie between 2.9 and 4.8 standard deviations below the mean. The thirds of Figure 2b do not depend on those values.
-6. The microdata are not in the repository. Names and hashes of the files are in [`empirics/data/source/README.md`](../../empirics/data/source/README.md).
+1. The plan and the project's register number the hypotheses P61 to P64; they are H1 to H4 here.
+2. The plan was committed after pooled counts had been seen and before any result by group, place or hour.
+3. The comparison with the model (Section 4.4) follows the plan, which announced the comparison of size and price; the calculation of the price index was added after the results.
+4. The figure for the app share of spending uses trips with a single taxi stage and no other motorised stage, for which the amount paid can be assigned to the taxi.
+5. The app share of taxi trips is mapped for 37 districts, under the rule of the plan on precision. The grid of Figure 2b uses all 186 districts with a polygon.
+6. The scale of slowness has a long lower tail: five districts on the edge of the area, where trips are long and roads open, lie between 2.9 and 4.8 standard deviations below the mean. The thirds of Figure 2b do not depend on those values.
+7. The microdata are not in the repository. Names and hashes of the files are in [`empirics/data/source/README.md`](../../empirics/data/source/README.md).
