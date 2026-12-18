@@ -71,7 +71,7 @@ OUTCOMES = {
     "driver": ("Passenger drivers", "% of population 15+", 2), "driver_ed12": ("Drivers with 12+ years of schooling", "% of drivers", 1),
     "driver_lnw": ("Hourly earnings of drivers", "log points", 2), "formal": ("Formal employment", "% of population 15+", 2),
     "emp": ("Employment", "% of population 15+", 2), "emp_women": ("Employment of women", "% of women 15+", 2),
-    "app": ("App-type drivers (proxy)", "% of population 15+", 2), "second": ("Driving as a second job", "% of population 15+", 2),
+    "app": ("App-driver proxy", "% of population 15+", 2), "second": ("Driving as a second job", "% of population 15+", 2),
     "driver_own": ("Own-account share of drivers", "% of drivers", 1), "driver_hours": ("Weekly hours of drivers", "hours", 1),
     "driver_report": ("Drivers who report earnings", "% of drivers", 1), "informal": ("Informal employment", "% of population 15+", 2),
     "informal_share": ("Informal share of employment", "% of employed", 2), "unemp": ("Unemployment rate", "% of labour force", 2),

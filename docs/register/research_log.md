@@ -4,6 +4,16 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-17 — Session 49: formality of app jobs and clarity for outside readers
+
+**Prompt (user):** whether an app job is a formal job; then to make this clear and to make everything clear to readers not privy to the conversation.
+
+**Done:** definition of formal and informal employment added to WP11 and the app, with the consequence that moves from formal jobs into app driving are moves into informal work; a full reading of WP11 as an outside reader, with undefined terms defined and labels replaced; WP12 lists its hypotheses (D-113).
+
+**Key results:** none new; no estimate changed.
+
+**What failed / open:** whether INEGI has changed the classification of platform workers in ENOE since the 2025 reform was not checked.
+
 ## 2026-12-17 — Session 48: recommendations for WP11 carried out (v0.5)
 
 **Prompt (user):** to make recommendations for improving the paper and carry them out, doing first everything that needs no input.

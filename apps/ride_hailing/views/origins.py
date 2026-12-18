@@ -10,7 +10,8 @@ st.markdown(
     f"ENOE interviews the same dwellings in five consecutive quarters, so it is possible to see what people did in the quarter before they started driving. Entry of the platform raised "
     f"entries into passenger driving by {num(a['est'])} per 1,000 persons aged 15 and over and quarter ({ci(a)}), from a base of {num(a['base'])}, and exits by {num(b['est'])} ({ci(b)}). "
     f"Formal jobs supplied {100 * s.loc['F', 'share_additional_entries']:.0f}% of the additional entries ({100 * s.loc['F', 'lo']:.0f}% to {100 * s.loc['F', 'hi']:.0f}%), close to their share before the platform "
-    f"({100 * s.loc['F', 'share_base_entries']:.0f}%), but exits to formal jobs rose almost as much. This analysis was specified after the main estimates had been seen.")
+    f"({100 * s.loc['F', 'share_base_entries']:.0f}%), but exits to formal jobs rose almost as much. App driving in this period is informal work in the survey's classification (no social security, own account), "
+    f"so an entry from a formal job is a move from formal to informal employment. This analysis was specified after the main estimates had been seen.")
 LAB = {"F": "Formal job", "I": "Informal job", "U": "Unemployed", "N": "Out of the labour force"}
 fig = go.Figure()
 for k, t, c, m in (("in", "Entries, by origin", BLUE, "circle"), ("out", "Exits, by destination", ORANGE, "square"), ("net", "Net", INK, "diamond")):

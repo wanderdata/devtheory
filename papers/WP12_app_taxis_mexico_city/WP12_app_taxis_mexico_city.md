@@ -1,10 +1,10 @@
 # App-based and street taxis in the Valley of Mexico, 2017: users, places and prices
 
-*Paul Wander. Working draft v0.2, 2026-12-17. Analysis plan: [`00_pre_analysis_plan.md`](00_pre_analysis_plan.md). Generated tables: [`results.md`](../../empirics/output/app_taxis/results.md). App: [`apps/ride_hailing/`](../../apps/ride_hailing/README.md), page 8.*
+*Paul Wander. Working draft v0.3, 2026-12-17. Analysis plan: [`00_pre_analysis_plan.md`](00_pre_analysis_plan.md). Generated tables: [`results.md`](../../empirics/output/app_taxis/results.md). App: [`apps/ride_hailing/`](../../apps/ride_hailing/README.md), page 8.*
 
 ## Abstract
 
-This paper describes who used taxis requested through internet applications in the metropolitan area of Mexico City in 2017, where, and at what price relative to street and rank taxis. It uses INEGI's household travel survey, which records 531,594 trips of residents, 2,739 of them with an app taxi and 25,835 with another taxi, under a plan written before any result by group or place. App taxis made 156 thousand trips on a weekday, 10% of taxi trips, and received 20% of spending on taxi trips. For people alike in sex, age, car ownership and trip, use is 1.06 trips per 100 higher in the high than in the low socioeconomic level (90% interval 0.84 to 1.28), against a mean of 0.57. Use is also higher where public transport is slower, by 0.05 trips per 100 for one standard deviation (0.03 to 0.08), but most of it occurs in better-off districts. An app trip cost 26% more (23% to 30%) than another taxi trip of the same length, duration, hour and origin. Whether women prefer apps to other taxis at night more than by day could not be established. The study covers one metropolitan area at one date, does not identify the company, and does not estimate what travellers would have done without the applications.
+This paper describes who used taxis requested through internet applications in the metropolitan area of Mexico City in 2017, where, and at what price relative to street and rank taxis. It uses INEGI's household travel survey, which records 531,594 trips of residents, 2,739 of them with an app taxi and 25,835 with another taxi, under an analysis plan written after the overall counts had been seen and before any result by group or place. App taxis made 156 thousand trips on a weekday, 10% of taxi trips, and received 20% of spending on taxi trips. For people alike in sex, age, car ownership and trip, use is 1.06 trips per 100 higher in the high than in the low socioeconomic level (90% interval 0.84 to 1.28), against a mean of 0.57. Use is also higher where public transport is slower, by 0.05 trips per 100 for one standard deviation (0.03 to 0.08), but most of it occurs in better-off districts. An app trip cost 26% more (23% to 30%) than another taxi trip of the same length, duration, hour and origin. Whether women prefer apps to other taxis at night more than by day could not be established. The study covers one metropolitan area at one date, does not identify the company, and does not estimate what travellers would have done without the applications.
 
 ## 1. Introduction
 
@@ -24,7 +24,7 @@ The weighted number of weekday trips by taxi, 1.64 million, agrees with the 1.6 
 
 Estimates are weighted means and weighted linear regressions. Standard errors allow for the strata and sampling units of the survey, and intervals are 90%. The slowness of public transport is the effect of the district of origin on the logarithm of the duration of weekday trips between districts by public transport alone, given distance, hour and purpose (96,598 trips). It measures how much longer a trip of the same length takes from that district and is expressed in standard deviations, one of which is about 13% of duration. It is estimated, and the intervals do not include its own sampling error.
 
-Four hypotheses, H1 to H4, were stated in the plan with the results that would support or reject them.
+The plan states four hypotheses, each with the result that would support or reject it: app use rises with socioeconomic level (H1); app use is higher where public transport is slower (H2); relative to men, women prefer apps to other taxis at night more than by day (H3); and an app trip costs less than another taxi trip of the same length (H4).
 
 ## 4. Results
 
