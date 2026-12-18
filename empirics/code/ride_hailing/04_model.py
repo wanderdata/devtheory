@@ -21,7 +21,7 @@ import platform_model as m  # noqa: E402
 from rh_config import OUT, ROOT, tindex  # noqa: E402
 
 TAXI_SHARE = 0.6              # share of passenger drivers who drive taxis (assumption; ENOE pools them with buses)
-COMPANY_DRIVERS, HOURS, FULL_TIME = 250_000, 19, 45      # company count, late 2018; survey hours; full week
+COMPANY_DRIVERS, HOURS, FULL_TIME = 250_000, 23.2, 45    # company count, late 2018; hours online in Mexico (IDB 2019); full week
 PESOS_PER_USD_2013 = 12.77    # annual average (from memory, OQ-98); used only for the aggregate in aggregates()
 
 # Illustrative economies. Employment structure and relative earnings are assumptions, chosen to

@@ -226,7 +226,10 @@ def _root(f, z, what):
 def _regimes(solve_one):
     """Try the regime in which every licence is used; if the rent would be negative, let the number
     of taxis adjust at a zero rent."""
-    out = solve_one(True)
+    try:
+        out = solve_one(True)
+    except RuntimeError:         # no root with every licence used: the rent has reached zero (D-111)
+        return solve_one(False)
     return out if out["R"] >= -1e-10 else solve_one(False)
 
 

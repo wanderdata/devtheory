@@ -4,6 +4,16 @@ One entry per work session, newest first.
 
 ---
 
+## 2026-12-17 — Session 48: recommendations for WP11 carried out (v0.5)
+
+**Prompt (user):** to make recommendations for improving the paper and carry them out, doing first everything that needs no input.
+
+**Done:** literature incorporated in WP11; hours for the size of the shock taken for Mexico from the IDB report (23.2 a week, not the four-country 19), with every model number in WP11, WP12 and the review updated from the rebuilt outputs and the reference tests changed (D-111); solver made to fall back to the zero-rent regime where the binding regime has no root, with two tests; propositions of the plans called hypotheses H1–H6 and H1–H4 in the papers and app, with their decision rules stated in WP11; register numbers removed from the annexes; "three addenda" corrected to four; review's annex removed (D-112).
+
+**Key results:** welfare per full-time platform job 1.52 annual formal wages (baseline) and 1.40 (survey-matched), previously 1.42 and 1.33; gain for the country about 20 billion pesos of 2013 (0.12% of GDP). The baseline fall in taxi drivers' nominal earnings (5.9%) is now outside the survey interval for less-educated drivers; the text says so.
+
+**What failed / open:** the 0.1% of the employed in the IDB report is not reconciled with the company's count (OQ-105). Papers still unread: Cunha, Nazareno, Angrist, Caldwell and Hall, Rambachan and Roth.
+
 ## 2026-12-17 — Session 47: literature review for WP11, first version
 
 **Prompt (user):** to pause the empirical work and make a thorough review of the empirical, theoretical and policy literature on the subject, reading the papers, without invented citations, and to incorporate it into the paper once finished.

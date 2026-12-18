@@ -74,14 +74,15 @@ st.markdown(
     "The company and state governments chose where the platform entered, and only eight cities serve as comparison throughout. Passing the tests before entry does not prove that trends were parallel: a drift slightly "
     "faster than the largest seen before entry would make the effect on drivers indistinguishable from zero (page 7). App drivers are not observed in the survey, and internet searches do not confirm the differences between cities in the proxy used "
     "for them. App taxis cost more than other taxis in 2017 in Mexico City (page 8), so the gain to riders is not a lower fare. The welfare results depend on an assumed substitution between taxis and platform rides. Several analyses were added after earlier results had been seen.")
-st.subheader("Verdicts on the pre-specified propositions")
+st.subheader("Verdicts on the pre-specified hypotheses")
 t = e[e["role"] == "primary"].reset_index()
-text = {"P55": "Entry raises the number of passenger drivers", "P56": "Entry raises the share of drivers with 12+ years of schooling",
-        "P57": "Entry lowers hourly earnings of drivers", "P58": "Entry reduces formal employment", "P59": "Entry raises the employment rate",
-        "P60": "Entry raises the employment rate of women"}
+text = {"H1": "Entry raises the number of passenger drivers", "H2": "Entry raises the share of drivers with 12+ years of schooling",
+        "H3": "Entry lowers hourly earnings of drivers", "H4": "Entry reduces formal employment", "H5": "Entry raises the employment rate",
+        "H6": "Entry raises the employment rate of women"}
+t["proposition"] = t["proposition"].map({"P55": "H1", "P56": "H2", "P57": "H3", "P58": "H4", "P59": "H5", "P60": "H6"})  # register codes to the paper's labels
 t["Statement"] = t["proposition"].map(text)
 t["Estimate (90% interval)"] = [f"{num(r['est'])} ({ci(r)})" for _, r in t.iterrows()]
-st.dataframe(t[["proposition", "Statement", "Estimate (90% interval)", "verdict"]].rename(columns={"proposition": "Proposition", "verdict": "Verdict"}),
+st.dataframe(t[["proposition", "Statement", "Estimate (90% interval)", "verdict"]].rename(columns={"proposition": "Hypothesis", "verdict": "Verdict"}),
              width="stretch", hide_index=True)
-st.caption("Estimates in percentage points, except P57 in log points. Decision rules are in the pre-analysis plan.")
+st.caption("Estimates in percentage points, except H3 in log points. Decision rules are in the pre-analysis plan.")
 footer()
