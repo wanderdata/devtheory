@@ -14,6 +14,8 @@ One entry per work session, newest first.
 
 **What failed / open:** whether INEGI has changed the classification of platform workers in ENOE since the 2025 reform was not checked.
 
+**Then:** the literature review reread as an outside reader and revised (v0.6); dev merged into main (D-114).
+
 ## 2026-12-17 — Session 48: recommendations for WP11 carried out (v0.5)
 
 **Prompt (user):** to make recommendations for improving the paper and carry them out, doing first everything that needs no input.
