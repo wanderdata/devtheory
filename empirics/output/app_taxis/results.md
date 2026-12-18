@@ -90,8 +90,8 @@ Written by `empirics/code/app_taxis/03_report.py`; do not edit.
 
 | item | survey_2017 | model_WP11 |
 |---|---|---|
-| App or platform fare relative to taxi fare | 1.263 | 1.037 |
-| App or platform share of spending on taxi rides, % | 20.38 | 35.464 |
+| App or platform fare relative to taxi fare | 1.263 | 1.065 |
+| App or platform share of spending on taxi rides, % | 20.38 | 43.549 |
 | Fall in the price index of rides at the observed share, sigma 1.5, % | 36.606 |  |
 | Fall in the price index of rides at the observed share, sigma 2.5, % | 14.096 |  |
 | Fall in the price index of rides at the observed share, sigma 5.0, % | 5.538 |  |
